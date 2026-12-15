@@ -45,6 +45,9 @@ jobs:
           python scripts/fetch_news.py
           python scripts/attacks.py
 
+      - name: Collect travel campaigns
+        run: python scripts/travel.py || echo "travel collection failed; the site still updates"
+
       - name: Check wedding fairs and campaigns
         env:
           WEDDING_NOTIFY_FILE: ${{ runner.temp }}/wedding_notice.md

@@ -315,3 +315,46 @@ follow = ["/sp/fair/", "/kanto/cpn/micronesia", "/kanto/.*(guam|micronesia).*(cp
 name = "JTBウエディング"
 seeds = ["https://www.jtb.co.jp/wed/plan/", "https://www.jtb.co.jp/wed/plan/autumn-campaign/"]
 follow = ["/wed/plan/.*campaign", "pdf/guam/"]
+
+# 旅行のキャンペーン・セール（scripts/travel.py。Googleニュースの検索で国内・海外を集めます）
+[travel]
+days = 7          # 各検索で見る日数
+keep_days = 30    # 表示に残す日数
+skip_words = ["株価", "決算", "銘柄", "事故", "逮捕", "訃報", "炎上", "詐欺", "求人"]
+places = ["北海道", "東北", "東京", "沖縄", "京都", "大阪", "九州", "福岡", "北陸", "金沢", "四国", "温泉", "ハワイ", "グアム", "韓国", "ソウル", "台湾", "香港", "タイ", "バンコク", "ベトナム", "シンガポール", "バリ", "ヨーロッパ", "パリ", "アメリカ", "オーストラリア"]
+
+[[travel.searches]]
+area = "国内"
+query = "国内旅行 キャンペーン"
+
+[[travel.searches]]
+area = "国内"
+query = "宿泊 割引 キャンペーン"
+
+[[travel.searches]]
+area = "国内"
+query = "国内線 セール"
+
+[[travel.searches]]
+area = "国内"
+query = "新幹線 割引 キャンペーン"
+
+[[travel.searches]]
+area = "国内"
+query = "旅行支援 割引"
+
+[[travel.searches]]
+area = "海外"
+query = "海外旅行 キャンペーン"
+
+[[travel.searches]]
+area = "海外"
+query = "国際線 セール"
+
+[[travel.searches]]
+area = "海外"
+query = "海外ツアー 割引"
+
+[[travel.searches]]
+area = "海外"
+query = "航空券 セール 海外"

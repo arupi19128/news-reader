@@ -450,6 +450,20 @@ button.chip { font: inherit; font-size: 13px; }
 .mt-item:hover { background: var(--wave-soft); }
 .mt-item small { color: var(--muted); font-size: 12px; }
 .mt-uid { font-family: var(--font-mono); font-size: 12.5px; background: var(--bg); padding: 2px 6px; border-radius: 4px; word-break: break-all; }
+.tr-area { margin: 12px 0 6px; }
+.tr-area .chip { font-size: 14px; padding: 4px 18px; }
+.tr-kinds, .tr-places { margin-bottom: 6px; }
+.tr-card { display: grid; gap: 4px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
+.tr-card:last-child { border-bottom: 0; }
+.tr-card .tags { display: flex; flex-wrap: wrap; gap: 4px; }
+.tr-card .tags span { font-size: 11.5px; border-radius: 999px; padding: 1px 8px; background: var(--bg); color: var(--muted); }
+.tr-card .tags .k { background: var(--wave-soft); color: var(--wave); }
+.tr-card .tags .new { background: var(--out); color: var(--sheet); font-weight: 600; }
+.tr-card h3 { margin: 0; font-size: 15px; line-height: 1.55; overflow-wrap: anywhere; }
+.tr-card h3 a { text-decoration: none; }
+.tr-card h3 a:hover { text-decoration: underline; }
+.tr-card .meta { font-size: 12px; color: var(--muted); }
+.tr-note { margin: 4px 2px 18px; font-size: 12px; }
 .co-switch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 12px; }
 .co-switch a { text-decoration: none; padding: 4px 14px; }
 .co-switch a[aria-current="page"] { background: var(--wave); border-color: var(--wave); color: var(--sheet); }
@@ -555,6 +569,7 @@ button.chip { font: inherit; font-size: 13px; }
       <a href="#cyber" id="tab-cyber">サイバー攻撃</a>
       <a href="#industry-ai" id="tab-ai">業界AI</a>
       <a href="#wedding" id="tab-wedding">式場</a>
+      <a href="#travel" id="tab-travel">旅行</a>
       <a href="#meeting" id="tab-meeting">会議</a>
       <a href="network.html" id="tab-net">ネットワーク</a>
     </nav>
@@ -803,6 +818,24 @@ button.chip { font: inherit; font-size: 13px; }
     <div class="wx-days" id="wx-days"></div>
   </section>
   <p class="note wx-credit">天気データ：<a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo.com</a>（CC BY 4.0）。気象庁などの予報モデルをもとにしています。警報・注意報は<a href="https://www.jma.go.jp/bosai/warning/" target="_blank" rel="noopener">気象庁</a>で確認してください。</p>
+</div>
+
+<div id="travel-view" class="wrap" hidden>
+  <div class="menu-head">
+    <div>
+      <div class="cap" id="tr-checked">読み込み中…</div>
+      <h1>旅行のキャンペーン</h1>
+      <p>航空券・宿・ツアー・鉄道のセールやキャンペーンのニュースを、国内と海外に分けて集めています（Google ニュースの検索から、1時間ごとに更新）。</p>
+    </div>
+  </div>
+  <div class="row tr-area" id="tr-area" role="group" aria-label="国内・海外"></div>
+  <div class="row tr-kinds" id="tr-kinds"></div>
+  <div class="row tr-places" id="tr-places"></div>
+  <section class="sheet note-sheet">
+    <div class="sheet-head"><h2 id="tr-head">キャンペーン</h2><span class="cap" id="tr-count"></span></div>
+    <div id="tr-list"></div>
+  </section>
+  <p class="note tr-note">期間や条件はニュースの時点のものです。申し込む前に、各社の公式ページで最新の内容を確認してください。</p>
 </div>
 
 <div id="wedding-view" class="wrap" hidden>
@@ -2901,18 +2934,49 @@ button.chip { font: inherit; font-size: 13px; }
   });
   window.addEventListener("beforeunload", (e) => { if (mt.recording) { mtSave({ transcript: mt.final }); e.preventDefault(); } });
 
+  // ---------------- Travel campaigns (docs/data/travel.json, from scripts/travel.py) ----------------
+  const tr = { data: undefined, area: store.get("nr.tr.area", "国内"), kind: "すべて", place: null };
+  const TR_KINDS = ["すべて", "航空券", "宿・ホテル", "ツアー", "鉄道", "旅行支援・割引", "その他"];
+  async function renderTravel() {
+    if (tr.data === undefined) tr.data = await fetch("data/travel.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).catch(() => null);
+    const d = tr.data;
+    if (!d) { $("tr-checked").textContent = "まだ集めていません"; $("tr-list").replaceChildren(el("div", { class: "wd-empty" }, "次の自動更新をお待ちください。")); return; }
+    $("tr-checked").textContent = `最終更新 ${fullFmt.format(new Date(d.generated_at))}`;
+    const inArea = d.items.filter((it) => it.area === tr.area);
+    const chip = (label, on, onclick, count) => el("button", { type: "button", class: "chip", "aria-pressed": String(on), onclick }, label, count != null ? el("span", { class: "mono" }, String(count)) : null);
+    $("tr-area").replaceChildren(...["国内", "海外"].map((a) => chip(a, tr.area === a, () => { tr.area = a; tr.kind = "すべて"; tr.place = null; store.set("nr.tr.area", a); renderTravel(); },
+      d.items.filter((it) => it.area === a).length)));
+    $("tr-kinds").replaceChildren(el("span", { class: "cap" }, "種類"), ...TR_KINDS.filter((k) => k === "すべて" || inArea.some((it) => it.kind === k))
+      .map((k) => chip(k, tr.kind === k, () => { tr.kind = k; renderTravel(); })));
+    const places = [...new Set(inArea.flatMap((it) => it.places))];
+    $("tr-places").hidden = !places.length;
+    $("tr-places").replaceChildren(el("span", { class: "cap" }, "行き先"), ...places.map((p) => chip(p, tr.place === p, () => { tr.place = tr.place === p ? null : p; renderTravel(); })));
+    const list = inArea.filter((it) => (tr.kind === "すべて" || it.kind === tr.kind) && (!tr.place || it.places.includes(tr.place)));
+    $("tr-head").textContent = `${tr.area}のキャンペーン`;
+    $("tr-count").textContent = `${list.length}件（直近30日）`;
+    const since = new Date(d.since || 0);
+    $("tr-list").replaceChildren(...(list.length ? list.map((it) => {
+      const first = new Date(it.first_seen);
+      const isNew = first - since > 86400000 && Date.now() - first < 3 * 86400000;
+      return el("article", { class: "tr-card" },
+        el("div", { class: "tags" }, isNew ? el("span", { class: "new" }, "NEW") : null, el("span", { class: "k" }, it.kind), ...it.places.map((p) => el("span", {}, p))),
+        el("h3", {}, el("a", { href: it.link, target: "_blank", rel: "noopener" }, it.title)),
+        el("div", { class: "meta" }, `${it.outlet} ・ ${fullFmt.format(new Date(it.published))}`));
+    }) : [el("div", { class: "wd-empty" }, "この条件のキャンペーンは、いまありません。")]));
+  }
+
   function route() {
     const h = location.hash;
     const art = h.match(/^#article\/([\w-]+)$/), rec = h.match(/^#recipe\/([\w-]+)$/);
-    const recipes = h === "#recipes" || !!rec, company = ["#softbank", "#kddi", "#docomo", "#rakuten"].includes(h) ? h.slice(1) : null, cyber = h === "#cyber", ai = h === "#industry-ai", wedding = h === "#wedding", weather = h === "#weather", meeting = h === "#meeting";
-    const view = art ? "article" : rec ? "recipe-detail" : recipes ? "recipe" : company ? "company" : cyber ? "cyber" : ai ? "ai" : wedding ? "wedding" : weather ? "weather" : meeting ? "meeting" : "home";
+    const recipes = h === "#recipes" || !!rec, company = ["#softbank", "#kddi", "#docomo", "#rakuten"].includes(h) ? h.slice(1) : null, cyber = h === "#cyber", ai = h === "#industry-ai", wedding = h === "#wedding", weather = h === "#weather", meeting = h === "#meeting", travel = h === "#travel";
+    const view = art ? "article" : rec ? "recipe-detail" : recipes ? "recipe" : company ? "company" : cyber ? "cyber" : ai ? "ai" : wedding ? "wedding" : weather ? "weather" : meeting ? "meeting" : travel ? "travel" : "home";
     $("home").hidden = view !== "home"; $("article-view").hidden = view !== "article";
     $("recipe-view").hidden = view !== "recipe"; $("recipe-detail").hidden = view !== "recipe-detail";
-    $("company-view").hidden = view !== "company"; $("cyber-view").hidden = view !== "cyber"; $("ai-view").hidden = view !== "ai"; $("wedding-view").hidden = view !== "wedding"; $("weather-view").hidden = view !== "weather"; $("meeting-view").hidden = view !== "meeting";
+    $("company-view").hidden = view !== "company"; $("cyber-view").hidden = view !== "cyber"; $("ai-view").hidden = view !== "ai"; $("wedding-view").hidden = view !== "wedding"; $("weather-view").hidden = view !== "weather"; $("meeting-view").hidden = view !== "meeting"; $("travel-view").hidden = view !== "travel";
     $("recipe-credit").hidden = view !== "recipe";
-    $("news-nav").hidden = recipes || company || cyber || ai || wedding || weather || meeting;
-    const tab = recipes ? "tab-recipes" : company ? "tab-company" : cyber ? "tab-cyber" : ai ? "tab-ai" : wedding ? "tab-wedding" : weather ? "tab-weather" : meeting ? "tab-meeting" : "tab-news";
-    for (const id of ["tab-news", "tab-recipes", "tab-company", "tab-cyber", "tab-ai", "tab-wedding", "tab-weather", "tab-meeting"]) id === tab ? $(id).setAttribute("aria-current", "page") : $(id).removeAttribute("aria-current");
+    $("news-nav").hidden = recipes || company || cyber || ai || wedding || weather || meeting || travel;
+    const tab = recipes ? "tab-recipes" : company ? "tab-company" : cyber ? "tab-cyber" : ai ? "tab-ai" : wedding ? "tab-wedding" : weather ? "tab-weather" : meeting ? "tab-meeting" : travel ? "tab-travel" : "tab-news";
+    for (const id of ["tab-news", "tab-recipes", "tab-company", "tab-cyber", "tab-ai", "tab-wedding", "tab-weather", "tab-meeting", "tab-travel"]) id === tab ? $(id).setAttribute("aria-current", "page") : $(id).removeAttribute("aria-current");
     if (company) {
       for (const k of Object.keys(COMPANIES)) {
         $("co-" + k).hidden = k !== company;
@@ -2924,6 +2988,7 @@ button.chip { font: inherit; font-size: 13px; }
     if (wedding) { renderWedding(); window.scrollTo(0, 0); }
     if (weather) { renderWeather(); window.scrollTo(0, 0); }
     if (meeting) { mtGate(); window.scrollTo(0, 0); }
+    if (travel) { renderTravel(); window.scrollTo(0, 0); }
     if (ai) { renderAiMatrix(); showAiView(aiState.view); renderAiNews(); window.scrollTo(0, 0); }
     if (art) { renderArticle(art[1]); window.scrollTo(0, 0); }
     else if (rec) { renderRecipe(rec[1]); window.scrollTo(0, 0); }
