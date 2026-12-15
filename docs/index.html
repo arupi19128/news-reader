@@ -464,6 +464,7 @@ button.chip { font: inherit; font-size: 13px; }
 .tr-card h3 a:hover { text-decoration: underline; }
 .tr-card .meta { font-size: 12px; color: var(--muted); }
 .tr-note { margin: 4px 2px 18px; font-size: 12px; }
+.rsearch input { flex: 1 1 220px; min-width: 0; font: inherit; font-size: 14px; padding: 5px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--sheet); color: var(--ink); }
 .co-switch { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 12px; }
 .co-switch a { text-decoration: none; padding: 4px 14px; }
 .co-switch a[aria-current="page"] { background: var(--wave); border-color: var(--wave); color: var(--sheet); }
@@ -699,6 +700,7 @@ button.chip { font: inherit; font-size: 13px; }
       <div class="row" id="rrole"></div>
       <div class="row" id="rtime"></div>
       <div class="row" id="rtag"></div>
+      <div class="row rsearch"><input id="rq" type="search" placeholder="材料・料理名で探す（例：鶏むね、なす、パスタ）" aria-label="材料・料理名で探す" autocomplete="off"><span class="cap" id="rcount"></span></div>
     </div>
     <div id="recipe-list"></div>
   </section>
@@ -1932,9 +1934,9 @@ button.chip { font: inherit; font-size: 13px; }
   }
 
   // ---------------- Recipes (Rakuten Recipe API) ----------------
-  const ROLE_TONES = { "主菜": ["#c8553d", "#9c3b28"], "副菜": ["#4f8a3c", "#356428"], "汁物": ["#b98a2e", "#8a6418"], "": ["#5b7186", "#3e5263"] };
+  const ROLE_TONES = { "主菜": ["#c8553d", "#9c3b28"], "副菜": ["#4f8a3c", "#356428"], "汁物": ["#b98a2e", "#8a6418"], "主食": ["#3d6fa8", "#2a5080"], "": ["#5b7186", "#3e5263"] };
   const TIME_FILTERS = [["10分以内", 10], ["15分以内", 15], ["30分以内", 30]];
-  const rstate = { fav: false, role: null, time: null, cat: null, page: 0 };
+  const rstate = { fav: false, role: null, time: null, cat: null, q: "", page: 0 };
   // Favourites keep the whole recipe, so they outlive the 30-day history. Without Firebase they live in this
   // browser; with FIREBASE_CONFIG set they live in Firestore under the signed-in Google account, and the first
   // tap on a heart asks the viewer to sign in. Browsing never needs an account.
@@ -2043,7 +2045,23 @@ button.chip { font: inherit; font-size: 13px; }
   // The viewer's browser calls the Rakuten Recipe API once a day and keeps the last 30 days locally.
   const RAKUTEN_API = "https://openapi.rakuten.co.jp/recipems/api/Recipe";
   const RECIPE_CATEGORIES = ["簡単料理・時短", "健康料理", "節約料理"];
-  const RECIPE_ROLES = { "主菜": ["鶏むね肉", "豚肉", "鮭"], "副菜": ["野菜のおかず", "サラダ"], "汁物": ["味噌汁", "スープ"] };
+  // A wide pool of ingredient and dish categories; each day takes a different slice, so the collection keeps growing.
+  const RECIPE_POOL = {
+    "主菜": ["鶏むね肉", "鶏もも肉", "ささみ", "豚肉", "豚こま切れ肉", "豚バラ肉", "牛肉", "ひき肉", "鮭", "さば", "ぶり", "えび", "いか", "たら", "豆腐", "厚揚げ", "卵料理", "ハンバーグ", "から揚げ", "生姜焼き"],
+    "副菜": ["野菜のおかず", "サラダ", "キャベツ", "大根", "なす", "ほうれん草", "ブロッコリー", "きのこ", "じゃがいも", "かぼちゃ", "小松菜", "もやし", "白菜", "ピーマン", "きゅうり", "にんじん", "れんこん", "ごぼう"],
+    "汁物": ["味噌汁", "スープ", "豚汁", "けんちん汁", "中華スープ", "ミネストローネ", "ポタージュ"],
+    "主食": ["丼物", "炊き込みご飯", "チャーハン", "パスタ", "うどん", "焼きそば", "オムライス", "カレー"],
+  };
+  const RECIPE_PER_DAY = { "主菜": 5, "副菜": 4, "汁物": 2, "主食": 2 };
+  function recipeWordsFor(day) {
+    const n = Math.floor(new Date(`${day}T12:00:00+09:00`).getTime() / 86400e3);
+    const roles = {};
+    for (const [role, pool] of Object.entries(RECIPE_POOL)) {
+      const k = RECIPE_PER_DAY[role];
+      for (let j = 0; j < k; j++) roles[pool[(n * k + j) % pool.length]] = role;
+    }
+    return roles;
+  }
   const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   let lastCall = 0;
   function jsonp(url) {
@@ -2091,7 +2109,8 @@ button.chip { font: inherit; font-size: 13px; }
   }
   const minutesOf = (ind) => { if (!ind) return null; const m = ind.match(/(\d+)/); return ind.includes("時間") ? 60 * (m ? +m[1] : 1) : m ? +m[1] : null; };
   async function fetchTodayRecipes(today, history, onProgress) {
-    const words = [...new Set([...RECIPE_CATEGORIES, ...Object.values(RECIPE_ROLES).flat()])];
+    const roleOf = recipeWordsFor(today);
+    const words = [...new Set([...RECIPE_CATEGORIES, ...Object.keys(roleOf)])];
     onProgress(0, words.length);
     const ids = await categoryIds(words);
     const recipes = new Map(), rankings = {};
@@ -2099,7 +2118,7 @@ button.chip { font: inherit; font-size: 13px; }
     for (const [word, cid] of Object.entries(ids)) {
       if (!(cid in rankings)) rankings[cid] = (await rakuten("CategoryRanking", { categoryId: cid }).catch(() => ({}))).result || [];
       onProgress(++i, Object.keys(ids).length);
-      const role = Object.keys(RECIPE_ROLES).find((r) => RECIPE_ROLES[r].includes(word)) || null;
+      const role = roleOf[word] || null;
       for (const it of rankings[cid]) {
         const id = String(it.recipeId);
         if (!recipes.has(id)) recipes.set(id, { id, name: it.recipeTitle || "", catch: it.recipeDescription || "", url: it.recipeUrl || "",
@@ -2166,20 +2185,24 @@ button.chip { font: inherit; font-size: 13px; }
       el("div", { class: "recipe-empty" }, "今日は主菜・副菜・汁物の組み合わせを作れませんでした。下の一覧から選んでください。"));
     renderRecipeArchive();
   }
+  $("rq").addEventListener("input", (e) => { rstate.q = e.target.value; rstate.page = 0; renderRecipeArchive(); });
   function renderRecipeArchive() {
     const recipes = allRecipes();
-    const cats = [...new Set(recipes.flatMap((r) => r.categories || []))];
+    const cats = RECIPE_CATEGORIES.filter((c) => recipes.some((r) => (r.categories || []).includes(c)));
     const chipRow = (id, label, options, key, text) => $(id).replaceChildren(el("span", { class: "cap" }, label), ...[null, ...options].map((o) => el("button", {
       type: "button", class: "chip", "aria-pressed": String(rstate[key] === o), onclick: () => { rstate[key] = o; rstate.page = 0; renderRecipeArchive(); } }, o == null ? "すべて" : text(o))));
     const favCount = Object.keys(favs).length;
     $("rfav").replaceChildren(el("span", { class: "cap" }, "表示"),
       el("button", { type: "button", class: "chip", "aria-pressed": String(!rstate.fav), onclick: () => { rstate.fav = false; rstate.page = 0; renderRecipeArchive(); } }, "すべて"),
       el("button", { type: "button", class: "chip", "aria-pressed": String(rstate.fav), onclick: () => { rstate.fav = true; rstate.page = 0; renderRecipeArchive(); } }, `♥ お気に入り（${favCount}）`));
-    chipRow("rrole", "種類", ["主菜", "副菜", "汁物"], "role", (o) => o);
+    chipRow("rrole", "種類", ["主菜", "副菜", "汁物", "主食"], "role", (o) => o);
     chipRow("rtime", "時間", TIME_FILTERS.map((t) => t[0]), "time", (o) => o);
-    chipRow("rtag", "カテゴリ", cats, "cat", (o) => o);
+    chipRow("rtag", "テーマ", cats, "cat", (o) => o);
     const limit = TIME_FILTERS.find((t) => t[0] === rstate.time)?.[1];
-    const list = recipes.filter((r) => (!rstate.fav || isFav(r.id)) && (!rstate.role || r.role === rstate.role) && (!limit || (r.minutes != null && r.minutes <= limit)) && (!rstate.cat || (r.categories || []).includes(rstate.cat)));
+    const q = rstate.q.trim();
+    const hits = (r) => !q || [r.name, r.catch, ...(r.categories || []), ...(r.materials || [])].some((t) => (t || "").includes(q));
+    const list = recipes.filter((r) => (!rstate.fav || isFav(r.id)) && (!rstate.role || r.role === rstate.role) && (!limit || (r.minutes != null && r.minutes <= limit)) && (!rstate.cat || (r.categories || []).includes(rstate.cat)) && hits(r));
+    $("rcount").textContent = `${list.length} / ${recipes.length}品`;
     $("recipe-count").textContent = `${list.length} 品`;
     const box = $("recipe-list");
     if (!list.length) { box.replaceChildren(el("div", { class: "empty" }, rstate.fav ? "お気に入りはまだありません。レシピの ♡ を押すと登録できます。" : "条件に合うレシピはまだありません。")); return; }
