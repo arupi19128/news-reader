@@ -27,6 +27,8 @@ KINDS = [
     ("ツアー", r"ツアー|パッケージ|旅行代金"),
     ("ホテル", r"ホテル|リゾート|宿泊"),
 ]
+# An overseas headline must be about the trip itself (flights, tours, hotels), not a Hawaii-themed shop in Tokyo.
+TRIP_WORDS = re.compile(r"旅行|ツアー|航空|エア|フライト|就航|空港|直行便|便|線|ホテル|リゾート|宿泊|観光|クルーズ|トラベル|パッケージ|渡航", re.I)
 DEAL_WORDS = re.compile(r"キャンペーン|セール|SALE|割引|割|特典|クーポン|OFF|オフ|円引|半額|還元|記念|限定|プレゼント|お得", re.I)
 # A domestic flight: a domestic-route word, and nothing that points abroad.
 DOMESTIC_FLIGHT = re.compile(r"国内線|国内航空券|羽田|伊丹|新千歳|那覇|福岡|鹿児島|仙台|小松|神戸|関西|中部|成田〜(札幌|福岡|那覇)|スカイマーク|ソラシド|エア・?ドゥ|スターフライヤー|フジドリーム|ピーチ|ジェットスター|JAL|ANA")
@@ -77,7 +79,9 @@ def judge(title, skip, destinations):
         return None
     dest = destination_of(title, destinations)
     if dest:
-        return None if any(word_in(w, title) for w in ELSEWHERE) else ("海外", dest)
+        if any(word_in(w, title) for w in ELSEWHERE) or not TRIP_WORDS.search(title):
+            return None
+        return "海外", dest
     if (kind_of(title) == "航空券" and DOMESTIC_FLIGHT.search(title) and FLIGHT_DEAL.search(title)
             and not any(word_in(w, title) for w in ABROAD)):
         return "国内", None
