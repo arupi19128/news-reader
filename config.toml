@@ -316,46 +316,58 @@ name = "JTBウエディング"
 seeds = ["https://www.jtb.co.jp/wed/plan/", "https://www.jtb.co.jp/wed/plan/autumn-campaign/"]
 follow = ["/wed/plan/.*campaign", "pdf/guam/"]
 
-# 旅行のキャンペーン・セール（scripts/travel.py。Googleニュースの検索で国内・海外を集めます）
+# 旅行のキャンペーン・セール（scripts/travel.py。Googleニュースの検索から）
+# 国内は「国内線の航空券」だけ、海外は destinations に挙げた行き先だけを残します。
 [travel]
 days = 7          # 各検索で見る日数
 keep_days = 30    # 表示に残す日数
-skip_words = ["株価", "決算", "銘柄", "事故", "逮捕", "訃報", "炎上", "詐欺", "求人", "クレジットカード", "カードおすすめ", "年会費", "アウトレット"]
-places_domestic = ["北海道", "東北", "東京", "成田", "羽田", "関西", "沖縄", "京都", "大阪", "九州", "福岡", "北陸", "金沢", "四国", "熱海", "箱根", "出雲", "温泉"]
-places_overseas = ["ハワイ", "グアム", "韓国", "ソウル", "台湾", "台中", "台北", "香港", "タイ", "バンコク", "ベトナム", "シンガポール", "バリ", "セブ", "ヨーロッパ", "パリ", "アメリカ", "オーストラリア", "中国", "上海"]
+skip_words = ["株価", "決算", "銘柄", "事故", "逮捕", "訃報", "炎上", "詐欺", "求人", "クレジットカード", "カードおすすめ", "年会費", "アウトレット", "マイル", "ふるさと納税"]
+
+[[travel.destinations]]
+name = "グアム"
+words = ["グアム"]
+
+[[travel.destinations]]
+name = "ハワイ"
+words = ["ハワイ", "ホノルル", "ワイキキ", "オアフ", "マウイ"]
+
+[[travel.destinations]]
+name = "ディズニー（フロリダ）"
+words = ["フロリダ", "オーランド", "ディズニー・ワールド", "ディズニーワールド"]
+
+[[travel.destinations]]
+name = "ヨーロッパ"
+words = ["ヨーロッパ", "欧州", "パリ", "ロンドン", "ローマ", "ミラノ", "ベネチア", "フィレンツェ", "バルセロナ", "マドリード", "ヘルシンキ", "フィンランド", "フランクフルト", "ミュンヘン", "ウィーン", "アムステルダム", "プラハ", "ドイツ", "フランス", "イタリア", "スペイン", "イギリス", "英国", "スイス", "北欧"]
 
 [[travel.searches]]
-area = "国内"
-query = "国内旅行 キャンペーン"
-
-[[travel.searches]]
-area = "国内"
-query = "宿泊 割引 キャンペーン"
-
-[[travel.searches]]
-area = "国内"
 query = "国内線 セール"
 
 [[travel.searches]]
-area = "国内"
-query = "新幹線 割引 キャンペーン"
+query = "国内線 タイムセール"
 
 [[travel.searches]]
-area = "国内"
-query = "旅行支援 割引"
+query = "国内 航空券 セール"
 
 [[travel.searches]]
-area = "海外"
-query = "海外旅行 キャンペーン"
+query = "グアム キャンペーン"
 
 [[travel.searches]]
-area = "海外"
-query = "国際線 セール"
+query = "グアム 航空券 セール"
 
 [[travel.searches]]
-area = "海外"
-query = "海外ツアー 割引"
+query = "ハワイ キャンペーン"
 
 [[travel.searches]]
-area = "海外"
-query = "航空券 セール 海外"
+query = "ハワイ 航空券 セール"
+
+[[travel.searches]]
+query = "ディズニーワールド フロリダ"
+
+[[travel.searches]]
+query = "フロリダ ディズニー ツアー"
+
+[[travel.searches]]
+query = "ヨーロッパ 航空券 セール"
+
+[[travel.searches]]
+query = "ヨーロッパ ツアー キャンペーン"

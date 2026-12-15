@@ -452,7 +452,7 @@ button.chip { font: inherit; font-size: 13px; }
 .mt-uid { font-family: var(--font-mono); font-size: 12.5px; background: var(--bg); padding: 2px 6px; border-radius: 4px; word-break: break-all; }
 .tr-area { margin: 12px 0 6px; }
 .tr-area .chip { font-size: 14px; padding: 4px 18px; }
-.tr-kinds, .tr-places { margin-bottom: 6px; }
+.tr-dests { margin-bottom: 6px; }
 .tr-card { display: grid; gap: 4px; padding: 12px 18px; border-bottom: 1px solid var(--line); }
 .tr-card:last-child { border-bottom: 0; }
 .tr-card .tags { display: flex; flex-wrap: wrap; gap: 4px; }
@@ -825,12 +825,11 @@ button.chip { font: inherit; font-size: 13px; }
     <div>
       <div class="cap" id="tr-checked">読み込み中…</div>
       <h1>旅行のキャンペーン</h1>
-      <p>航空券・宿・ツアー・鉄道のセールやキャンペーンのニュースを、国内と海外に分けて集めています（Google ニュースの検索から、1時間ごとに更新）。</p>
+      <p><b>国内線の航空券のセール</b>と、<b>グアム・ハワイ・ディズニー（フロリダ）・ヨーロッパ</b>のキャンペーンのニュースだけを集めています（Google ニュースの検索から、1時間ごとに更新）。</p>
     </div>
   </div>
   <div class="row tr-area" id="tr-area" role="group" aria-label="国内・海外"></div>
-  <div class="row tr-kinds" id="tr-kinds"></div>
-  <div class="row tr-places" id="tr-places"></div>
+  <div class="row tr-dests" id="tr-dests"></div>
   <section class="sheet note-sheet">
     <div class="sheet-head"><h2 id="tr-head">キャンペーン</h2><span class="cap" id="tr-count"></span></div>
     <div id="tr-list"></div>
@@ -2935,31 +2934,30 @@ button.chip { font: inherit; font-size: 13px; }
   window.addEventListener("beforeunload", (e) => { if (mt.recording) { mtSave({ transcript: mt.final }); e.preventDefault(); } });
 
   // ---------------- Travel campaigns (docs/data/travel.json, from scripts/travel.py) ----------------
-  const tr = { data: undefined, area: store.get("nr.tr.area", "国内"), kind: "すべて", place: null };
-  const TR_KINDS = ["すべて", "航空券", "宿・ホテル", "ツアー", "鉄道", "旅行支援・割引", "その他"];
+  const tr = { data: undefined, area: store.get("nr.tr.area", "国内"), dest: "すべて" };
   async function renderTravel() {
     if (tr.data === undefined) tr.data = await fetch("data/travel.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : null).catch(() => null);
     const d = tr.data;
     if (!d) { $("tr-checked").textContent = "まだ集めていません"; $("tr-list").replaceChildren(el("div", { class: "wd-empty" }, "次の自動更新をお待ちください。")); return; }
     $("tr-checked").textContent = `最終更新 ${fullFmt.format(new Date(d.generated_at))}`;
-    const inArea = d.items.filter((it) => it.area === tr.area);
     const chip = (label, on, onclick, count) => el("button", { type: "button", class: "chip", "aria-pressed": String(on), onclick }, label, count != null ? el("span", { class: "mono" }, String(count)) : null);
-    $("tr-area").replaceChildren(...["国内", "海外"].map((a) => chip(a, tr.area === a, () => { tr.area = a; tr.kind = "すべて"; tr.place = null; store.set("nr.tr.area", a); renderTravel(); },
+    const label = { 国内: "国内航空券", 海外: "海外" };
+    $("tr-area").replaceChildren(...["国内", "海外"].map((a) => chip(label[a], tr.area === a, () => { tr.area = a; tr.dest = "すべて"; store.set("nr.tr.area", a); renderTravel(); },
       d.items.filter((it) => it.area === a).length)));
-    $("tr-kinds").replaceChildren(el("span", { class: "cap" }, "種類"), ...TR_KINDS.filter((k) => k === "すべて" || inArea.some((it) => it.kind === k))
-      .map((k) => chip(k, tr.kind === k, () => { tr.kind = k; renderTravel(); })));
-    const places = [...new Set(inArea.flatMap((it) => it.places))];
-    $("tr-places").hidden = !places.length;
-    $("tr-places").replaceChildren(el("span", { class: "cap" }, "行き先"), ...places.map((p) => chip(p, tr.place === p, () => { tr.place = tr.place === p ? null : p; renderTravel(); })));
-    const list = inArea.filter((it) => (tr.kind === "すべて" || it.kind === tr.kind) && (!tr.place || it.places.includes(tr.place)));
-    $("tr-head").textContent = `${tr.area}のキャンペーン`;
+    const abroad = d.items.filter((it) => it.area === "海外");
+    $("tr-dests").hidden = tr.area !== "海外";
+    $("tr-dests").replaceChildren(el("span", { class: "cap" }, "行き先"), ...["すべて", ...(d.destinations || [])].map((name) =>
+      chip(name, tr.dest === name, () => { tr.dest = name; renderTravel(); }, name === "すべて" ? null : abroad.filter((it) => it.dest === name).length)));
+    const list = d.items.filter((it) => it.area === tr.area && (tr.area === "国内" || tr.dest === "すべて" || it.dest === tr.dest));
+    $("tr-head").textContent = tr.area === "国内" ? "国内線の航空券セール" : `海外のキャンペーン${tr.dest === "すべて" ? "" : `（${tr.dest}）`}`;
     $("tr-count").textContent = `${list.length}件（直近30日）`;
     const since = new Date(d.since || 0);
     $("tr-list").replaceChildren(...(list.length ? list.map((it) => {
       const first = new Date(it.first_seen);
       const isNew = first - since > 86400000 && Date.now() - first < 3 * 86400000;
       return el("article", { class: "tr-card" },
-        el("div", { class: "tags" }, isNew ? el("span", { class: "new" }, "NEW") : null, el("span", { class: "k" }, it.kind), ...it.places.map((p) => el("span", {}, p))),
+        el("div", { class: "tags" }, isNew ? el("span", { class: "new" }, "NEW") : null, it.dest ? el("span", { class: "k" }, it.dest) : null,
+          it.kind && it.kind !== "その他" ? el("span", {}, it.kind) : null),
         el("h3", {}, el("a", { href: it.link, target: "_blank", rel: "noopener" }, it.title)),
         el("div", { class: "meta" }, `${it.outlet} ・ ${fullFmt.format(new Date(it.published))}`));
     }) : [el("div", { class: "wd-empty" }, "この条件のキャンペーンは、いまありません。")]));

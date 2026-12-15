@@ -1,7 +1,8 @@
-"""Collect travel campaigns and sales (domestic and overseas) from Google News searches.
+"""Collect travel deals from Google News searches: domestic flight sales, and campaigns for chosen overseas destinations.
 
 Run from the repository root:  python scripts/travel.py
-Searches are set in config.toml under [travel]. Results go to docs/data/travel.json and are kept for keep_days.
+Searches and destinations are set in config.toml under [travel]. Results go to docs/data/travel.json,
+kept for keep_days. Stored items are judged again on every run, so a rule change applies to them at once.
 """
 
 import hashlib
@@ -23,14 +24,25 @@ OUT_PATH = ROOT / "docs" / "data" / "travel.json"
 # What kind of deal it is, judged from the headline (first match wins).
 KINDS = [
     ("航空券", r"航空券|航空|エア|フライト|国内線|国際線|JAL|ANA|ピーチ|Peach|ジェットスター|スカイマーク|ZIPAIR|LCC|就航|片道|往復|〜.{1,6}線"),
-    ("鉄道", r"新幹線|JR|鉄道|列車|きっぷ|切符|フリーパス|周遊パス"),
-    ("ツアー", r"ツアー|パッケージ|ダイナミックパッケージ|旅行代金"),
-    ("宿・ホテル", r"ホテル|旅館|宿泊|宿|温泉|リゾート"),
-    ("旅行支援・割引", r"旅行支援|割引|クーポン|ポイント|還元|補助"),
+    ("ツアー", r"ツアー|パッケージ|旅行代金"),
+    ("ホテル", r"ホテル|リゾート|宿泊"),
 ]
-# Headlines must be about travel at all (a convenience-store sale is not).
-TRAVEL_WORDS = re.compile(r"旅行|旅|ツアー|航空|エア|フライト|国内線|国際線|就航|空港|宿泊|宿|ホテル|旅館|温泉|リゾート|新幹線|JR|鉄道|観光|トラベル|ツーリスト|チェックイン|チェックアウト|応援割|旅行支援|JAL|ANA|LCC|クルーズ|グランピング", re.I)
-DEAL_WORDS = re.compile(r"キャンペーン|セール|SALE|割引|割|特典|クーポン|OFF|オフ|円引|半額|還元|旅行支援|記念|限定|プレゼント|お得", re.I)
+DEAL_WORDS = re.compile(r"キャンペーン|セール|SALE|割引|割|特典|クーポン|OFF|オフ|円引|半額|還元|記念|限定|プレゼント|お得", re.I)
+# A domestic flight: a domestic-route word, and nothing that points abroad.
+DOMESTIC_FLIGHT = re.compile(r"国内線|国内航空券|羽田|伊丹|新千歳|那覇|福岡|鹿児島|仙台|小松|神戸|関西|中部|成田〜(札幌|福岡|那覇)|スカイマーク|ソラシド|エア・?ドゥ|スターフライヤー|フジドリーム|ピーチ|ジェットスター|JAL|ANA")
+ABROAD = ["国際線", "海外", "ハワイ", "グアム", "台湾", "台北", "韓国", "ソウル", "中国", "上海", "香港", "タイ", "ベトナム", "シンガポール", "ヨーロッパ", "欧州", "アメリカ", "米国"]
+# Places outside the chosen destinations: a headline about one of these is not about our destinations
+# even if it says パリ気分 or the like.
+ELSEWHERE = ["台湾", "台北", "韓国", "ソウル", "中国", "上海", "香港", "タイ", "バンコク", "ベトナム", "シンガポール", "フィリピン", "セブ", "バリ"]
+# Domestic flights need a real price deal, not a sticker giveaway.
+FLIGHT_DEAL = re.compile(r"セール|SALE|運賃|割引|割|OFF|オフ|円", re.I)
+
+
+AIRLINES = ["ANA", "JAL", "ピーチ", "Peach", "ジェットスター", "スカイマーク", "ソラシド", "エア・ドゥ", "エアドゥ", "スターフライヤー", "フジドリーム", "ZIPAIR"]
+
+
+def airline_of(title):
+    return next((a for a in AIRLINES if a.lower() in title.lower()), None)
 
 
 def search_url(query, days):
@@ -38,28 +50,18 @@ def search_url(query, days):
     return "https://news.google.com/rss/search?" + urllib.parse.urlencode(params)
 
 
-def place_in(place, title):
-    """A katakana place name must stand alone (タイ is not the タイ in タイムセール); others just appear."""
-    if re.fullmatch(r"[ァ-ヶー]+", place):
-        return re.search(rf"(?<![ァ-ヶー]){re.escape(place)}(?![ァ-ヶー])", title) is not None
-    return place in title
+def word_in(word, title):
+    """A katakana word must stand alone (パリ is not the パリ in パリッと); others just appear."""
+    if re.fullmatch(r"[ァ-ヶー・]+", word):
+        return re.search(rf"(?<![ァ-ヶー]){re.escape(word)}(?![ァ-ヶー])", title) is not None
+    return word in title
 
 
-OVERSEAS = re.compile(r"国際線|海外|ローミング|ビザ|入国|カタール|エミレーツ|大韓|アシアナ|チャイナ|キャセイ|シンガポール航空|タイ国際|ベトナム航空|ユナイテッド|デルタ|ルフトハンザ|フィンエアー|タイガーエア|チェジュ|ジンエアー|スクート|セブ")
-DOMESTIC = re.compile(r"国内線|国内旅行|国内ツアー|新幹線|JR|旅行支援|応援割|ふっこう割|都道府県|県民割")
-
-
-def area_of(title, default, places_jp, places_abroad):
-    """国内 or 海外 from the headline itself; the search's own area when the headline does not say."""
-    abroad = OVERSEAS.search(title) or any(place_in(p, title) for p in places_abroad)
-    home = DOMESTIC.search(title) or any(place_in(p, title) for p in places_jp)
-    if abroad and not home:
-        return "海外"
-    if home and not abroad:
-        return "国内"
-    if abroad and home:  # e.g. 成田〜台中線: a route from Japan abroad is an overseas trip
-        return "海外" if any(place_in(p, title) for p in places_abroad) or re.search("国際線", title) else "国内"
-    return default
+def destination_of(title, destinations):
+    for d in destinations:
+        if any(word_in(w, title) for w in d["words"]):
+            return d["name"]
+    return None
 
 
 def kind_of(title):
@@ -67,6 +69,19 @@ def kind_of(title):
         if re.search(pattern, title, re.I):
             return name
     return "その他"
+
+
+def judge(title, skip, destinations):
+    """("海外", destination) / ("国内", None) for a deal worth showing, or None to leave it out."""
+    if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title):
+        return None
+    dest = destination_of(title, destinations)
+    if dest:
+        return None if any(word_in(w, title) for w in ELSEWHERE) else ("海外", dest)
+    if (kind_of(title) == "航空券" and DOMESTIC_FLIGHT.search(title) and FLIGHT_DEAL.search(title)
+            and not any(word_in(w, title) for w in ABROAD)):
+        return "国内", None
+    return None
 
 
 def main():
@@ -77,9 +92,7 @@ def main():
     now = datetime.now(timezone.utc)
     keep = timedelta(days=config.get("keep_days", 30))
     skip = [w.lower() for w in config.get("skip_words", [])]
-    places_jp = config.get("places_domestic", [])
-    places_abroad = config.get("places_overseas", [])
-    places = places_jp + places_abroad
+    destinations = config.get("destinations", [])
 
     old = json.loads(OUT_PATH.read_text(encoding="utf-8")) if OUT_PATH.exists() else {}
     items = {it["id"]: it for it in old.get("items", [])}
@@ -94,42 +107,43 @@ def main():
             continue
         statuses.append({"query": search["query"], "ok": True, "count": len(entries)})
         for e in entries:
-            title = e["title"]
-            if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title) or not TRAVEL_WORDS.search(title):
-                continue
             art_id = hashlib.sha1(e["link"].encode()).hexdigest()[:16]
             prev = items.get(art_id, {})
             items[art_id] = {
                 "id": art_id,
-                "title": title,
+                "title": e["title"],
                 "link": e["link"],
                 "outlet": e["outlet"],
-                "search_area": search["area"],
-                "area": area_of(title, search["area"], places_jp, places_abroad),
-                "kind": kind_of(title),
-                "places": [p for p in places if place_in(p, title)],
                 "published": iso(e["published"] or now),
                 "first_seen": prev.get("first_seen", iso(now)),
             }
 
-    # Re-judge everything kept from earlier runs too, so a rule change applies to stored campaigns at once.
+    # Judge every item, new or stored: keep only domestic flights and the chosen destinations.
     for art_id, it in list(items.items()):
-        title = it["title"]
-        if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title) or not TRAVEL_WORDS.search(title):
+        verdict = judge(it["title"], skip, destinations)
+        if not verdict:
             del items[art_id]
             continue
-        it["kind"] = kind_of(title)
-        it["places"] = [p for p in places if place_in(p, title)]
-        it["area"] = area_of(title, it.get("search_area", it["area"]), places_jp, places_abroad)
+        it["area"], it["dest"] = verdict
+        it["kind"] = kind_of(it["title"])
+        for stale in ("places", "search_area"):
+            it.pop(stale, None)
 
-    # Drop old ones, then near-duplicates (the same campaign reported by several outlets), keeping the earliest.
+    # Drop old ones, then near-duplicates (the same deal reported by several outlets), keeping the earliest.
     fresh = [it for it in items.values() if parse_iso(it["published"]) >= now - keep]
     fresh.sort(key=lambda it: it["published"])
-    kept, keys = [], []
+    kept, keys, sales = [], [], {}
     for it in fresh:
         key = bigrams(it["title"])
         if any(key and k and len(key & k) / min(len(key), len(k)) >= 0.6 for k in keys):
             continue
+        # One domestic sale per airline per week: outlets word the same ANA タイムセール many ways.
+        airline = it["area"] == "国内" and airline_of(it["title"])
+        if airline:
+            when = parse_iso(it["published"])
+            if any(abs((when - t).days) < 7 for t in sales.get(airline, [])):
+                continue
+            sales.setdefault(airline, []).append(when)
         keys.append(key)
         kept.append(it)
     kept.sort(key=lambda it: it["published"], reverse=True)
@@ -137,12 +151,16 @@ def main():
     data = {
         "generated_at": iso(now),
         "since": old.get("since", iso(now)),
+        "destinations": [d["name"] for d in destinations],
         "searches": statuses,
         "items": kept,
     }
     OUT_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
-    counts = {a: sum(1 for it in kept if it["area"] == a) for a in ("国内", "海外")}
-    print(f"travel: {len(kept)} campaigns ({counts}); {sum(1 for s in statuses if s['ok'])}/{len(statuses)} searches ok")
+    counts = {}
+    for it in kept:
+        label = it["dest"] or "国内航空券"
+        counts[label] = counts.get(label, 0) + 1
+    print(f"travel: {len(kept)} deals {counts}; {sum(1 for s in statuses if s['ok'])}/{len(statuses)} searches ok")
 
 
 if __name__ == "__main__":
