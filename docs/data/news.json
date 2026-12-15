@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:21:20Z",
+ "generated_at": "2026-12-15T09:35:22Z",
  "settings": {
   "keep_days": 7,
   "tv_match_threshold": 0.32,
@@ -418,8 +418,8 @@
   {
    "name": "東京新聞",
    "kind": "国内",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 40
   },
   {
    "name": "時事ドットコム",
@@ -497,7 +497,7 @@
    "name": "Googleニュース：ソフトバンク株式会社",
    "kind": "通信",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Googleニュース：KDDI",
@@ -537,23 +537,23 @@
    "outlets": 10
   },
   {
-   "id": "2b8bd27f88417d56",
+   "id": "64e386d03df49cd3",
    "related": [
+    "2b8bd27f88417d56",
+    "8bc3b75d4d6fb007",
     "20f88e2f0e576974",
     "9cb2fcfd5ecfc100",
-    "80cdcef1b2482259",
-    "28f3599beeda8f2e",
-    "db9f5bf3eda15e43"
+    "80cdcef1b2482259"
    ],
-   "outlets": 6
+   "outlets": 7
   },
   {
    "id": "f1043594b12a32ae",
    "related": [
     "896f63955c37c04a",
     "b94ba6f7309e538d",
-    "b62f8083936e38a7",
     "cefbb9667b8f7826",
+    "b62f8083936e38a7",
     "6853945ee85f7132"
    ],
    "outlets": 5
@@ -589,21 +589,21 @@
    "outlets": 4
   },
   {
-   "id": "b79ae86ab575f2f7",
+   "id": "b94e82472e605051",
    "related": [
-    "9321fcb38cd68eda"
+    "d52fc01f403ce10a"
    ],
    "outlets": 2
   },
   {
-   "id": "b4383ae5d896b278",
+   "id": "2db561ee268e3b5c",
    "related": [
-    "cc1a8449dadc139c"
+    "705ca5675925e36b"
    ],
    "outlets": 2
   },
   {
-   "id": "f3a1f5809994f9c5",
+   "id": "7e2f4ae06fca3a3f",
    "related": [
     "466492f9dcf4ec06"
    ],
@@ -611,6 +611,85 @@
   }
  ],
  "articles": [
+  {
+   "id": "7a2eb25979f2566c",
+   "title": "刑事責任能力巡り主張が対立 陸自発砲3人死傷 中間論告・弁論",
+   "link": "https://mainichi.jp/articles/20261215/k00/00m/040/215000c",
+   "summary": "",
+   "outlet": "毎日新聞",
+   "feed": "毎日新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T09:29:35Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://cdn.mainichi.jp/vol1/2026/11/20/20261120k0000m040058000p/0c10.jpg?1",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "af58e371c58d07a1",
+   "title": "サイバー対策、官民連携会議「企業全体で取り組むカルチャー」訴え",
+   "link": "http://www.asahi.com/articles/ASVDH32CQVDHULFA01GM.html?ref=rss",
+   "summary": "",
+   "outlet": "朝日新聞",
+   "feed": "朝日新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T09:27:57Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261215003677_comm.jpg",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "3e03a1ff4341d837",
+   "title": "神奈川知事選 DeNA岡村氏、青学大・原氏の擁立案が浮上",
+   "link": "https://mainichi.jp/articles/20261215/k00/00m/310/213000c",
+   "summary": "",
+   "outlet": "毎日新聞",
+   "feed": "毎日新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T09:26:29Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://cdn.mainichi.jp/vol1/2020/01/22/20200122k0000m040106000p/0c10.jpg?1",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "2d30707f2fab7a16",
+   "title": "Burnham defends his ‘firm line’ on Russia as Wallace joins in with Johnson’s attacks – UK politics live",
+   "link": "https://www.theguardian.com/politics/live/2026/dec/15/uk-andy-burnham-g20-russia-ai-trump-casey-defence-latest-news-updates",
+   "summary": "Former Tory defence secretary accuses PM of ‘saying two things at once’ after his comment that the UK did not seek Russia’s ‘strategic defeat’ Good morning. Yesterday, in his speech at the G20 summit, Andy Burnham said: I want to make something very clear: Britain does not seek e…",
+   "outlet": "The Guardian World",
+   "feed": "The Guardian World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://i.guim.co.uk/img/media/03d8bd3ef46c8eb6e56d1f1a14208d69b2e560a6/855_0_4921_3936/master/4921.jpg?width=140&quality=85&auto=format&fit=max&s=eae841d2da2179675270c7a0f3258ba9",
+   "published": "2026-12-15T09:24:26Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "6db4c6548a381961",
+   "title": "Why isn’t the Milwaukee mosque shooting described as a terror attack?",
+   "link": "https://www.aljazeera.com/opinions/2026/12/15/why-isnt-the-milwaukee-mosque-shooting-described-as-a-terror-attack?traffic_source=rss",
+   "summary": "Even when a political motivation is apparent, white supremacist violence does not get the 'terrorism' label.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-15T09:19:24Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-12T154217Z_1638127802_RC2C6PAC549D_RTRMADP_3_USA-SHOOTING-MILWAUKEE-1797326282.jpg?resize=1920%2C1440",
+   "tv_match": "unknown",
+   "picked": false
+  },
   {
    "id": "3268d59124b2f567",
    "title": "Thousands displaced by earthquake in northwest China face extreme cold",
@@ -647,7 +726,7 @@
    "id": "3f1c90a647c2448f",
    "title": "米JFK空港で航空機同士が接触、3人負傷 当局",
    "link": "https://www.cnn.co.jp/usa/35256397.html?ref=rss",
-   "summary": "米ニューヨークのジョン・F・ケネディ（JFK）国際空港で14日深夜から15日未明にかけ、誘導路上で航空機2機の尾部が接触する事故があり、3人が軽傷を負った。当局が15日早朝に明らかにした。 ニューヨーク市消防局（FDNY）は、現地時間午前0時45分に最初の声明が入り、消防隊員や救急隊員計141人を含む46部隊をA8誘導路に派遣したと明らかにした。 消防局によると、事故はすでに収束している。接触に至った経緯は不明。 ニュ...",
+   "summary": "米ニューヨークのジョン・F・ケネディ（JFK）国際空港で14日深夜から15日未明にかけ、誘導路上で航空機2機の尾部が接触する事故があり、3人が軽傷を負った。当局が15日早朝に明らかにした。 ニューヨーク市消防局（FDNY）は、現地時間午前0時45分に最初の通報が入り、消防隊員や救急隊員計141人を含む46部隊をA8誘導路に派遣したと明らかにした。 消防局によると、事故はすでに収束している。接触に至った経緯は不明。 ニュ...",
    "outlet": "CNN.co.jp",
    "feed": "CNN.co.jp",
    "kind": "国際",
@@ -812,6 +891,36 @@
    "picked": false
   },
   {
+   "id": "b94e82472e605051",
+   "title": "Suica・PASMOの改札処理をサーバへ移行 通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news086.html",
+   "summary": "関東ICカード相互利用協議会は2026年12月15日、運賃計算などの処理を改札機からサーバへ移行する「新しい改札システム」の導入を発表した。2027年3月13日にSuica・PASMOエリアの鉄道36事業者で導入を完了する予定だ。通信障害時でも通常通り入出場でき、SuicaとPASMOは翌日の入場時に自動精算される。",
+   "outlet": "ITmedia Mobile",
+   "feed": "ITmedia Mobile",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-15T09:00:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/cover_news086.jpg",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "d52fc01f403ce10a",
+   "title": "Suica・PASMOの改札処理をサーバへ移行 通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応 - ITmedia Mobile",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9JRjNZcGlhVWwzYi04X0RIS2lHMjN0dmxrMlVybHduWHJhZDVaRGlRcEtnbk9QWVdQTlZ6bnZ1Vm8wM19Qb0RycVlNaVR6MUxfWUQ0U3FNSFpNY2dKRFRyWG1XZFVqRFJE0gFoQVVfeXFMUHp2THVCeXF3NGtWdk1jNDdnZm44eXVWMmlJMjd0TGRXVVJsbDl6andQODVfbHpGbFNGNDg1eEFwTUlyQjdGWEhFY1kwM3l1TmM3VFdkZGU1T2l3VG1uaWhWMnpFMkNfRm4?oc=5",
+   "summary": "Suica・PASMOの改札処理をサーバへ移行 通信障害時でも「タッチ＆ゴー」は維持、後日精算に対応 - ITmedia Mobile ITmedia",
+   "outlet": "ITmedia",
+   "feed": "Googleニュース：通信キャリア",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-15T09:00:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "999da460559995c4",
    "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
    "link": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
@@ -852,6 +961,20 @@
    "lang": "ja",
    "published": "2026-12-15T08:55:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "64e386d03df49cd3",
+   "title": "ソフトバンク、AIで世界の通信事業者を支援 「AI INNOVENDOR」発表、MWC初出展へ",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1tYzBuMlB4SHRSYTRmZlJ1aGZRM1Bhc1hyVmY0amNzM1ZKVXpqcFFZcG1uZ1AwYlp4ckZsZk5TLWJtVFNSVVhBZGtycDF2dERidGg2ZUZ2Y1N6ZXFmX1F5QUhrUG1XN08yX0djVmVzbWNtclA4?oc=5",
+   "summary": "ソフトバンク、AIで世界の通信事業者を支援 「AI INNOVENDOR」発表、MWC初出展へ BigGo ファイナンス",
+   "outlet": "BigGo ファイナンス",
+   "feed": "Googleニュース：通信キャリア",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-15T08:55:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
    "tv_match": null,
    "picked": false
   },
@@ -904,7 +1027,7 @@
    "id": "282dfed47f229d98",
    "title": "Far-right leader to present his plans for Saxony-Anhalt – Europe live",
    "link": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates",
-   "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state Germany’s new AfD premier in Saxony Anhalt, Ulrich Siegmund, is set to present his government’s plan today , days after taking power in the st…",
+   "summary": "AfD’s Ulrich Siegmund expected to push for further normalisation of its relationship with other parties following victory in German state I’m also keeping an eye on Greece amid media reports that the prime minister, Kyriakos Mitsotakis, could be considering a snap election in Jan…",
    "outlet": "The Guardian World",
    "feed": "The Guardian World",
    "kind": "overseas",
@@ -1226,7 +1349,7 @@
   },
   {
    "id": "6e126005ed495e51",
-   "title": "米印、貿易協定で大筋合意 インドが80兆円分の米国製品を購入意向",
+   "title": "関税で対立の米国とインド、関係改善へ歩み寄り 貿易協定で大筋合意",
    "link": "http://www.asahi.com/articles/ASVDH2P7QVDHUHBI016M.html?ref=rss",
    "summary": "",
    "outlet": "朝日新聞",
@@ -1737,6 +1860,22 @@
    "published": "2026-12-15T07:53:08Z",
    "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "07e67a5c9434ac9f",
+   "title": "Y!mobileの認定中古「iPhone 14（128GB）」がMNPで50％オフ、約2.3万円に【スマホお得情報】",
+   "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news082.html",
+   "summary": "ソフトバンクは、Y!mobileオンラインストアでソフトバンク認定中古品「iPhone 14（128GB）」を安価に販売中。MNPかつ「シンプル3 M／L」で契約すると通常4万6080円のところ2万3040円になる。",
+   "outlet": "ITmedia Mobile",
+   "feed": "ITmedia Mobile",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-15T07:52:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/15/l_asa_sumaotoku_01.jpg",
+   "tv_match": null,
    "picked": false
   },
   {
@@ -2429,7 +2568,7 @@
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GVk5HbTZka2NtbnItSjlxWXZUemxzUXBJRnRmU3B1R2RsYkgwbmtEcUpSM0F5dl85T0xLWTB0MXRhcXhqZFJiZldVc09mY1NaT2c?oc=5",
    "summary": "楽天シンフォニーとベトナム郵便電気通信グループ、O-RANや経済圏構築へ協業 ビジネスネットワーク",
    "outlet": "ビジネスネットワーク",
-   "feed": "Googleニュース：通信キャリア",
+   "feed": "Googleニュース：ソフトバンク株式会社",
    "kind": "通信",
    "lang": "ja",
    "published": "2026-12-15T06:55:12Z",
@@ -2951,6 +3090,20 @@
    "picked": false
   },
   {
+   "id": "d93a401e5c90fbd4",
+   "title": "「ケアの倫理」は家父長制への「抵抗」…女性が沈黙させられる社会で、報道にできること",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rbW83aUhTNDVXbUFEdmlGVTBMM3lURGY4c2p3OURkX3phU0k3T3V2bk9Ec3ZibTN4QzA3NHZ6Z3hicjVmdmF1bjJlcHZoaEU0M1M4?oc=5",
+   "summary": "「ケアの倫理」は家父長制への「抵抗」…女性が沈黙させられる社会で、報道にできること 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T06:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "17a68e5d66bcebf3",
    "title": "経団連、2050年ビジョン初会合 財界の訪中団は来年3月で調整",
    "link": "http://www.asahi.com/articles/ASVDH1SSWVDHULFA00GM.html?ref=rss",
@@ -2963,20 +3116,6 @@
    "first_seen": "2026-12-15T09:17:51Z",
    "image_checked": true,
    "image": "https://imgopt.asahi.com/ogp/AS20261215002616_comm.jpg",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "d93a401e5c90fbd4",
-   "title": "「ケアの倫理」は家父長制への「抵抗」…女性が沈黙させられる社会で、報道にできること",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rbW83aUhTNDVXbUFEdmlGVTBMM3lURGY4c2p3OURkX3phU0k3T3V2bk9Ec3ZibTN4QzA3NHZ6Z3hicjVmdmF1bjJlcHZoaEU0M1M4?oc=5",
-   "summary": "「ケアの倫理」は家父長制への「抵抗」…女性が沈黙させられる社会で、報道にできること 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-15T06:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": null,
    "picked": false
   },
@@ -3100,6 +3239,20 @@
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kU2JsbGNlRlo0QkNmVUtLbGIxSUFQVk1KSW9rZjZsaVZ2cDdLc3p6WTVubW5RbXlva2tuYXowODJfY3pZX1phVVJkSWJwZw?oc=5",
     "score": 0.4
    },
+   "picked": false
+  },
+  {
+   "id": "40238f78f642af30",
+   "title": "「南アフリカ排除」、米国に批判 ＡＵ議長、信頼損なうと指摘―Ｇ２０：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53TFRHcFIwMDg3ME5QNkw4enhubExoY3ZKMGRDT1BNakRkbi1FRGszTG1jbDE1WnpVNUpYSlI0bUdZS2pNbkU3RDAtTnM1dHVZTGxRWHhPX255WHNnVzlkbUlmcw?oc=5",
+   "summary": "「南アフリカ排除」、米国に批判 ＡＵ議長、信頼損なうと指摘―Ｇ２０：時事ドットコム 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T05:46:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
    "picked": false
   },
   {
@@ -3363,9 +3516,9 @@
   },
   {
    "id": "dabfed0028cd6b1f",
-   "title": "ドアラ、目指せ１０億円 食パン６２０グラムでサイン―プロ野球中日",
+   "title": "ドアラ、目指せ１０億円 食パン６２０グラムでサイン―プロ野球中日：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1mdkVyTW5kM3dNRkozMDJzZWVIelBhcGRRa2hwQlVNemRCbTV6NzNuRXZ5OWFnNHlLZUNXcHhid2RpYWMyekc0Zm5SbE12ZWJ4Yi1qMkd0c294TmZjRFlqNG9wYw?oc=5",
-   "summary": "ドアラ、目指せ１０億円 食パン６２０グラムでサイン―プロ野球中日 時事ドットコム",
+   "summary": "ドアラ、目指せ１０億円 食パン６２０グラムでサイン―プロ野球中日：時事ドットコム 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -4100,20 +4253,6 @@
    "picked": false
   },
   {
-   "id": "db9f5bf3eda15e43",
-   "title": "グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表 | 企業・IR | ソフトバンク",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EMW5wVFlpNDhwLVVjRHBvV0xfRmJxTDdRM2l6Ri13U1F4SzVyU2ZYV081dDR0NndmVlNtNU5sS2daV1pfWkJZRnctRXNOclJQR0Nva2Eyb0hoMXhPNk9oTjNZZ2t1MnZwMENOS2lxQQ?oc=5",
-   "summary": "グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表 | 企業・IR | ソフトバンク ソフトバンク",
-   "outlet": "ソフトバンク",
-   "feed": "Googleニュース：通信キャリア",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-15T04:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "077d7ecda47631be",
    "title": "アサド政権崩壊から2年「今年は祝う気になれない」 物価高や差別に悩むシリア市民",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCQTQybUlDVWlzb1BVVlBoOFd5TkVaZ1pEbU9RelVENkx6bnh5VUsxYThQUkFrMmp6Uml5VnprM05lTmtCNk9fOVJTRkhmeDQyaGV3?oc=5",
@@ -4121,6 +4260,20 @@
    "outlet": "東京新聞",
    "feed": "東京新聞",
    "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T04:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "db9f5bf3eda15e43",
+   "title": "グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表 | 企業・IR | ソフトバンク",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5EMW5wVFlpNDhwLVVjRHBvV0xfRmJxTDdRM2l6Ri13U1F4SzVyU2ZYV081dDR0NndmVlNtNU5sS2daV1pfWkJZRnctRXNOclJQR0Nva2Eyb0hoMXhPNk9oTjNZZ2t1MnZwMENOS2lxQQ?oc=5",
+   "summary": "グローバル展開に向けた新たなブランドコンセプト「AI INNOVENDOR」を発表 | 企業・IR | ソフトバンク ソフトバンク",
+   "outlet": "ソフトバンク",
+   "feed": "Googleニュース：通信キャリア",
+   "kind": "通信",
    "lang": "ja",
    "published": "2026-12-15T04:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
@@ -4248,6 +4401,20 @@
    "picked": false
   },
   {
+   "id": "7e2f4ae06fca3a3f",
+   "title": "『福フェス』第4弾LIVE ACTを発表 Kis-My-Ft2、フレデリック、ヤバイTシャツ屋さんら出演 来年1月30日＆31日に開催",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqWUFvbG9OZGp3TF9pOXhKZzdPSW95amRfZEltOVdkQktFbm1kUm01cU1OMGkxNWx4OHdQYUR2WXlqQW5BaC1JM195NXJWNU1XVFI2Q0Z5M053RW4zR2htUl8zTWc?oc=5",
+   "summary": "『福フェス』第4弾LIVE ACTを発表 Kis-My-Ft2、フレデリック、ヤバイTシャツ屋さんら出演 来年1月30日＆31日に開催 佐賀新聞",
+   "outlet": "佐賀新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-15T03:36:48Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "8bc5a9fa6a6fab42",
    "title": "ソフトバンクが新ユニホームのタイミングで背番号大シャッフル 6人が心機一転 背番号「1」はいまだ空き 【新背番号一覧】",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qUkN0NUNFR2ZLRlFFOWtka0JqekFobVdlbEJKczlXWkU5aEFPMTFudllIeWVGYkJrckE4eEp2cmVGWTNmeWRzcTBkV3cyandqQWpYSHdEbFV1QnVjSjRKQktpcmpFMjE2OW0xZWhR?oc=5",
@@ -4349,20 +4516,6 @@
    "picked": false
   },
   {
-   "id": "b62f8083936e38a7",
-   "title": "草間リチャード敬太、宮田俊哉の冠番組でニコ生初出演 2人の「歌ってみた」コラボ動画披露",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LRlB4RWljX01SWG0yT0NrYi0zTlNsSXhBMnYxTFFvM2VwbHhZR1pqXzJhODFCeW9RR1gxMlVBdk9tUnFWLTVhYzVLbHUxTHdta280dFhCRTBMa3poM1E?oc=5",
-   "summary": "草間リチャード敬太、宮田俊哉の冠番組でニコ生初出演 2人の「歌ってみた」コラボ動画披露 山陽新聞",
-   "outlet": "山陽新聞",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-15T03:29:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "cefbb9667b8f7826",
    "title": "草間リチャード敬太、宮田俊哉の冠番組でニコ生初出演 2人の「歌ってみた」コラボ動画披露",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KNzJIaFktWGV3UFprcHBBTXBZMllSaWhlV3I1bDRReVk1dWhmbU9FcGRkTGJaNTczcXI0QjZ3OFVhWDIwQjA0UUl4UlhfclJKTHl1Y0s1MHRmbk5LUlJHSm1FSGZfVGxDaExvY0RHYl8yQQ?oc=5",
@@ -4373,6 +4526,20 @@
    "lang": "ja",
    "published": "2026-12-15T03:29:00Z",
    "first_seen": "2026-12-15T09:20:00Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "b62f8083936e38a7",
+   "title": "草間リチャード敬太、宮田俊哉の冠番組でニコ生初出演 2人の「歌ってみた」コラボ動画披露",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LRlB4RWljX01SWG0yT0NrYi0zTlNsSXhBMnYxTFFvM2VwbHhZR1pqXzJhODFCeW9RR1gxMlVBdk9tUnFWLTVhYzVLbHUxTHdta280dFhCRTBMa3poM1E?oc=5",
+   "summary": "草間リチャード敬太、宮田俊哉の冠番組でニコ生初出演 2人の「歌ってみた」コラボ動画披露 山陽新聞",
+   "outlet": "山陽新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-15T03:29:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": null,
    "picked": false
   },
@@ -4407,9 +4574,9 @@
   },
   {
    "id": "705ca5675925e36b",
-   "title": "大間原発など３件初認定 新設の公的融資制度―経産省：時事ドットコム",
+   "title": "大間原発など３件初認定 新設の公的融資制度―経産省",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10YkpuRnJmRllmZzRLeS04VGlNYUtHQ20xZHU5N0xzWTNzNHhOdWdfdkJjRkREdVdYTllyWHd4UVp2Tk4zcFNBZXd1SHlPbHl6NFpsWE1zaDFOQi1YN0lpcHVnZw?oc=5",
-   "summary": "大間原発など３件初認定 新設の公的融資制度―経産省：時事ドットコム 時事ドットコム",
+   "summary": "大間原発など３件初認定 新設の公的融資制度―経産省 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -4560,20 +4727,6 @@
    "picked": false
   },
   {
-   "id": "435a44c236d7bcf4",
-   "title": "ユ・スンホ×エル共演、全話で同時間帯視聴率1位を記録 韓国時代劇「仮面の王 イ・ソン」の魅力に迫る",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRktEZ3J3cHBWQUVVcUhYWk5kbFMwcUhScmFWdWFhbVp1VlJrZ2dHaTQ3WUZUc0xPYjBnWTBvZ2w2ZkJJbGN4a0ZTRWlmUQ?oc=5",
-   "summary": "ユ・スンホ×エル共演、全話で同時間帯視聴率1位を記録 韓国時代劇「仮面の王 イ・ソン」の魅力に迫る WEBザテレビジョン",
-   "outlet": "WEBザテレビジョン",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-15T03:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "4a9756c613b81f63",
    "title": "〈本音のコラム〉膨張する自衛隊の「陰」 鎌田慧（ルポライター）",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0taGNyNXV5SXBjc2pObGh3MEktd3o1UWdFajk5Y1dTUW1NVk9yS0pTT0hFcy1LcUJGMUFvWVNfM2ZaelBTZm1CbFJBTTlQUXVGNUZr?oc=5",
@@ -4581,6 +4734,20 @@
    "outlet": "東京新聞",
    "feed": "東京新聞",
    "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T03:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "435a44c236d7bcf4",
+   "title": "ユ・スンホ×エル共演、全話で同時間帯視聴率1位を記録 韓国時代劇「仮面の王 イ・ソン」の魅力に迫る",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMRktEZ3J3cHBWQUVVcUhYWk5kbFMwcUhScmFWdWFhbVp1VlJrZ2dHaTQ3WUZUc0xPYjBnWTBvZ2w2ZkJJbGN4a0ZTRWlmUQ?oc=5",
+   "summary": "ユ・スンホ×エル共演、全話で同時間帯視聴率1位を記録 韓国時代劇「仮面の王 イ・ソン」の魅力に迫る WEBザテレビジョン",
+   "outlet": "WEBザテレビジョン",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
    "lang": "ja",
    "published": "2026-12-15T03:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
@@ -4649,6 +4816,20 @@
    "picked": false
   },
   {
+   "id": "27228c6eab4d78c8",
+   "title": "KDDI、ローソン常設のドローンで送配電設備の遠隔点検に成功",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdTlWS3Jzc24yZDJUdXRJc2RJcS0zd1pOclZBRUJydkVaRm94dUVmczJiYVJwMXYwbmJjbTByQThDT3pua1RYeE5uYlBLYUhvZkcwLVhoZTAtbzZ5SGJGbllwdXhLMlBGMG9weE5nYnYwbjNOdmZRRnE5Q2d3X3k4StIBfEFVX3lxTFBZQ1h2VmU2OTlkS2tycUFwVkdDdzRIWWtZTjU0WWlPNXlZRkUxLXk3bjVQMkZONkFULVRhQlJuTU9LSFNzVUkwT1ZZOUtHZUJJUFVJQWJkek9nM2l3VGV1ZXBnSmFQQVJPWE1jcTFuWlNSTjc0cEUweEU3U3Y?oc=5",
+   "summary": "KDDI、ローソン常設のドローンで送配電設備の遠隔点検に成功 ｄメニューニュース",
+   "outlet": "ｄメニューニュース",
+   "feed": "Googleニュース：KDDI",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-15T02:49:31Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "61fbf6235f927d03",
    "title": "ロシアがNATO侵攻へ「地ならし」か…英仏首脳の「流出会話」を拡散する狙い",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZ20wM0N3OGRvVW1pQXNuMHl5ZEJKcHJ0Qm9yN0c2Sl9HZUlDSFFOZ0ZGLWNWeVI3ZnNBLThQQ3lWZTNvSHFUd3l6TnF1QmplZVEzY0RYQ3BsQQ?oc=5",
@@ -4695,20 +4876,6 @@
    "image": "https://imgopt.asahi.com/ogp/AS20261212003748_comm.jpg"
   },
   {
-   "id": "f7cb02ea9cb465bc",
-   "title": "ヘンリー王子の称号剝奪が新たな火種に？ ウィリアム皇太子が直面する「わが子」の問題",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAySmpSMEd0eXVFXzVHNlFVMVBqZU5mQm13U2J4WHAzZ25xNmpHRFNHTUVpa2ptdS1vb1hET2ZteHo0TmRUcnJ3T20zUGxqNTZQTzZLSHI0LVFUQkhCb3NDNF9CamE1RWM?oc=5",
-   "summary": "ヘンリー王子の称号剝奪が新たな火種に？ ウィリアム皇太子が直面する「わが子」の問題 ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-15T02:32:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "5ba72f8db2bbafa9",
    "title": "ヘンリー王子の称号剝奪が新たな火種に？ ウィリアム皇太子が直面する「わが子」の問題",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tN0pKajFSX3ZnUVhUcV82N28zZzlobElRYnBBU0Y5dzFsVGpER1RjQVhVTmUxVG1xNnp1U2FpcmU3QXFqMzNnMVVNcHN0RTB6VWdMU3ZtVWhkUQ?oc=5",
@@ -4719,6 +4886,20 @@
    "lang": "ja",
    "published": "2026-12-15T02:32:00Z",
    "first_seen": "2026-12-15T09:20:00Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "f7cb02ea9cb465bc",
+   "title": "ヘンリー王子の称号剝奪が新たな火種に？ ウィリアム皇太子が直面する「わが子」の問題",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAySmpSMEd0eXVFXzVHNlFVMVBqZU5mQm13U2J4WHAzZ25xNmpHRFNHTUVpa2ptdS1vb1hET2ZteHo0TmRUcnJ3T20zUGxqNTZQTzZLSHI0LVFUQkhCb3NDNF9CamE1RWM?oc=5",
+   "summary": "ヘンリー王子の称号剝奪が新たな火種に？ ウィリアム皇太子が直面する「わが子」の問題 ニューズウィーク日本版",
+   "outlet": "ニューズウィーク日本版",
+   "feed": "ニューズウィーク日本版",
+   "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-15T02:32:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": null,
    "picked": false
   },
@@ -4914,6 +5095,20 @@
    "picked": false
   },
   {
+   "id": "eecc21c1efbb5aa7",
+   "title": "ノーベル賞の裏方に「江戸っ子1号」の職人技 柏市の岡本硝子が実現した高圧に耐えるガラス容器",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVV3RuSExjb0VBTXlPWlZMYUtWbjhRcUNNa3NLc00zOVFtb1M0UFRncnFHeU5DUl9zSlpFdHhKcXJxSXEySDU3b3hSQUV1VXMyLVFR?oc=5",
+   "summary": "ノーベル賞の裏方に「江戸っ子1号」の職人技 柏市の岡本硝子が実現した高圧に耐えるガラス容器 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T02:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "5c5f5f95bbde8daa",
    "title": "ファーウェイ、約15％薄くなった「HUAWEI WATCH D3 ウェアラブル血圧計」発表 運動前後の測定も対応",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2162637.html",
@@ -4937,20 +5132,6 @@
    "outlet": "ソフトバンク",
    "feed": "Googleニュース：通信キャリア",
    "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-15T02:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "eecc21c1efbb5aa7",
-   "title": "ノーベル賞の裏方に「江戸っ子1号」の職人技 柏市の岡本硝子が実現した高圧に耐えるガラス容器",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVV3RuSExjb0VBTXlPWlZMYUtWbjhRcUNNa3NLc00zOVFtb1M0UFRncnFHeU5DUl9zSlpFdHhKcXJxSXEySDU3b3hSQUV1VXMyLVFR?oc=5",
-   "summary": "ノーベル賞の裏方に「江戸っ子1号」の職人技 柏市の岡本硝子が実現した高圧に耐えるガラス容器 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
    "lang": "ja",
    "published": "2026-12-15T02:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
@@ -4987,9 +5168,9 @@
   },
   {
    "id": "aba2299d7261f69c",
-   "title": "トランプ氏、高市氏に執務室案内 予定外の個別接触：時事ドットコム",
+   "title": "トランプ氏、高市氏に執務室を案内 予定外、同行筋「特別な関係」強調",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kcWNKQ1FjbFExT3ltLUVwVVlfYlZIQkYtVnRsaThCM2E5UTRyVi03N3BzRnNNWF9ZdEo2SmgtT3JEVG9BU1k2dW5PZXN5U1lVNkgxNHVfS2lyUFhNRTk4VUwxVQ?oc=5",
-   "summary": "トランプ氏、高市氏に執務室案内 予定外の個別接触：時事ドットコム 時事ドットコム",
+   "summary": "トランプ氏、高市氏に執務室を案内 予定外、同行筋「特別な関係」強調 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -5114,6 +5295,34 @@
    "picked": false
   },
   {
+   "id": "062c858a9e483a76",
+   "title": "「去年のそうめん」って食べられる？ 三輪そうめんの産地に尋ねてわかった、意外な食文化",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzeC1jV1I0UFhuV3UyZFVWVmF6b1NXemhvTXQ4ZTlObC1rM1JScnpiVFYyVWpnS3dnaml1MzY3RVhjb0RZc1M5ZFZ3YzhSTF9jcmVn?oc=5",
+   "summary": "「去年のそうめん」って食べられる？ 三輪そうめんの産地に尋ねてわかった、意外な食文化 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T01:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "266bbb455c20d838",
+   "title": "【紀の善 神楽坂】惜しまれつつ閉店した神楽坂の名物甘味処が、かつての味ともてなしを受け継ぎ復活｜ぐるり東京",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FU2dPMzlJemhuSFA0Sk42X1NIUFl6Z1o4S0NETTFhQ1dpYVJISlpvNFRzTEZ1TzJmQ3ZxaURkR0dpRW85SEV6aHlsUDZ3QllqYVBJ?oc=5",
+   "summary": "【紀の善 神楽坂】惜しまれつつ閉店した神楽坂の名物甘味処が、かつての味ともてなしを受け継ぎ復活｜ぐるり東京 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-15T01:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "f85c202949d6e8f0",
    "title": "シャオミ、自動ゴミ収集ドック付きコードレス掃除機「Mijia コードレス掃除機 4 Max」発売 早割で5万9800円",
    "link": "https://k-tai.watch.impress.co.jp/docs/news/2164586.html",
@@ -5153,34 +5362,6 @@
    "outlet": "Infoseek",
    "feed": "Googleニュース：製造・物流のAI",
    "kind": "IT",
-   "lang": "ja",
-   "published": "2026-12-15T01:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "266bbb455c20d838",
-   "title": "【紀の善 神楽坂】惜しまれつつ閉店した神楽坂の名物甘味処が、かつての味ともてなしを受け継ぎ復活｜ぐるり東京",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FU2dPMzlJemhuSFA0Sk42X1NIUFl6Z1o4S0NETTFhQ1dpYVJISlpvNFRzTEZ1TzJmQ3ZxaURkR0dpRW85SEV6aHlsUDZ3QllqYVBJ?oc=5",
-   "summary": "【紀の善 神楽坂】惜しまれつつ閉店した神楽坂の名物甘味処が、かつての味ともてなしを受け継ぎ復活｜ぐるり東京 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-15T01:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "062c858a9e483a76",
-   "title": "「去年のそうめん」って食べられる？ 三輪そうめんの産地に尋ねてわかった、意外な食文化",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzeC1jV1I0UFhuV3UyZFVWVmF6b1NXemhvTXQ4ZTlObC1rM1JScnpiVFYyVWpnS3dnaml1MzY3RVhjb0RZc1M5ZFZ3YzhSTF9jcmVn?oc=5",
-   "summary": "「去年のそうめん」って食べられる？ 三輪そうめんの産地に尋ねてわかった、意外な食文化 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
    "lang": "ja",
    "published": "2026-12-15T01:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
@@ -6068,6 +6249,20 @@
    "picked": false
   },
   {
+   "id": "09ea85dabbce67dc",
+   "title": "【写真・画像】Kis-My-Ft2横尾渉、俳句バトルで史上初の2連覇ねらう 二階堂高嗣は観覧ゲストで出演 | | オリコンニュース",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQUTh4bU1uUTZfVDhQQ3Z3THpwUGJ5XzFsdmVEUjlMQ016ZFh6MmhhemdyY20xN1JQME9ac3RVVG1fd2ZiWFM5OU1wRnBkbXNwb3lPZzhsVGktVWRTSWtQblJJdGU?oc=5",
+   "summary": "【写真・画像】Kis-My-Ft2横尾渉、俳句バトルで史上初の2連覇ねらう 二階堂高嗣は観覧ゲストで出演 | | オリコンニュース 佐賀新聞",
+   "outlet": "佐賀新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-14T21:00:24Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "f0ef17ef0b101661",
    "title": "新スタジアム整備「候補地」に遺跡 「保護の観点を」考古学者ら要望",
    "link": "http://www.asahi.com/articles/ASVDG31PNVDGPPZB001M.html?ref=rss",
@@ -6098,6 +6293,20 @@
    "picked": false,
    "image_checked": true,
    "image": "https://imgopt.asahi.com/ogp/AS20261214004258_comm.jpg"
+  },
+  {
+   "id": "66da161d73d6b346",
+   "title": "怒ると首にかみついたり母を平手打ち…馬喰町事件容疑者の元同級生が明かす、幼少期の激しやすい性格",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rWW56NUlSU040RjdjVzR3enFrWEdpTnQ0Y0s3OVRCeXhjdDk3bHItWmoyc08wdTgzZkV6ckNDcGhJdDdfSGg0MUdic2xSOUI3aHVz?oc=5",
+   "summary": "怒ると首にかみついたり母を平手打ち…馬喰町事件容疑者の元同級生が明かす、幼少期の激しやすい性格 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-14T21:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
   },
   {
    "id": "10c6bb71ec6807f4",
@@ -6162,20 +6371,6 @@
    "picked": false,
    "image_checked": true,
    "image": "https://image.itmedia.co.jp/mobile/articles/2612/14/l_st52693_samusungm-01.jpg"
-  },
-  {
-   "id": "66da161d73d6b346",
-   "title": "怒ると首にかみついたり母を平手打ち…馬喰町事件容疑者の元同級生が明かす、幼少期の激しやすい性格",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9rWW56NUlSU040RjdjVzR3enFrWEdpTnQ0Y0s3OVRCeXhjdDk3bHItWmoyc08wdTgzZkV6ckNDcGhJdDdfSGg0MUdic2xSOUI3aHVz?oc=5",
-   "summary": "怒ると首にかみついたり母を平手打ち…馬喰町事件容疑者の元同級生が明かす、幼少期の激しやすい性格 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-14T21:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
   },
   {
    "id": "c400eb9d00328304",
@@ -6249,6 +6444,78 @@
    "published": "2026-12-14T20:07:37Z",
    "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "ee5f31568c7e4858",
+   "title": "喜べない「消費税減税」その理由の数々 富裕層に恩恵、事業者に負担、新たな出費…結局コストは国民が払う",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12MnFQd21OUTd1RG9rNVpVZVlweTgtZzBUaXlKUlp6TnpRQV9iV2ZGVXFyelZnT2ZHSVRWWlFUOVBiTXludVlMTEVsNUYtSW9iTWxN?oc=5",
+   "summary": "喜べない「消費税減税」その理由の数々 富裕層に恩恵、事業者に負担、新たな出費…結局コストは国民が払う 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-14T20:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "7be0283e81f92fce",
+   "title": "死者も出た「成田闘争」以来のタブーに踏み込む手法、「強制収用」に強い拒否感持つ住民も",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xSDU0SFBtVjBZdTNCWWtjZWNFczZKZXE3Z2k1a2o3Z0I0eUdCUkJoYTJYVExkVDR0TjFPZFJSUnRhU3ExbVFDSkpuclRFTlc4d1pJ?oc=5",
+   "summary": "死者も出た「成田闘争」以来のタブーに踏み込む手法、「強制収用」に強い拒否感持つ住民も 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-14T20:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "d7f9190d08750eb4",
+   "title": "一時的な減税で「2年後」の未来が暗い…小売り現場が予想する「すごい値段」と「上がらないのは給料だけ」",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyX3NtSkpQZEVzTERZYUVXdVJmRERRQ000WXBOM0QxVzVFT0g5dXE4MzFKeVV3dFI2a3dJN3U1U0lZZ0dRR1NEdE9XTG1xcDIyVktZ?oc=5",
+   "summary": "一時的な減税で「2年後」の未来が暗い…小売り現場が予想する「すごい値段」と「上がらないのは給料だけ」 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-14T20:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "b1d1e52ac03820c6",
+   "title": "「引き揚げるカキが全部死んどるような状態で…」広島で2季連続の大量死 原因なお不明、苦悩する生産者",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FdHpET1VJN19XZll3WFVKSDhjdVZ5LW5fSmd5MEd4T2R2MUpfUmdveU1xWHoxQ3daMUFKcnF2N2REa0RSb3Q5S3RMNTVOY2c0SEd3?oc=5",
+   "summary": "「引き揚げるカキが全部死んどるような状態で…」広島で2季連続の大量死 原因なお不明、苦悩する生産者 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-14T20:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "90c649dad7b60321",
+   "title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
+   "link": "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000136.html",
+   "summary": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
+   "outlet": "総務省 報道発表",
+   "feed": "総務省 報道発表",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-14T20:00:00Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg",
+   "tv_match": null,
    "picked": false
   },
   {
@@ -6556,22 +6823,6 @@
    "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
-   "id": "0adcc2def6e368dd",
-   "title": "未来社会を見据えた人とデジタルの関係の在り方に関する研究会（第9回）",
-   "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/09_siryou.html",
-   "summary": "未来社会を見据えた人とデジタルの関係の在り方に関する研究会（第9回）",
-   "outlet": "総務省 報道発表",
-   "feed": "総務省 報道発表",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-14T20:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false,
-   "image_checked": true,
-   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
-  },
-  {
    "id": "4d6e2c85f215f5ac",
    "title": "［ESG徹底予測2027］ソフトバンク、AI時代の人材戦略構築 「楽になるだけでは稼げない」",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmLV9fMmhuTUlra0QzMGJ4TnBqVXZnYkprd1ZwSXQ4T05Jd1JCNGw4Y3dLLU42TjRmY0RtcEx4TzRIb2xoaXlMR2NCWTExdzIzX01qUFQwem4yMU5GajZLMmJDb3RvS2s?oc=5",
@@ -6586,60 +6837,20 @@
    "picked": false
   },
   {
-   "id": "ee5f31568c7e4858",
-   "title": "喜べない「消費税減税」その理由の数々 富裕層に恩恵、事業者に負担、新たな出費…結局コストは国民が払う",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12MnFQd21OUTd1RG9rNVpVZVlweTgtZzBUaXlKUlp6TnpRQV9iV2ZGVXFyelZnT2ZHSVRWWlFUOVBiTXludVlMTEVsNUYtSW9iTWxN?oc=5",
-   "summary": "喜べない「消費税減税」その理由の数々 富裕層に恩恵、事業者に負担、新たな出費…結局コストは国民が払う 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
+   "id": "0adcc2def6e368dd",
+   "title": "未来社会を見据えた人とデジタルの関係の在り方に関する研究会（第9回）",
+   "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/miraishakaiomisueta/09_siryou.html",
+   "summary": "未来社会を見据えた人とデジタルの関係の在り方に関する研究会（第9回）",
+   "outlet": "総務省 報道発表",
+   "feed": "総務省 報道発表",
+   "kind": "通信",
    "lang": "ja",
    "published": "2026-12-14T20:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z",
    "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "7be0283e81f92fce",
-   "title": "死者も出た「成田闘争」以来のタブーに踏み込む手法、「強制収用」に強い拒否感持つ住民も",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9xSDU0SFBtVjBZdTNCWWtjZWNFczZKZXE3Z2k1a2o3Z0I0eUdCUkJoYTJYVExkVDR0TjFPZFJSUnRhU3ExbVFDSkpuclRFTlc4d1pJ?oc=5",
-   "summary": "死者も出た「成田闘争」以来のタブーに踏み込む手法、「強制収用」に強い拒否感持つ住民も 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-14T20:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "d7f9190d08750eb4",
-   "title": "一時的な減税で「2年後」の未来が暗い…小売り現場が予想する「すごい値段」と「上がらないのは給料だけ」",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyX3NtSkpQZEVzTERZYUVXdVJmRERRQ000WXBOM0QxVzVFT0g5dXE4MzFKeVV3dFI2a3dJN3U1U0lZZ0dRR1NEdE9XTG1xcDIyVktZ?oc=5",
-   "summary": "一時的な減税で「2年後」の未来が暗い…小売り現場が予想する「すごい値段」と「上がらないのは給料だけ」 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-14T20:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "b1d1e52ac03820c6",
-   "title": "「引き揚げるカキが全部死んどるような状態で…」広島で2季連続の大量死 原因なお不明、苦悩する生産者",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FdHpET1VJN19XZll3WFVKSDhjdVZ5LW5fSmd5MEd4T2R2MUpfUmdveU1xWHoxQ3daMUFKcnF2N2REa0RSb3Q5S3RMNTVOY2c0SEd3?oc=5",
-   "summary": "「引き揚げるカキが全部死んどるような状態で…」広島で2季連続の大量死 原因なお不明、苦悩する生産者 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-14T20:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z",
-   "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "1e7698dfdeaab986",
@@ -10989,20 +11200,6 @@
    "picked": false
   },
   {
-   "id": "6a9a6779bf83ec39",
-   "title": "月面基地にレーザーで電力を供給…ロッキード・マーティンが公開した未来の無線送電技術とは",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnenBObk9ZMy02VkFYdG9ubmo1VW85UTRORzAwVFZWb0FYd1lTeExoTjJzYVl1ZWJOdnNnQ2gxLTdiUENhUGpyeE9LeVpLclUyU2xaTmVBdjlzakd5Q0NZVEVTRzVycU0?oc=5",
-   "summary": "月面基地にレーザーで電力を供給…ロッキード・マーティンが公開した未来の無線送電技術とは ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-14T08:10:00Z",
-   "first_seen": "2026-12-15T09:21:20Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "d1c2f567f2fe4418",
    "title": "月面基地にレーザーで電力を供給…ロッキード・マーティンが公開した未来の無線送電技術とは",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RcFR3cDMxcWQ2NHAwcE1kaWlJZWNGV29OaElLQkpFQVJHVXNveDJ3THd3bnc3TVpxRlczX0tuMGNUa3VXSE45S2ZKMjNaTmRJV0s3M3hxOUdyUQ?oc=5",
@@ -11013,6 +11210,20 @@
    "lang": "ja",
    "published": "2026-12-14T08:10:00Z",
    "first_seen": "2026-12-14T17:37:39Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "6a9a6779bf83ec39",
+   "title": "月面基地にレーザーで電力を供給…ロッキード・マーティンが公開した未来の無線送電技術とは",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnenBObk9ZMy02VkFYdG9ubmo1VW85UTRORzAwVFZWb0FYd1lTeExoTjJzYVl1ZWJOdnNnQ2gxLTdiUENhUGpyeE9LeVpLclUyU2xaTmVBdjlzakd5Q0NZVEVTRzVycU0?oc=5",
+   "summary": "月面基地にレーザーで電力を供給…ロッキード・マーティンが公開した未来の無線送電技術とは ニューズウィーク日本版",
+   "outlet": "ニューズウィーク日本版",
+   "feed": "ニューズウィーク日本版",
+   "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-14T08:10:00Z",
+   "first_seen": "2026-12-15T09:21:20Z",
    "tv_match": null,
    "picked": false
   },
@@ -11118,10 +11329,10 @@
    "picked": false
   },
   {
-   "id": "f92038b2f918dc69",
-   "title": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 4枚目の写真・画像",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VU1CMjhPOGR1eXE1bUJkM0lhT2NrQzZCOWtMX29uV251TFJhZnQwZm43Z3BMV0k0S3AtTENNdy1LXzMyLUMtVEtUbjZNbWpEWmc5RDNfSnhoY0JZbDNET3JsYU9EMWtGN0JoM2FGa3M1ZjQ?oc=5",
-   "summary": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 4枚目の写真・画像 アニメ！アニメ！",
+   "id": "6c32a8ccc0c583f8",
+   "title": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqNzRkd1Zsb1hKRkJsQUdLQlhfdThvOWJ6dHJtRVU5N3VvcXJPRUEyelhaMnhadDFsbEtva3dpNjFoeVI3dXh6TFFRQjlTdGo5QmRITXl4X0o1S2xvMFM5MGRR?oc=5",
+   "summary": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 アニメ！アニメ！",
    "outlet": "アニメ！アニメ！",
    "feed": "Googleニュース：J:COM",
    "kind": "通信",
@@ -11132,10 +11343,10 @@
    "picked": false
   },
   {
-   "id": "6c32a8ccc0c583f8",
-   "title": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqNzRkd1Zsb1hKRkJsQUdLQlhfdThvOWJ6dHJtRVU5N3VvcXJPRUEyelhaMnhadDFsbEtva3dpNjFoeVI3dXh6TFFRQjlTdGo5QmRITXl4X0o1S2xvMFM5MGRR?oc=5",
-   "summary": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 アニメ！アニメ！",
+   "id": "f92038b2f918dc69",
+   "title": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 4枚目の写真・画像",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10VU1CMjhPOGR1eXE1bUJkM0lhT2NrQzZCOWtMX29uV251TFJhZnQwZm43Z3BMV0k0S3AtTENNdy1LXzMyLUMtVEtUbjZNbWpEWmc5RDNfSnhoY0JZbDNET3JsYU9EMWtGN0JoM2FGa3M1ZjQ?oc=5",
+   "summary": "ディズニープラスのキャンペーンは？2026年12月に使える割引・dポイント特典とお得な入り方 4枚目の写真・画像 アニメ！アニメ！",
    "outlet": "アニメ！アニメ！",
    "feed": "Googleニュース：J:COM",
    "kind": "通信",
@@ -13277,20 +13488,6 @@
    "picked": false
   },
   {
-   "id": "6c9c11d2fdb21116",
-   "title": "玉森裕太「正直めちゃくちゃプレッシャーでした」グループの中心として活動する重圧を吐露 「もし自分が失敗したら…」苦悩から救ってくれた出会いを振り返る",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWmRRYm5Ja05DRHViWFRMdkZIUjdWejF2c1FrMGhoa2N5c25qbGZnR3ZLZmxJMXFVcTR4RXhkSzd0TE9sNDR3MEs3VG9iQ3N3VFpBal93N0NYa1RlaW1hR2dJQzU?oc=5",
-   "summary": "玉森裕太「正直めちゃくちゃプレッシャーでした」グループの中心として活動する重圧を吐露 「もし自分が失敗したら…」苦悩から救ってくれた出会いを振り返る entax（エンタックス）",
-   "outlet": "entax（エンタックス）",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-14T02:00:00Z",
-   "first_seen": "2026-12-14T17:37:39Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "faf3d37219a81565",
    "title": "「物語」にとらわれず、世界を味わうために…人間が生きる「5つの遊びのモード」それぞれに魅力と危うさ | WEBアステイオン",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QaHZ4bUs1Rjg1cnNmdlY2UGlqc2VhcndkeWNvZ3ltSWdLTTZWZUlUQURfX2pMRnctZjVyMkxSWmd0eDVyX2lXM3RiUF96c1lsVlhxSEp0NGFJQQ?oc=5",
@@ -13298,6 +13495,20 @@
    "outlet": "ニューズウィーク日本版",
    "feed": "ニューズウィーク日本版",
    "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-14T02:00:00Z",
+   "first_seen": "2026-12-14T17:37:39Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "6c9c11d2fdb21116",
+   "title": "玉森裕太「正直めちゃくちゃプレッシャーでした」グループの中心として活動する重圧を吐露 「もし自分が失敗したら…」苦悩から救ってくれた出会いを振り返る",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tWmRRYm5Ja05DRHViWFRMdkZIUjdWejF2c1FrMGhoa2N5c25qbGZnR3ZLZmxJMXFVcTR4RXhkSzd0TE9sNDR3MEs3VG9iQ3N3VFpBal93N0NYa1RlaW1hR2dJQzU?oc=5",
+   "summary": "玉森裕太「正直めちゃくちゃプレッシャーでした」グループの中心として活動する重圧を吐露 「もし自分が失敗したら…」苦悩から救ってくれた出会いを振り返る entax（エンタックス）",
+   "outlet": "entax（エンタックス）",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
    "lang": "ja",
    "published": "2026-12-14T02:00:00Z",
    "first_seen": "2026-12-14T17:37:39Z",
@@ -15074,6 +15285,20 @@
    "picked": false
   },
   {
+   "id": "a984f85257f5866d",
+   "title": "ネットにつながらない新「INFOBAR」誰が買っている？ 「想定以上の予約」の背景、KDDIに聞いた",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3QXI5eEduaU1Od21FZ2JxdVA4cWZ5TzFmZkFSd3hfRE1zXzR4Yjl2enlrdDBZM3ZtbFdYbUE2bm1qSEN3c09TdV96NVc?oc=5",
+   "summary": "ネットにつながらない新「INFOBAR」誰が買っている？ 「想定以上の予約」の背景、KDDIに聞いた NewsPicks",
+   "outlet": "NewsPicks",
+   "feed": "Googleニュース：KDDI",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-13T22:11:07Z",
+   "first_seen": "2026-12-15T09:35:22Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "55b63cc1d171f5b8",
    "title": "ネットにつながらない新「INFOBAR」誰が買っている？ 「想定以上の予約」の背景、KDDIに聞いた (ITmedia NEWS)",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONVZaaHY5eGFVVnBiMUhvZDhEUnNxMV9FalRJY0owcW5UeHZGVm5KOS1NZkJtVHRjRmhQRko2WHY2VXY2ZFR6SExYT2tVYXppaDFyUTVRUzdfbjFPTDhKbDlhdDZhT2FCaGRtVkdHNDZISER4c3BReTcxNGRGMUdYTzFaN3lISzN1RVNlMEN3?oc=5",
@@ -15990,20 +16215,6 @@
    "picked": false
   },
   {
-   "id": "afe84f172c49cf6a",
-   "title": "KDDIがドローンのオンデマンドサービス、全国1000カ所のポート設置を目指す",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kb24yUks0elhmaU1NWEt6c1ZXdzd4c2YzelItRzM1YU1yemZfcF9PSk85SmtRUHE3aU9BTlhIdU9iX3JMN0NfQ3NYNEF4SGpuUldRNU5OeU5LWnRHSUxTU1RIb2hfME0?oc=5",
-   "summary": "KDDIがドローンのオンデマンドサービス、全国1000カ所のポート設置を目指す 日経クロステック",
-   "outlet": "日経クロステック",
-   "feed": "Googleニュース：KDDI",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-13T20:00:00Z",
-   "first_seen": "2026-12-14T01:59:21Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "9c1709afb39c8a49",
    "title": "とあるビルの登記簿調べたら、中国系「幽霊会社」がゾロゾロ…在留資格不正取得の温床か？",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4yN0s0Vlc3VS1wM2dmaC0weUgzcnVxVHBhN19tNzd5V1lrelJxS0ZUanVfUDNxTHZGZERBTUoyX3Z6Qkg3aENxQzBpRWtPV1cwQmJj?oc=5",
@@ -16028,6 +16239,20 @@
    "lang": "ja",
    "published": "2026-12-13T20:00:00Z",
    "first_seen": "2026-12-14T17:37:39Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "afe84f172c49cf6a",
+   "title": "KDDIがドローンのオンデマンドサービス、全国1000カ所のポート設置を目指す",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kb24yUks0elhmaU1NWEt6c1ZXdzd4c2YzelItRzM1YU1yemZfcF9PSk85SmtRUHE3aU9BTlhIdU9iX3JMN0NfQ3NYNEF4SGpuUldRNU5OeU5LWnRHSUxTU1RIb2hfME0?oc=5",
+   "summary": "KDDIがドローンのオンデマンドサービス、全国1000カ所のポート設置を目指す 日経クロステック",
+   "outlet": "日経クロステック",
+   "feed": "Googleニュース：KDDI",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-13T20:00:00Z",
+   "first_seen": "2026-12-14T01:59:21Z",
    "tv_match": null,
    "picked": false
   },
@@ -40043,7 +40268,9 @@
    "published": "2026-12-10T12:00:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210003731_comm.jpg"
   },
   {
    "id": "6131da7c03296a86",
@@ -40147,7 +40374,9 @@
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56aHJjb0h3cmZvcVI2cXdDMjhLRlduX1R6RlVneC0yWVBxalFIX3liV3Bpa3lwdnc0VHlyX3B3V2xRd3RBa1hTdVVEX1ZkQQ?oc=5",
     "score": 0.37
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210004279_comm.jpg"
   },
   {
    "id": "98a7c38bfed345ba",
@@ -40367,7 +40596,9 @@
    "published": "2026-12-10T11:08:42Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210003945_comm.jpg"
   },
   {
    "id": "f60beb39e8e56d78",
@@ -40466,7 +40697,9 @@
    "published": "2026-12-10T11:00:11Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/787/01.jpg"
   },
   {
    "id": "1bd9e8a57b72e784",
@@ -40485,7 +40718,9 @@
     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9OelAtbmNZVm1VM0hFNkc0QzRDT2FxR2ZCcWJ6MURiT0J2SnRjMVJDMGdFRnRrT0k5S1Z2eV9rOWJtNnBjenZCMXEtWHBBOE56OXc4Zzg4RVg1VUI1eGxWdGV2QlUxY3J3Wk5TMXFQLUxldk53c3l1TXpR?oc=5",
     "score": 0.39
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20260625005131_comm.jpg"
   },
   {
    "id": "5a3509c04bc59604",
@@ -40686,7 +40921,9 @@
    "published": "2026-12-10T10:26:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/cover_news093.jpg"
   },
   {
    "id": "fc280f9030fb34a3",
@@ -40714,7 +40951,9 @@
    "published": "2026-12-10T10:25:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/76885019_6.jpg"
   },
   {
    "id": "0d7a9129be51d17a",
@@ -40785,7 +41024,9 @@
    "published": "2026-12-10T10:13:30Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210003744_comm.jpg"
   },
   {
    "id": "a4d4e4bf10b13eb4",
@@ -40968,7 +41209,9 @@
    "published": "2026-12-10T10:00:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/cover_news089.jpg"
   },
   {
    "id": "f4a81a0a82ca75f5",
@@ -41168,7 +41411,9 @@
    "published": "2026-12-10T09:40:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80186660_6.jpg"
   },
   {
    "id": "186cc7b1c283533d",
@@ -41215,7 +41460,9 @@
    "published": "2026-12-10T09:35:36Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/769/3322.jpg"
   },
   {
    "id": "980b9f82b8894677",
@@ -41477,7 +41724,9 @@
    "published": "2026-12-10T09:00:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261208001315_comm.jpg"
   },
   {
    "id": "1f1f27015422909e",
@@ -41505,7 +41754,9 @@
    "published": "2026-12-10T08:57:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/l_asa_geo_01.jpg"
   },
   {
    "id": "cc0d129844f9ba1c",
@@ -41547,7 +41798,9 @@
    "published": "2026-12-10T08:40:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/591/01.jpg"
   },
   {
    "id": "eae9f87a3113a5c8",
@@ -41575,7 +41828,9 @@
    "published": "2026-12-10T08:36:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/l_asa_elecom_01.jpg"
   },
   {
    "id": "624ec8d007dae03d",
@@ -41617,7 +41872,9 @@
    "published": "2026-12-10T08:25:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/l_asa_sumaotoku_01.jpg"
   },
   {
    "id": "a0d5c5fd598410b2",
@@ -41673,7 +41930,9 @@
    "published": "2026-12-10T08:17:18Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210003279_comm.jpg"
   },
   {
    "id": "bf0cd961adf55dad",
@@ -42040,7 +42299,9 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1wUlR4R0JTbWVIeDYzZUFSNFU3ZURla1hSWTVCc2ozUS1yNzcwX0ZKMGljenNoZWR4cFliSWtsYzlYdWVQU0ZHMDJXOXlhOUtoRDFydkxUWQ?oc=5",
     "score": 0.39
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261210003027_comm.jpg"
   },
   {
    "id": "dd6d97198008ec43",
@@ -42138,7 +42399,9 @@
    "published": "2026-12-10T07:19:30Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/673/kv.jpg"
   },
   {
    "id": "1815be9c95c2ee95",
@@ -42214,7 +42477,9 @@
    "published": "2026-12-10T07:12:34Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/559/05.jpg"
   },
   {
    "id": "ab589ce31b3dec88",
@@ -42299,7 +42564,9 @@
    "published": "2026-12-10T06:57:49Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/610/70.jpg"
   },
   {
    "id": "2d623701c834542b",
@@ -42341,7 +42608,9 @@
    "published": "2026-12-10T06:44:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80148135_6.jpg"
   },
   {
    "id": "fb6bd6c707d10775",
@@ -42441,7 +42710,9 @@
    "published": "2026-12-10T06:01:54Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/623/00.png"
   },
   {
    "id": "a30a1bd2895eb507",
@@ -42469,7 +42740,9 @@
    "published": "2026-12-10T06:01:46Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/599/01.jpg"
   },
   {
    "id": "a25cd544f4cd9919",
@@ -42613,7 +42886,9 @@
    "published": "2026-12-10T05:51:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/l_asa_docomo_01.jpg"
   },
   {
    "id": "e052ea68351911a4",
@@ -42657,7 +42932,9 @@
    "published": "2026-12-10T05:46:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80186694_6.jpg"
   },
   {
    "id": "869ff9f0c47c6081",
@@ -42671,7 +42948,9 @@
    "published": "2026-12-10T05:43:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/75966105_6.jpg"
   },
   {
    "id": "10abaf161e1218c0",
@@ -43366,7 +43645,9 @@
    "published": "2026-12-10T04:24:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/l_asa_pokeoshogatsu_01.jpg"
   },
   {
    "id": "032f3c49400bbcce",
@@ -46034,7 +46315,9 @@
    "published": "2026-12-10T00:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6afb12016e6c-1794839041.jpg?resize=1920%2C1440"
   },
   {
    "id": "a65049fa218bf80a",
@@ -46048,7 +46331,9 @@
    "published": "2026-12-09T23:55:30Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b19d97a-1796856186.jpg?resize=1920%2C1440"
   },
   {
    "id": "cf95240abe5f7d08",
@@ -46209,7 +46494,9 @@
    "published": "2026-12-09T23:29:19Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2308511755-1796858884.jpg?resize=1200%2C675"
   },
   {
    "id": "bdf560f0bc9a7961",
@@ -46381,7 +46668,9 @@
    "published": "2026-12-09T22:59:20Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c4f464b6-1796850932.jpg?resize=1920%2C1440"
   },
   {
    "id": "55fe8a0949471c06",
@@ -46584,7 +46873,9 @@
    "published": "2026-12-09T22:26:58Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b19c393eb04-1796850579.jpg?resize=1920%2C1440"
   },
   {
    "id": "188ab27e1749b51d",
@@ -46612,7 +46903,9 @@
    "published": "2026-12-09T22:24:55Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796855080.jpg?resize=1920%2C1080&quality=80"
   },
   {
    "id": "d3309572863da316",
@@ -46711,7 +47004,9 @@
    "published": "2026-12-09T22:18:06Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796854676.jpg?resize=1920%2C1080&quality=80"
   },
   {
    "id": "2d324f6d1ba1bb4e",
@@ -46758,7 +47053,9 @@
    "published": "2026-12-09T22:10:15Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T202756Z_1176943527_UP1EMC91KN5AV_RTRMADP_3_SOCCER-CHAMPIONS-ARS-RMA-1796851775.jpg?resize=1913%2C1080"
   },
   {
    "id": "4081372122fd97ae",
@@ -46772,7 +47069,9 @@
    "published": "2026-12-09T22:10:12Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-09-at-22.00.22-1796853751.png?resize=1200%2C675"
   },
   {
    "id": "ba0346aeafa7ac3b",
@@ -46872,7 +47171,9 @@
    "published": "2026-12-09T22:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261209001106_comm.jpg"
   },
   {
    "id": "d2e43985263a3689",
@@ -46886,7 +47187,9 @@
    "published": "2026-12-09T22:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261208001897_comm.jpg"
   },
   {
    "id": "1d58701b20ee752c",
@@ -47082,7 +47385,9 @@
    "published": "2026-12-09T21:51:24Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796853051.jpg?resize=1920%2C1080&quality=80"
   },
   {
    "id": "dd067dc9e5a0c45b",
@@ -47272,7 +47577,9 @@
    "published": "2026-12-09T21:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/10/cover_news061.jpg"
   },
   {
    "id": "01d91cbf08c6dc3b",
@@ -47286,7 +47593,9 @@
    "published": "2026-12-09T21:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261209003372_comm.jpg"
   },
   {
    "id": "a2ddac6863704d81",
@@ -47305,7 +47614,9 @@
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RLVdHMGFvLXZvTnl2WnZ4ZGJOc2FKNVp2MXhaRjBNSFEwU1VKenlOY0JVdm5zVnpCQ25zUHQ1S0hUcU5raTc1SzdPM3U1dGhOc2FlTlNubzZLaXc1eVE?oc=5",
     "score": 0.39
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261209003813_comm.jpg"
   },
   {
    "id": "76a30b789d1089b4",
@@ -47390,7 +47701,9 @@
    "published": "2026-12-09T20:30:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261208003620_comm.jpg"
   },
   {
    "id": "e97c3a69e4b8bcd4",
@@ -47433,7 +47746,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "f85a4b1874cabaec",
@@ -47447,7 +47762,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T22:59:54Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "c574006896405399",
@@ -47461,7 +47778,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "26e09b9a253c546c",
@@ -47475,7 +47794,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "87e832fd5ff56bc4",
@@ -47489,7 +47810,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "7975c18acdd43ef3",
@@ -47503,7 +47826,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "60e4e47c81c062b0",
@@ -47517,7 +47842,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "02b76f716fd02292",
@@ -47578,7 +47905,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "7252b176469fcb67",
@@ -47606,7 +47935,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "dd1053767b765d6e",
@@ -47620,7 +47951,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "f9905dbc766e343f",
@@ -47634,7 +47967,9 @@
    "published": "2026-12-09T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "aeda9f032de6f76d",
@@ -47653,7 +47988,9 @@
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOUG9jSE9Jb2VzSUUwcF9kNWlsMzNEWXJZOUt3UDIwRjJtb0RCSFRJc2lhaHRWMmFOb0xJeTZib1N5QXJhLVFlbGNrOHZ4NG1xajFhLTdwbw?oc=5",
     "score": 0.35
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "421d5455b462409f",
@@ -47710,7 +48047,9 @@
    "published": "2026-12-09T19:47:32Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://s.france24.com/media/display/081e840a-f409-11f1-adbc-efe0e62d6892/w:1280/p:16x9/000-328E4MK.jpg"
   },
   {
    "id": "b42ceaabb09046ba",
@@ -47985,7 +48324,9 @@
    "published": "2026-12-09T18:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80042031_6.jpg"
   },
   {
    "id": "ee4e5429847c732b",
@@ -48331,7 +48672,9 @@
    "published": "2026-12-09T15:52:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/79753046_6.jpg"
   },
   {
    "id": "698e0be520451644",
@@ -48474,7 +48817,9 @@
    "published": "2026-12-09T15:04:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": "unknown",
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80178117_6.jpg"
   },
   {
    "id": "b096fb01d3514dbf",
@@ -48503,7 +48848,9 @@
    "published": "2026-12-09T15:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/206/aura.jpg"
   },
   {
    "id": "01ed1b84415baca9",
@@ -48517,7 +48864,9 @@
    "published": "2026-12-09T15:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/979/1.jpg"
   },
   {
    "id": "f568fed356b5f230",
@@ -48531,7 +48880,9 @@
    "published": "2026-12-09T15:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2162/188/05.jpg"
   },
   {
    "id": "ac783d33cafbbd81",
@@ -55233,7 +55584,9 @@
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XSEltS0hOX3J6bWVVSzhnZXIzWGNxMW9lRkdPVzg3cXM3RzZZZUNqdmFKVUNDWEhsYkIzT2RuSDh2cll2UlRfZ0l4YUFUUQ?oc=5",
     "score": 0.68
    },
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261209000115_comm.jpg"
   },
   {
    "id": "8d0c00a1a985225f",
@@ -55247,7 +55600,9 @@
    "published": "2026-12-09T03:19:54Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/126/sub.png"
   },
   {
    "id": "7337d5d9a5da8d5e",
@@ -55275,7 +55630,9 @@
    "published": "2026-12-09T03:11:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://image.itmedia.co.jp/mobile/articles/2612/09/cover_news056.jpg"
   },
   {
    "id": "ac54b14a57659082",
@@ -55317,7 +55674,9 @@
    "published": "2026-12-09T03:09:35Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://k-tai.watch.impress.co.jp/img/ktw/list/2163/143/Holiday_Sweaters.jpg"
   },
   {
    "id": "04eeb5f95c919df3",
@@ -55374,7 +55733,9 @@
    "published": "2026-12-09T03:00:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261209000840_comm.jpg"
   },
   {
    "id": "93282396a708b0d6",
@@ -55388,7 +55749,9 @@
    "published": "2026-12-09T03:00:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261207004730_comm.jpg"
   },
   {
    "id": "17a27909daa1b23f",
@@ -58745,7 +59108,9 @@
    "published": "2026-12-08T20:00:00Z",
    "first_seen": "2026-12-10T05:47:01Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "dc2d343e9fdfb0b2",
@@ -58759,7 +59124,9 @@
    "published": "2026-12-08T20:00:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "2ee47a5452270117",
@@ -58773,7 +59140,9 @@
    "published": "2026-12-08T20:00:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "97919a90ce9cbc6c",
@@ -58787,7 +59156,9 @@
    "published": "2026-12-08T20:00:00Z",
    "first_seen": "2026-12-09T09:56:40Z",
    "tv_match": null,
-   "picked": false
+   "picked": false,
+   "image_checked": true,
+   "image": "https://www.soumu.go.jp/main_content/000372150.jpg"
   },
   {
    "id": "b4d68e9eab206e4b",
@@ -63190,154 +63561,6 @@
    "first_seen": "2026-12-09T01:54:55Z",
    "tv_match": null,
    "picked": false
-  },
-  {
-   "id": "ec285d8d3053a4d3",
-   "title": "ホークスの公式戦チケットで「小遣い稼ぎ」 ファン会員が転売の疑い",
-   "link": "http://www.asahi.com/articles/ASVD832CFVD8TIPE00PM.html?ref=rss",
-   "summary": "",
-   "outlet": "朝日新聞",
-   "feed": "朝日新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-08T09:35:00Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "e0daf4e4823771c3",
-   "title": "アンカー、睡眠特化型イヤホン「Anker Sleep Earbuds 4」15日発売 27年1月から前倒し",
-   "link": "https://k-tai.watch.impress.co.jp/docs/news/2162792.html",
-   "summary": "アンカー・ジャパンは、睡眠特化型ワイヤレスイヤホン「Anker Sleep Earbuds 4」を12月15日に発売する。価格は3万4990円。",
-   "outlet": "ケータイ Watch",
-   "feed": "ケータイ Watch",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-08T09:34:13Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "8d61f47be8e497d1",
-   "title": "首都圏のホームドア整備「前倒しへ技術開発」…JR東日本・喜勢陽一社長「極めて重要な責務」",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFaFN6dFp4c3piOS1PYTA2NXN5UHNPNURXV2tMRU5tUGlRc0FjVFYtb25ydng4WnBEc2tLUDFhMWw1UzhDa0x0aEVfbDJrNC1raDlv?oc=5",
-   "summary": "首都圏のホームドア整備「前倒しへ技術開発」…JR東日本・喜勢陽一社長「極めて重要な責務」 東京新聞",
-   "outlet": "東京新聞",
-   "feed": "東京新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-08T09:31:24Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "10f530bf8ee12316",
-   "title": "シークレット声優は宮田俊哉！15周年のアニメ最新作「カードファイト!! ヴァンガード ベールリフト」は配信世界を舞台にカードファイト",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0b0VmdXZsUVAyV3RWZjNqdk5rZ2pWdXZaMHRvR1hISzFKSGFnY2NYQllpQUY4a0I5TjJ1MGdIOW44VmNPZ1BRQW93V2V3WmlmOTdqRl9MTG5mY1RLYTBhcC1n?oc=5",
-   "summary": "シークレット声優は宮田俊哉！15周年のアニメ最新作「カードファイト!! ヴァンガード ベールリフト」は配信世界を舞台にカードファイト アニメ！アニメ！",
-   "outlet": "アニメ！アニメ！",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-08T09:30:03Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "c69df0e1d9e5c274",
-   "title": "テイラー・スウィフトさんに妊娠説、臆測が過熱",
-   "link": "https://www.cnn.co.jp/showbiz/35256018.html?ref=rss",
-   "summary": "米歌手テイラー・スウィフトさんは世界でおそらく一番有名な女性として、女性や名声、成功に対する社会の複雑なイメージの方向性を常に指し示す存在といえる。その姿をとらえた画像も（ウェディングドレスの写真は別として）至る所で見かける。だがこの1週間に、ハリウッド・リポーター誌主催のイベントで見せたミニドレス姿の写真と、ゆったりしたニットでフットボールの試合を観戦した映像が流れ、「妊娠しているのでは」とい...",
-   "outlet": "CNN.co.jp",
-   "feed": "CNN.co.jp",
-   "kind": "国際",
-   "lang": "ja",
-   "image": "https://www.cnn.co.jp/storage/2026/12/08/8db53bfc3f16d703fa921924e43708ea/t/768/512/d/cnn-L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXg5ZWY5bnQwMDAwM2I2dDJuNHdwODA4-L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDkwZTVuazAwM3IyOHFkOTA2ZTZ0NXo_.jpg",
-   "published": "2026-12-08T09:30:00Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "9a4c791316bc1e4d",
-   "title": "「私的訓練」後に２０代自衛隊員死亡 山中で暴行か、長野県警が捜査",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Na0I1TkdpTy1TTGFlN2hnOVZjdGtXdXdubmM5cndMaGIzNkFzXzRtQUF5aXlzX3FQRXZEcTlUN21BZzVSUFJ1d0RyOHg4ODREa2JVM1NTN0FGbV9EUnNIZmNOQQ?oc=5",
-   "summary": "「私的訓練」後に２０代自衛隊員死亡 山中で暴行か、長野県警が捜査 時事ドットコム",
-   "outlet": "時事ドットコム",
-   "feed": "時事ドットコム",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-08T09:30:00Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": {
-    "title": "【自衛隊“私的訓練”】死亡の隊員 訓練後に体調不良もすぐ病院に連れて行かず レンジャー養成訓練の元教官「考えられない」【news23】",
-    "outlet": "TBS NEWS DIG",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ld0NYb2daMDNnT0Zrb1NubzBzemN1OGdVNDFubWNpS1lSMUhTeVVCMEJPcnRWVFJTd3M0Q05IVXJHbTNsYUlIYXBoTUxyQ2VkXzM1VTJjWQ?oc=5",
-    "score": 0.4
-   },
-   "picked": false
-  },
-  {
-   "id": "11fd761510c8509a",
-   "title": "RBA interest rates: Reserve Bank governor says ‘difficult year’ ahead despite board decision to keep cash rate on hold",
-   "link": "https://www.theguardian.com/australia-news/2026/dec/08/reserve-bank-australia-rba-interest-rates-decision-december-2026",
-   "summary": "At final meeting of 2026, Reserve Bank of Australia board held its official cash rate at 4.85%, avoiding a sixth rate hike in a year Get our breaking news email , free app or daily news podcast The Reserve Bank has held its official cash rate at 4.85%, with governor Michele Bullo…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/a2c798ad4ad83fbc95cfdf2c00d1bbc6f6d9275d/250_0_2500_2000/master/2500.jpg?width=140&quality=85&auto=format&fit=max&s=c99f6775784872d006685d31ff60421c",
-   "published": "2026-12-08T09:26:48Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "118c46724326ddae",
-   "title": "防衛関連費にＡＩ・宇宙 政府、ＧＤＰ比かさ増し狙う：時事ドットコム",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PeVFqWFB3Ni1nU2JBd0Y2bGV0TXpXbldkXzRaTDNVajh2ZGc1UGhxSW5RR1A3RE5fTnc2ZXdhREp4SGFXdHFYd0lEdHZpRmF3dGVneFFOWGpJRlA4c1lQMGRLMA?oc=5",
-   "summary": "防衛関連費にＡＩ・宇宙 政府、ＧＤＰ比かさ増し狙う：時事ドットコム 時事ドットコム",
-   "outlet": "時事ドットコム",
-   "feed": "時事ドットコム",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-08T09:25:00Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "dab0fb9efcbc0299",
-   "title": "Free introduces outdoor antenna in expanded 5G FWA offer",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamdVUEY3a1ZTa3g2SHBUeWs0TDliZ1A3VExBRHdlUDBBQTRnaEwteTZkVHpZNmswLXNxYUZmdDMweEhwQnlFWFZSSkotYmtrUzZkZ21YSV8ySW1RcmpjZmliczBfZzVqVDZKdmJfaGNxaFdjZlh4NEhEY19yanAyV2dLTDZfc0cyRWpTLTlNaHR4TnlUUHRkbGlwTzBDSV85?oc=5",
-   "summary": "Free introduces outdoor antenna in expanded 5G FWA offer Telecompaper",
-   "outlet": "Telecompaper",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-08T09:22:22Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "c0301c5f6c18fdbc",
-   "title": "France’s divided left risks propelling far-right Le Pen to presidency",
-   "link": "https://www.france24.com/en/france/20261208-france-divided-left-risks-propelling-far-right-le-pen-to-presidency",
-   "summary": "France's Socialist-backed presidential candidate Raphaël Glucksmann has urged voters to prevent a runoff between the far-right's Marine Le Pen and far-left leader Jean-Luc Mélenchon. But months before the 2027 presidential election, a divided left and weakened centrists risks pit…",
-   "outlet": "© Teresa Suarez, AP",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/bee876a8-f2e4-11f1-916f-6f4f4903fd92/w:1024/p:16x9/AP26340599879695.jpg",
-   "published": "2026-12-08T09:21:42Z",
-   "first_seen": "2026-12-08T15:38:18Z",
-   "tv_match": "unknown",
-   "picked": false
   }
  ],
  "tv": [
@@ -64026,6 +64249,18 @@
    "first_seen": "2026-12-15T09:17:51Z"
   },
   {
+   "id": "a548baf6f31900d2",
+   "title": "14代目新スカイラインを発表 社長が語る「変革の象徴」",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBzMmtiVzd2VXBaU2h6NkJ3UHNWS0hBeXh5MGJkdXFEN01zcWlmYjRrbXFQdE5qNFFiWkdaY0x4WTdVNDZlX3Fxd3NnZkFoZw?oc=5",
+   "summary": "14代目新スカイラインを発表 社長が語る「変革の象徴」 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-14T15:50:00Z",
+   "first_seen": "2026-12-15T09:35:22Z"
+  },
+  {
    "id": "72369a78f79bbfbd",
    "title": "櫻井翔「初めての経験をしました」 今年の漢字『嵐』についてコメント（2026年12月14日掲載）",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmN2dLUWR4MjJNd2FfaG1FMWxDMjg1bDhGejBKcWpzSVMxX21ZcFotZnNiUFd0VDZab0ludUhJLWVucHhybl9OVnpFdmhSMmlQdVMzRDhjOVB0dHpYX1E4Vm56UWRPall5bHdwRUIyTGhHUkNXcU5DX3dMeEE?oc=5",
@@ -64048,6 +64283,18 @@
    "lang": "ja",
    "published": "2026-12-14T14:49:00Z",
    "first_seen": "2026-12-14T17:37:39Z"
+  },
+  {
+   "id": "ea47a6cc49861fc4",
+   "title": "モー娘。小田さくら 27歳、約14年3か月の活動に幕 最後のソロ曲は“13歳で歌ったオーディション課題曲”",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLbURfNFhFUks1VnZFaHJtalRSUV9DcUE4ajZRS0ZGQmNDeTU2SXAzVFRsalBrSUt6OXFtWVFEel9lZzdjcTlRc00yZjhwZ3JQZXBoVGJfT1BjVmZrNnhmVW5xQ3lNUk53cmdwMEQ4MF9sNkZZNDhmeVEwbUF6QQ?oc=5",
+   "summary": "モー娘。小田さくら 27歳、約14年3か月の活動に幕 最後のソロ曲は“13歳で歌ったオーディション課題曲” 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-14T13:26:00Z",
+   "first_seen": "2026-12-15T09:35:22Z"
   },
   {
    "id": "7bc33c94b46df8dd",
@@ -64122,18 +64369,6 @@
    "first_seen": "2026-12-15T09:17:51Z"
   },
   {
-   "id": "096a87b66694c2cd",
-   "title": "おもちゃ海外向け販売好調 日本のIPが市場けん引",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4a0JlUUtHc3NwdnZoSlAwNm1kWDNueG9wUHJ1c2R6U2g2R05FS0p5blZUWE85WTNjbDlBOGk1VVJsWG52WGFUM1EwVEhWOEJJaGhYWGVHdzJabGdLSmJ0aDNn?oc=5",
-   "summary": "おもちゃ海外向け販売好調 日本のIPが市場けん引 テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-14T13:00:00Z",
-   "first_seen": "2026-12-15T09:20:00Z"
-  },
-  {
    "id": "c6cbef7f3ee089bc",
    "title": "動物園内の野生動物保護センターから脱走したトラが当局によって無事捕獲",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0zd1QwMmdOS25vTWVmTHFuQVkwclZqcVVxTTRVOWl4U2lLekRielVXYWJCZ3RTTHJzTzhGUkE2YkxIZ1NOekFucnJSZF8yR3dkZFNYVi05ZWY4OEpvY1V1RXNB?oc=5",
@@ -64144,6 +64379,18 @@
    "lang": "ja",
    "published": "2026-12-14T13:00:00Z",
    "first_seen": "2026-12-15T09:17:51Z"
+  },
+  {
+   "id": "096a87b66694c2cd",
+   "title": "おもちゃ海外向け販売好調 日本のIPが市場けん引",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4a0JlUUtHc3NwdnZoSlAwNm1kWDNueG9wUHJ1c2R6U2g2R05FS0p5blZUWE85WTNjbDlBOGk1VVJsWG52WGFUM1EwVEhWOEJJaGhYWGVHdzJabGdLSmJ0aDNn?oc=5",
+   "summary": "おもちゃ海外向け販売好調 日本のIPが市場けん引 テレ東BIZ",
+   "outlet": "テレ東BIZ",
+   "feed": "テレ東BIZ",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-14T13:00:00Z",
+   "first_seen": "2026-12-15T09:20:00Z"
   },
   {
    "id": "ae31a94dc188245e",
@@ -64194,18 +64441,6 @@
    "first_seen": "2026-12-15T09:17:51Z"
   },
   {
-   "id": "f7e8f9196880531f",
-   "title": "日イエメン外相会談 フーシ派“非難”情勢安定へ連携確認（2026年12月14日掲載）",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1acU5WMGgxdHoxVnhOd3hWbFJoQW8wZzJCOVpUNWZ2cUhXcTR4VmdtTlhPc0pEV0IyZkU1UGZfX0JzVUFlelNiNnIzUGRreG9wbVhiVDFPR0NjUE5CM0xiX2lyNDRuQVF3WWgzbENoYUxnQk9fNU9zU19GT3hJQQ?oc=5",
-   "summary": "日イエメン外相会談 フーシ派“非難”情勢安定へ連携確認（2026年12月14日掲載） 日テレNEWS NNN",
-   "outlet": "日テレNEWS NNN",
-   "feed": "日テレNEWS",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-14T12:00:00Z",
-   "first_seen": "2026-12-15T09:17:51Z"
-  },
-  {
    "id": "62d46ac28de7bb1e",
    "title": "「迷惑かからんようにしてやっとるんやぞ」六代目山口組系組長に中止命令、スナック女性から約4000万円",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxTm1RUkUzOWxWX0tiYWw0WkJpYnBoRGtlUGxCMWlMaWxjT3dyREIyVS1nUFptWTR4WW94M0NzSTJUNmhNOGtLNGtpWEI4QQ?oc=5",
@@ -64240,6 +64475,18 @@
    "lang": "ja",
    "published": "2026-12-14T12:00:00Z",
    "first_seen": "2026-12-14T17:37:39Z"
+  },
+  {
+   "id": "f7e8f9196880531f",
+   "title": "日イエメン外相会談 フーシ派“非難”情勢安定へ連携確認（2026年12月14日掲載）",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1acU5WMGgxdHoxVnhOd3hWbFJoQW8wZzJCOVpUNWZ2cUhXcTR4VmdtTlhPc0pEV0IyZkU1UGZfX0JzVUFlelNiNnIzUGRreG9wbVhiVDFPR0NjUE5CM0xiX2lyNDRuQVF3WWgzbENoYUxnQk9fNU9zU19GT3hJQQ?oc=5",
+   "summary": "日イエメン外相会談 フーシ派“非難”情勢安定へ連携確認（2026年12月14日掲載） 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-14T12:00:00Z",
+   "first_seen": "2026-12-15T09:17:51Z"
   },
   {
    "id": "8a14f7d717783f6f",
@@ -65454,6 +65701,18 @@
    "first_seen": "2026-12-14T01:59:21Z"
   },
   {
+   "id": "6adb9410dd15279d",
+   "title": "【所持金116円男が無銭飲食】「金を持っていなかったし、支払う気もなかった」居酒屋に30分滞在しレモンサワー・コーラ・お通し合計2000円分飲み食い…自称50歳の無職男を詐欺容疑で逮捕〈北海道函館市〉",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9maHlGcnFyZHE2YmxPVWlEdTBpbUg4cjgwQndoWWc1S0luMTV2QUtaWWNpU0ttNlhoU1dySU80aERYbFRoRTJEYjBfekVWUQ?oc=5",
+   "summary": "【所持金116円男が無銭飲食】「金を持っていなかったし、支払う気もなかった」居酒屋に30分滞在しレモンサワー・コーラ・お通し合計2000円分飲み食い…自称50歳の無職男を詐欺容疑で逮捕〈北海道函館市〉 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-13T21:50:00Z",
+   "first_seen": "2026-12-15T09:35:22Z"
+  },
+  {
    "id": "f5a380ee26307358",
    "title": "｢消費減税｣逆転可決狙う 参院本会議きょう採決へ",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwRHNoUGhfOXdENlJvUy1Bb0dqRF9ESEdIV3k4RHJIS0locU5BbldTMkpkUUxIdmZpcFg2S0NwZUlMTXRFeFJERENxamxqUQ?oc=5",
@@ -65932,6 +66191,18 @@
    "lang": "ja",
    "published": "2026-12-13T09:01:00Z",
    "first_seen": "2026-12-14T01:59:21Z"
+  },
+  {
+   "id": "84302294cc437462",
+   "title": "「人影らしきもの発見」サルベージ会社による調査で一報入る 大分空港離陸した小型機が墜落し3人行方不明",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1OdkRYVm1aX2luNVlJQkxINm9VeXA1ZjVjSFA1cGFnbkhfSEdvVHpTcnA3UEFoMVQtZ0xKM1pVSkdIZmdSZy1pNDE0TS1rZw?oc=5",
+   "summary": "「人影らしきもの発見」サルベージ会社による調査で一報入る 大分空港離陸した小型機が墜落し3人行方不明 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-13T09:00:00Z",
+   "first_seen": "2026-12-15T09:35:22Z"
   },
   {
    "id": "26b63ebdd2523b57",
@@ -66508,6 +66779,18 @@
    "lang": "ja",
    "published": "2026-12-13T02:56:00Z",
    "first_seen": "2026-12-14T01:59:21Z"
+  },
+  {
+   "id": "bf363cf56c35ab00",
+   "title": "会社の同僚男性3人が車にはねられ2人重体、1人重傷 現場は片側1車線で見通しよく、信号や横断歩道なし 富山・砺波市",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE96bXVmTnEyYS1nR05DX2lFWE9KWXRZVVh6SjZtSlh6TkdJSnNrejJwWHFaSXpSYzBRWXNNQ0twc2NlZGFkVGJybnZkNmxMdw?oc=5",
+   "summary": "会社の同僚男性3人が車にはねられ2人重体、1人重傷 現場は片側1車線で見通しよく、信号や横断歩道なし 富山・砺波市 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-13T02:54:00Z",
+   "first_seen": "2026-12-15T09:35:22Z"
   },
   {
    "id": "5d3efee9b8464f06",
@@ -74595,54 +74878,6 @@
    "kind": "tv",
    "lang": "ja",
    "published": "2026-12-08T09:39:00Z",
-   "first_seen": "2026-12-08T15:38:18Z"
-  },
-  {
-   "id": "bd98f546bd74c18a",
-   "title": "背番号は｢11｣に 千葉ロッテ入団のドラ1位・米沢友翔投手 “被災した故郷”石川・珠洲市への思い",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZXVaR2VTN0dQRDRMdVdTVDNiZUltWkZMbldiT1JEX09KaVk0TjZsM3ZEVzRZRkg4a2VIcjA5SjlrRTNvTjR3RnlBakRDVW1UYURDb29vMk05c0JFNWdWWUdOUXpPaVg3UDZWNGRqOUpkMnU0bkZMOTNVRUIycExHaW5rNmZuUQ?oc=5",
-   "summary": "背番号は｢11｣に 千葉ロッテ入団のドラ1位・米沢友翔投手 “被災した故郷”石川・珠洲市への思い 日テレNEWS NNN",
-   "outlet": "日テレNEWS NNN",
-   "feed": "日テレNEWS",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-08T09:29:00Z",
-   "first_seen": "2026-12-08T15:38:18Z"
-  },
-  {
-   "id": "859a5b8067c7d5f3",
-   "title": "助任橋架け替え工事 半年間もストップしていた 土台事業費も約8億円増【徳島】（2026年12月8日掲載）｜JRT NEWS NNN",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR3Z5UUNGT1BpX0RGVjVUOXUtSXdxdXVqRUcxLVltSHk3bGV2V051VXVvSmVjZW12dUNwQWpMZkhTZnctWTBZZlYxa0JVQkZMZGZEYVNDb1lybzFPRmcyYnNlS2thV1JXc002UGZzWC1DR083X3UzTWY4bHFXVnJKOFY5ZmhaWUE?oc=5",
-   "summary": "助任橋架け替え工事 半年間もストップしていた 土台事業費も約8億円増【徳島】（2026年12月8日掲載）｜JRT NEWS NNN 日テレNEWS NNN",
-   "outlet": "日テレNEWS NNN",
-   "feed": "日テレNEWS",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-08T09:25:00Z",
-   "first_seen": "2026-12-08T15:38:18Z"
-  },
-  {
-   "id": "c8d72ccd52ff20c9",
-   "title": "馬毛島工事が再開へ 11月16日に作業員が骨折する事故で中止 鹿児島・西之表市",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBrZXJPTXEyQ0RyQllTQzA1TXpKRTQyczBqdzY0bUlmOU0xTWVNWUR3Nk1qMXMzTXZMdmlQSGpXYmRPeHhMaXhPaEJWVzlSdw?oc=5",
-   "summary": "馬毛島工事が再開へ 11月16日に作業員が骨折する事故で中止 鹿児島・西之表市 FNNプライムオンライン",
-   "outlet": "FNNプライムオンライン",
-   "feed": "FNNプライムオンライン",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-08T09:22:00Z",
-   "first_seen": "2026-12-08T15:38:18Z"
-  },
-  {
-   "id": "399036c8514cbb0a",
-   "title": "【カキ大量死問題】市町の被害認定待たず県が無利子融資へ 広島県 横田知事「深刻な状況」との認識示す",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NMXdVRzFlLVEycU9uTm9aWHZiS1hyMDF2dWxpaDV1cjdiUUlvR00tbXJfdHc5N0N3YUloR1RmaVNLLUFKdkZ1YzJxc1lhUQ?oc=5",
-   "summary": "【カキ大量死問題】市町の被害認定待たず県が無利子融資へ 広島県 横田知事「深刻な状況」との認識示す FNNプライムオンライン",
-   "outlet": "FNNプライムオンライン",
-   "feed": "FNNプライムオンライン",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-08T09:22:00Z",
    "first_seen": "2026-12-08T15:38:18Z"
   }
  ]
