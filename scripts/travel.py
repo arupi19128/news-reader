@@ -22,12 +22,14 @@ OUT_PATH = ROOT / "docs" / "data" / "travel.json"
 
 # What kind of deal it is, judged from the headline (first match wins).
 KINDS = [
-    ("航空券", r"航空券|航空|フライト|国内線|国際線|JAL|ANA|ピーチ|Peach|ジェットスター|スカイマーク|ZIPAIR|LCC|運賃|就航"),
-    ("鉄道", r"新幹線|JR|鉄道|列車|きっぷ|切符|パス"),
+    ("航空券", r"航空券|航空|エア|フライト|国内線|国際線|JAL|ANA|ピーチ|Peach|ジェットスター|スカイマーク|ZIPAIR|LCC|就航|片道|往復|〜.{1,6}線"),
+    ("鉄道", r"新幹線|JR|鉄道|列車|きっぷ|切符|フリーパス|周遊パス"),
     ("ツアー", r"ツアー|パッケージ|ダイナミックパッケージ|旅行代金"),
     ("宿・ホテル", r"ホテル|旅館|宿泊|宿|温泉|リゾート"),
     ("旅行支援・割引", r"旅行支援|割引|クーポン|ポイント|還元|補助"),
 ]
+# Headlines must be about travel at all (a convenience-store sale is not).
+TRAVEL_WORDS = re.compile(r"旅行|旅|ツアー|航空|エア|フライト|国内線|国際線|就航|空港|宿泊|宿|ホテル|旅館|温泉|リゾート|新幹線|JR|鉄道|観光|トラベル|ツーリスト|チェックイン|チェックアウト|応援割|旅行支援|JAL|ANA|LCC|クルーズ|グランピング", re.I)
 DEAL_WORDS = re.compile(r"キャンペーン|セール|SALE|割引|割|特典|クーポン|OFF|オフ|円引|半額|還元|旅行支援|記念|限定|プレゼント|お得", re.I)
 
 
@@ -41,6 +43,23 @@ def place_in(place, title):
     if re.fullmatch(r"[ァ-ヶー]+", place):
         return re.search(rf"(?<![ァ-ヶー]){re.escape(place)}(?![ァ-ヶー])", title) is not None
     return place in title
+
+
+OVERSEAS = re.compile(r"国際線|海外|ローミング|ビザ|入国|カタール|エミレーツ|大韓|アシアナ|チャイナ|キャセイ|シンガポール航空|タイ国際|ベトナム航空|ユナイテッド|デルタ|ルフトハンザ|フィンエアー|タイガーエア|チェジュ|ジンエアー|スクート|セブ")
+DOMESTIC = re.compile(r"国内線|国内旅行|国内ツアー|新幹線|JR|旅行支援|応援割|ふっこう割|都道府県|県民割")
+
+
+def area_of(title, default, places_jp, places_abroad):
+    """国内 or 海外 from the headline itself; the search's own area when the headline does not say."""
+    abroad = OVERSEAS.search(title) or any(place_in(p, title) for p in places_abroad)
+    home = DOMESTIC.search(title) or any(place_in(p, title) for p in places_jp)
+    if abroad and not home:
+        return "海外"
+    if home and not abroad:
+        return "国内"
+    if abroad and home:  # e.g. 成田〜台中線: a route from Japan abroad is an overseas trip
+        return "海外" if any(place_in(p, title) for p in places_abroad) or re.search("国際線", title) else "国内"
+    return default
 
 
 def kind_of(title):
@@ -58,7 +77,9 @@ def main():
     now = datetime.now(timezone.utc)
     keep = timedelta(days=config.get("keep_days", 30))
     skip = [w.lower() for w in config.get("skip_words", [])]
-    places = config.get("places", [])
+    places_jp = config.get("places_domestic", [])
+    places_abroad = config.get("places_overseas", [])
+    places = places_jp + places_abroad
 
     old = json.loads(OUT_PATH.read_text(encoding="utf-8")) if OUT_PATH.exists() else {}
     items = {it["id"]: it for it in old.get("items", [])}
@@ -74,7 +95,7 @@ def main():
         statuses.append({"query": search["query"], "ok": True, "count": len(entries)})
         for e in entries:
             title = e["title"]
-            if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title):
+            if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title) or not TRAVEL_WORDS.search(title):
                 continue
             art_id = hashlib.sha1(e["link"].encode()).hexdigest()[:16]
             prev = items.get(art_id, {})
@@ -83,7 +104,7 @@ def main():
                 "title": title,
                 "link": e["link"],
                 "outlet": e["outlet"],
-                "area": search["area"],
+                "area": area_of(title, search["area"], places_jp, places_abroad),
                 "kind": kind_of(title),
                 "places": [p for p in places if place_in(p, title)],
                 "published": iso(e["published"] or now),
