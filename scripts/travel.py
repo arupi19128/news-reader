@@ -104,12 +104,23 @@ def main():
                 "title": title,
                 "link": e["link"],
                 "outlet": e["outlet"],
+                "search_area": search["area"],
                 "area": area_of(title, search["area"], places_jp, places_abroad),
                 "kind": kind_of(title),
                 "places": [p for p in places if place_in(p, title)],
                 "published": iso(e["published"] or now),
                 "first_seen": prev.get("first_seen", iso(now)),
             }
+
+    # Re-judge everything kept from earlier runs too, so a rule change applies to stored campaigns at once.
+    for art_id, it in list(items.items()):
+        title = it["title"]
+        if any(w in title.lower() for w in skip) or not DEAL_WORDS.search(title) or not TRAVEL_WORDS.search(title):
+            del items[art_id]
+            continue
+        it["kind"] = kind_of(title)
+        it["places"] = [p for p in places if place_in(p, title)]
+        it["area"] = area_of(title, it.get("search_area", it["area"]), places_jp, places_abroad)
 
     # Drop old ones, then near-duplicates (the same campaign reported by several outlets), keeping the earliest.
     fresh = [it for it in items.values() if parse_iso(it["published"]) >= now - keep]
