@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:06:15Z",
+ "generated_at": "2026-12-16T07:01:01Z",
  "since": "2026-12-15T09:18:17Z",
  "destinations": [
   "グアム",
@@ -10,61 +10,72 @@
  "searches": [
   {
    "query": "国内線 セール",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 34
   },
   {
    "query": "国内線 タイムセール",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "query": "国内 航空券 セール",
-   "ok": true,
-   "count": 44
-  },
-  {
-   "query": "グアム キャンペーン",
-   "ok": true,
-   "count": 12
-  },
-  {
-   "query": "グアム 航空券 セール",
    "ok": false,
    "error": "HTTP Error 429: Too Many Requests"
   },
   {
+   "query": "グアム キャンペーン",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "query": "グアム 航空券 セール",
+   "ok": true,
+   "count": 5
+  },
+  {
    "query": "ハワイ キャンペーン",
    "ok": true,
-   "count": 35
+   "count": 36
   },
   {
    "query": "ハワイ 航空券 セール",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "query": "ディズニーワールド フロリダ",
    "ok": true,
-   "count": 16
+   "count": 13
   },
   {
    "query": "フロリダ ディズニー ツアー",
-   "ok": true,
-   "count": 1
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "query": "ヨーロッパ 航空券 セール",
    "ok": true,
-   "count": 8
+   "count": 6
   },
   {
    "query": "ヨーロッパ ツアー キャンペーン",
    "ok": true,
-   "count": 2
+   "count": 4
   }
  ],
  "items": [
+  {
+   "id": "0939758a7d124e49",
+   "title": "JAL、阪神タイガースの優勝記念チャーター便をハワイへ運航 関空で記念セレモニー開催",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGw0ZmUteWxxMW9ORXJLVWxCQ1dadERnRGxHTFBpckUwbDhuZTFDSnFhNzljaWdSTnFwX3VSQkI4dWJLRmxlYjMwNTNta3VHc1EwMElmMEx5U2JEdXlET3B5T3hfT3E4dFpyVEJkb3hUckZQbFg5bkc3RnNTcTV0dnRCUGtoUTQyczdlTnlaQ0NsZk1NZG9yVFZsamRKSHZxTmFHcFF6cXNPUzV4UU95SDlmSEIwSl9obHJQa1RkTW9raGdB?oc=5",
+   "outlet": "sky-budget スカイバジェット",
+   "published": "2026-12-15T21:58:14Z",
+   "first_seen": "2026-12-16T07:01:01Z",
+   "area": "海外",
+   "dest": "ハワイ",
+   "kind": "航空券"
+  },
   {
    "id": "58ffcd4a914091e5",
    "title": "「ショートリゾート」需要を決済特典で後押し、JCBも参画 官民横断の「なぜグアム？」プロジェクト始動",
