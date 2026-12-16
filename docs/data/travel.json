@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T07:01:01Z",
+ "generated_at": "2026-12-16T18:04:22Z",
  "since": "2026-12-15T09:18:17Z",
  "destinations": [
   "グアム",
@@ -16,12 +16,12 @@
   {
    "query": "国内線 タイムセール",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "query": "国内 航空券 セール",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 47
   },
   {
    "query": "グアム キャンペーン",
@@ -31,27 +31,27 @@
   {
    "query": "グアム 航空券 セール",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "query": "ハワイ キャンペーン",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "query": "ハワイ 航空券 セール",
    "ok": true,
-   "count": 22
+   "count": 21
   },
   {
    "query": "ディズニーワールド フロリダ",
    "ok": true,
-   "count": 13
+   "count": 16
   },
   {
    "query": "フロリダ ディズニー ツアー",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 1
   },
   {
    "query": "ヨーロッパ 航空券 セール",
@@ -61,7 +61,7 @@
   {
    "query": "ヨーロッパ ツアー キャンペーン",
    "ok": true,
-   "count": 4
+   "count": 5
   }
  ],
  "items": [
