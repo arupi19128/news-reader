@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T14:57:15Z",
+ "generated_at": "2026-12-26T19:27:26Z",
  "settings": {
   "keep_days": 7,
   "tv_match_threshold": 0.32,
@@ -431,7 +431,7 @@
    "name": "BBC World",
    "kind": "overseas",
    "ok": true,
-   "count": 28
+   "count": 30
   },
   {
    "name": "Al Jazeera",
@@ -455,7 +455,7 @@
    "name": "DW",
    "kind": "overseas",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "France 24",
@@ -509,7 +509,7 @@
    "name": "Googleニュース：J:COM",
    "kind": "通信",
    "ok": true,
-   "count": 36
+   "count": 34
   },
   {
    "name": "Googleニュース：製造・物流のAI",
@@ -526,6 +526,23 @@
  ],
  "featured": [
   {
+   "id": "9117ba990eade08d",
+   "related": [
+    "3e4d6dffa15c5116",
+    "7bbbfa9085c7aabc"
+   ],
+   "outlets": 3
+  },
+  {
+   "id": "1401772232937221",
+   "related": [
+    "cccdafcd67e8de81",
+    "cdc7c81ecfa8dcdb",
+    "c653ab8a721356a5"
+   ],
+   "outlets": 4
+  },
+  {
    "id": "ffc4fb37126c2abd",
    "related": [
     "7a091d76c62ff66a",
@@ -534,13 +551,18 @@
    "outlets": 3
   },
   {
-   "id": "808cd471046a5673",
+   "id": "5f61686b58fbd8ea",
    "related": [
-    "9b05422579fdb08f",
-    "2cc85b7f8e4bc284",
-    "c89fbb4aa13fe463"
+    "60f2ce28a058f82a"
    ],
-   "outlets": 4
+   "outlets": 2
+  },
+  {
+   "id": "acb24f1639e98b9b",
+   "related": [
+    "260c115a01a6d29a"
+   ],
+   "outlets": 2
   },
   {
    "id": "bf5f23734438d785",
@@ -548,22 +570,6 @@
     "61c29d18a9328af0",
     "bf870791dc54cbc4",
     "d9b3091cf017a846"
-   ],
-   "outlets": 4
-  },
-  {
-   "id": "282e6b0bb32e9d2d",
-   "related": [
-    "cab65654b719971d"
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "63016ebe9115842d",
-   "related": [
-    "301a95bf855c916c",
-    "4a951e84fca7b991",
-    "16573e55aa6acce1"
    ],
    "outlets": 4
   },
@@ -576,29 +582,593 @@
    "outlets": 2
   },
   {
+   "id": "be351ef2cde7d134",
+   "related": [
+    "77bd7eb77299867f",
+    "03e16e62086ce64a"
+   ],
+   "outlets": 2
+  },
+  {
    "id": "75352639baf93dd7",
    "related": [
     "fe460847ed15b0d3"
    ],
    "outlets": 2
-  },
-  {
-   "id": "7c4c46adc4cac63f",
-   "related": [
-    "479a28650fedb1b6"
-   ],
-   "outlets": 2
-  },
-  {
-   "id": "03def245af43f865",
-   "related": [
-    "c656edab3e13e69b",
-    "ca513125f7da0069"
-   ],
-   "outlets": 2
   }
  ],
  "articles": [
+  {
+   "id": "264e820c382a9255",
+   "title": "Can the US block China’s access to AI chips?",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "summary": "Trump says he will sign a bill tightening export controls.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T19:04:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "48bf71ab2064bc6b",
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+   "outlet": "BBC World",
+   "feed": "BBC World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+   "published": "2026-12-26T19:03:59Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "b16b01569e28b16c",
+   "title": "Mada Masr case puts press freedom on trial in Egypt",
+   "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+   "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
+   "outlet": "DW",
+   "feed": "DW",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T18:59:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://static.dw.com/image/79736768_6.jpg",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "914a6acc6f118148",
+   "title": "Ukraine accuses Russia of firing North Korean missiles at Kyiv power plant",
+   "link": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss",
+   "summary": "Zelenskyy warns that Moscow is stockpiling missiles for a new 'massive' strike before the end of the year.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T18:44:12Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ffd0b38a1-1798307083.jpg?resize=1920%2C1440",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "836ed3c6ec27a5c3",
+   "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+   "outlet": "BBC World",
+   "feed": "BBC World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+   "published": "2026-12-26T18:27:47Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "cc276c3a5525d447",
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "summary": "The incident comes a day after at least 19 people died in a similar crush in southern Nigeria.",
+   "outlet": "BBC World",
+   "feed": "BBC World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+   "published": "2026-12-26T18:18:43Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "eefe7f2c7c2ec4e8",
+   "title": "Ethio telecom expands EV charging network as Ethiopia prepares for COP32",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdDRQcHVzUkRCVmpRZzYtdWJjQ2hZUzM2a01OenFhcnNWeXRza2dGTWtXTnVnWkdsem9ZbDZFNVNCOTlVY0hxUFpVbDF2alRHZGhQUE92YjdDeENTU0VieDFVMzRCbF9DTGJGcW1VLUM1Qm1ydnVLZl9xUUtFblphRG5QeDFpd0pxWW5jZVpCTWtjMkhQcVBySDRidmE1bXRvTThBV1NwWEpZVWFmMm81WQ?oc=5",
+   "summary": "Ethio telecom expands EV charging network as Ethiopia prepares for COP32 Tech Review Africa",
+   "outlet": "Tech Review Africa",
+   "feed": "Google News: Telecom",
+   "kind": "通信",
+   "lang": "en",
+   "published": "2026-12-26T18:14:45Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "b517114a7f75349e",
+   "title": "Rogers tells customers 'never click on suspicious links' after breach",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmFnTUFRcjU2UU5EVE5BeXk0TEJudUV0ckF1bExrWjFsOEFUenJqXzctaG1LUEpQUDRHa0pITzI0ZjJEVTZiUUU4aUs3dkZsd1lISDBvQUtkXy11cTNWWGdmeUNza0lId0NLLXkyVHB1Z1NKRTB1TUJZRW81WV9iSg?oc=5",
+   "summary": "Rogers tells customers 'never click on suspicious links' after breach The Next Web",
+   "outlet": "The Next Web",
+   "feed": "Google News: Telecom",
+   "kind": "通信",
+   "lang": "en",
+   "published": "2026-12-26T18:13:37Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "a7158a5e44be6ade",
+   "title": "Turbulent year takes toll on airlines, telecom firms",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSFZjdE95MVVlbVJxUi1pWldsVnU3Wk9GejE1Y0V1SDk2VzBpUzIxNGxmWFlrckZ5OUJYenpjcExweUlGSTBYN1JBYzlYVHVDaFVwdDNxTXVsMDhwWExVQTRzdlNKQmNYMmFKVzltVWZSUkZkR05HaWJJSmZzbl8tbXVxcmw4RFVnbWJFbHd3aXltUdIBlwFBVV95cUxPMUI5RVB2RWg4SDB6MXpwN2JMNGowODE2QllzV2RrSFVnVnMweHp6cERoZHFIcnFMQTZzYUxXSXc3N080TVo0SGV0WVhpanZUMU8zSkc2M1YwaWdEUlFlRVF3UTk1aWRGSVI2N3psbkFDOEZXaFg5WU41MVQ5UmVaWW84ZGhmMXh0QnFvRFZTSE5ydzNiVm04?oc=5",
+   "summary": "Turbulent year takes toll on airlines, telecom firms Inquirer.net",
+   "outlet": "Inquirer.net",
+   "feed": "Google News: Telecom",
+   "kind": "通信",
+   "lang": "en",
+   "published": "2026-12-26T18:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "b4aae85d55a27d43",
+   "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+   "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T17:54:47Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "d93d36fdfbabcd41",
+   "title": "Peruvians fight on Christmas Day to settle disputes",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+   "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T17:24:30Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798305854.jpg?resize=1920%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "996780c19602cffe",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+   "outlet": "NPR World",
+   "feed": "NPR World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
+   "published": "2026-12-26T17:13:16Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "f7e8b9034db95174",
+   "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss",
+   "summary": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T17:05:04Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/indonesia-landlside-horizontal-thumb-1798304668.jpg?resize=1920%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "003735a07ed0ea66",
+   "title": "Serbia to hold presidential election",
+   "link": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+   "summary": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people. Front-runner Radomir Saičić, the Students List candidate, is campaigning…",
+   "outlet": "France 24",
+   "feed": "France 24",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
+   "published": "2026-12-26T17:00:48Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "5e7c7265fede11ce",
+   "title": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
+   "link": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
+   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali Klitschko said. Jack Pownall report…",
+   "outlet": "France 24",
+   "feed": "France 24",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
+   "published": "2026-12-26T16:58:49Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "317b4cfc68ae516e",
+   "title": "Boko Haram attacks kill 56 in Chad",
+   "link": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+   "summary": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed. The latest violence underscores the continued threat posed by jihadist groups operating around the Lake Chad basin, despite…",
+   "outlet": "France 24",
+   "feed": "France 24",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://s.france24.com/media/display/a0432aa2-014b-11f2-b1b2-dda51d11c6f2/w:1024/p:16x9/EN-20261226-160139-160337-CS.jpg",
+   "published": "2026-12-26T16:56:53Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "b09d9e1e312d8fe0",
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T16:55:29Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798304119.jpg?resize=1200%2C675",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "6b60508d8e8105f6",
+   "title": "Flood warnings announced after one of UK’s warmest Christmas Days on record",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+   "summary": "Met Office says cold front will ‘sweep south-eastwards’ on Boxing Day bringing heavy rain and blustery conditions Several flood warnings are in place after one of the mildest Christmases on record gave way to heavy rain and blustery conditions on Boxing Day. Four flood warnings w…",
+   "outlet": "The Guardian World",
+   "feed": "The Guardian World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://i.guim.co.uk/img/media/7ce0ad1f7c1b420d52934b222d270114b2c0bc5c/260_0_2595_2076/master/2595.jpg?width=140&quality=85&auto=format&fit=max&s=01d3ea1eae47df0f8621c3788569bbef",
+   "published": "2026-12-26T16:50:08Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "e4e2b4a00f2ff6b3",
+   "title": "Campaigners urge government to fulfil manifesto promise to ban trail hunting in UK",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/campaigners-government-manifesto-promise-ban-trail-hunting",
+   "summary": "Call comes as more than 100 hunts took place across UK on Boxing Day, with Nigel Farage and Robert Jenrick among the attenders Animal rights campaigners and MPs have urged the government to fulfil its manifesto promise to ban trail hunting , as thousands gathered for traditional …",
+   "outlet": "The Guardian World",
+   "feed": "The Guardian World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://i.guim.co.uk/img/media/e0b5615189d177bf571d1a15d60663eee7e138c6/616_0_6158_4926/master/6158.jpg?width=140&quality=85&auto=format&fit=max&s=fb83c6ec6e2564018a13dbe36d83ab0e",
+   "published": "2026-12-26T16:44:55Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "8a31a8313cd467fa",
+   "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+   "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+   "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T16:39:26Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fdf083f83-1798299400.jpg?resize=1920%2C1440",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "5f61686b58fbd8ea",
+   "title": "(画像1/1) キスマイ藤ヶ谷太輔、ワンオクTakaと“中学生ぶり”に食事へ 2ショットにファン歓喜「青春時代が蘇る」「胸熱すぎて泣く」",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yTl9mLWpyWmVSX0tKSy1tdDZ4d09wZmU1aXFuN2IyS2xyVi1wTTBhMWVUOVhrb2cwYmZEODNWMElmTXMzZXFYZWtublVYQQ?oc=5",
+   "summary": "(画像1/1) キスマイ藤ヶ谷太輔、ワンオクTakaと“中学生ぶり”に食事へ 2ショットにファン歓喜「青春時代が蘇る」「胸熱すぎて泣く」 モデルプレス",
+   "outlet": "モデルプレス",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-26T16:29:29Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "5d35c3f20efe13d1",
+   "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+   "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+   "summary": "People flee overnight as Iran-aligned group takes control of strategic Mount al-Arous which overlooks besieged city A Houthi drone strike killed seven civilians and wounded 60 others at a school hosting displaced people in the Yemeni city of Taiz, Yemeni government authorities sa…",
+   "outlet": "The Guardian World",
+   "feed": "The Guardian World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&quality=85&auto=format&fit=max&s=ee249fcca8a24de6e2ceade0bf910137",
+   "published": "2026-12-26T16:23:08Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "c01ece5839ee7ebe",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+   "outlet": "BBC World",
+   "feed": "BBC World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+   "published": "2026-12-26T16:14:23Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "3abb946d60bae447",
+   "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+   "link": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+   "summary": "Russia is constructing high-rises in the occupied Ukrainian city of Mariupol on the sites of buildings destroyed in the invasion. Who's buying these properties? And what happened to the Ukrainians who used to lived here?",
+   "outlet": "DW",
+   "feed": "DW",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T16:03:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://static.dw.com/image/78236479_6.jpg",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "1346331a85355bb3",
+   "title": "Fact check: Did you fall for these viral fakes in 2026?",
+   "link": "https://www.dw.com/en/fact-check-did-you-fall-for-these-viral-fakes-in-2026/a-80270048?maca=en-rss-en-world-4025-rdf",
+   "summary": "From election interference and AI-generated fakes to wartime propaganda and heat wave myths, DW Fact Check debunked more than 100 viral falsehoods in 2026. Here are the narratives that defined the year.",
+   "outlet": "DW",
+   "feed": "DW",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:50:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://static.dw.com/image/80280325_6.jpg",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "0918874de83fd313",
+   "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+   "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:46:05Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Ibhrahim-horizontal-thumb-1798299884.jpg?resize=1920%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "fc6dc6f16905e57c",
+   "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+   "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+   "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:43:43Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "344715b4369d494e",
+   "title": "Hezbollah supporters block Beirut airport road as protests resume",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+   "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:42:01Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798299713.jpg?resize=1200%2C675",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "df10fb4b1c4a07cf",
+   "title": "Ukrainian war widow joins border guards after husband’s death",
+   "link": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+   "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:27:40Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_0618-1797629280.jpeg?resize=1920%2C1440",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "0b0893b0a2841613",
+   "title": "藤ヶ谷太輔の古着モノ語り 12月26日(土)放送分 京都編｜報道／ドキュメンタリー｜見逃し無料配信はTVer！人気の動画見放題",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yaEY2OXBsV0IyajF2aXcwSE0wcWRFRU45U3hHV0tNSkZtVGxNX09maG5rcWdVdG9adGIwYjA3aTFNZnh4RDBzRGk5OA?oc=5",
+   "summary": "藤ヶ谷太輔の古着モノ語り 12月26日(土)放送分 京都編｜報道／ドキュメンタリー｜見逃し無料配信はTVer！人気の動画見放題 TVer",
+   "outlet": "TVer",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-26T15:15:58Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "f956287b16617ad0",
+   "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+   "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:13:38Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798298035.jpg?resize=1918%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "acb24f1639e98b9b",
+   "title": "【ニカゲーム】原因は自分にある。杢代和人の“ナゾ英語”再び 二階堂高嗣が解答者として参戦",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1OVW1OSE5qQVJlLTBGWXMxMU5fNFk4b3RfQnljX3pOaG9iMGhfR3lkWHJXNWdCanlzUHprb3JGWENBMWlMMGg4Sm82SlVkXzFjdlE?oc=5",
+   "summary": "【ニカゲーム】原因は自分にある。杢代和人の“ナゾ英語”再び 二階堂高嗣が解答者として参戦 山陽新聞",
+   "outlet": "山陽新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-26T15:10:16Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "1401772232937221",
+   "title": "ウクライナ、クリスマス停戦が終了 直後に首都キーウにミサイル攻撃",
+   "link": "http://www.asahi.com/articles/ASVDV35BLVDVUHBI014M.html?ref=rss",
+   "summary": "",
+   "outlet": "朝日新聞",
+   "feed": "朝日新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T15:10:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://imgopt.asahi.com/ogp/AS20261226002465_comm.jpg",
+   "tv_match": {
+    "title": "ウクライナとロシアがクリスマス停戦 双方が違反主張も「おおむね守られている」",
+    "outlet": "テレ朝NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSX0pwc25CNmJhRWJhSlRLNDZhcF9FWlhOQlAtOWxlOXZBX3VqN0oxTWhVMkp5c19kcDluejVpV2VUVGZ4RTVyd19TTDhmUFFlUFpBTXhvTVNmVmVYeEs1UFhUU2xya3I0Z0lJaHR1MzZZcHJVQy1oeUFR?oc=5",
+    "score": 0.34
+   },
+   "picked": false
+  },
+  {
+   "id": "91fecb55343bb9e5",
+   "title": "Korea’s 3 Carriers Finish 5G SA; 0 Slicing Plans Yet",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR0RmOFozT0Y5MV9Sdjlqck9ub0M5anRPeVRzQlJ4TUZCNjlKcDhGaW5iOUhUemtkVnpmMnV6blY3MFh2UHExamhxd01NLXRfU2k5bFhYd01CNzRXSGpwQ2FBRjM2OVBPTkRINGxBVWFNOG5naGdWTm1HajdqSlBVMFlZdG11WTBiUFZVOV93?oc=5",
+   "summary": "Korea’s 3 Carriers Finish 5G SA; 0 Slicing Plans Yet shattered.io",
+   "outlet": "shattered.io",
+   "feed": "Google News: Telecom",
+   "kind": "通信",
+   "lang": "en",
+   "published": "2026-12-26T15:08:39Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "6d6429e901e1a2ae",
+   "title": "Jerusalem Daily: Israeli officer tells class to shoot Palestinian children",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/jerusalem-daily-israeli-officer-tells-class-to-shoot-palestinian-children?traffic_source=rss",
+   "summary": "An Israeli reservist is filmed telling trainees they must be willing to shoot Palestinian children as young as four.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:05:29Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297492.jpg?resize=1920%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "1a8361a973c50711",
+   "title": "South Sudanese refugee honoured as ‘Poet of the Year’ in Kenya",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-sudanese-refugee-honoured-as-poet-of-the-year-in-kenya?traffic_source=rss",
+   "summary": "A South Sudanese poet living in one of the world’s largest refugee camps has been recognised as ‘Poet of the Year'.",
+   "outlet": "Al Jazeera",
+   "feed": "Al Jazeera",
+   "kind": "overseas",
+   "lang": "en",
+   "published": "2026-12-26T15:04:20Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "image_checked": true,
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798297454.jpg?resize=1920%2C1080&quality=80",
+   "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "b195d17c50faabb8",
+   "title": "UK warned immigration overhaul will leave country ‘out of step’ with Europe",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/26/shabana-mahmood-immigration-uk-europe-chaity",
+   "summary": "International Rescue Committee, led by ex-foreign secretary David Miliband, says home secretary’s reforms will put Britain outside political mainstream A humanitarian charity run by the former foreign secretary David Miliband has claimed that the changes to the government’s immig…",
+   "outlet": "The Guardian World",
+   "feed": "The Guardian World",
+   "kind": "overseas",
+   "lang": "en",
+   "image": "https://i.guim.co.uk/img/media/3d5e706e85050ec0ca23b6477ce6ec11fa32416e/218_0_2181_1744/master/2181.jpg?width=140&quality=85&auto=format&fit=max&s=c4577a2455449c86f3e122c71eeac79a",
+   "published": "2026-12-26T15:00:25Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": "unknown",
+   "picked": false
+  },
   {
    "id": "6c532586c421dff4",
    "title": "Korea's 5G SA Network Done, 0 Slicing Plans Yet",
@@ -617,7 +1187,7 @@
    "id": "aa020745f98f3452",
    "title": "King Charles wins Christmas Day TV ratings battle",
    "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-   "summary": "Christmas address was most watched programme, beating Michael McIntyre and Emma Willis to the top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Chri…",
+   "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Willis came close to taking the festive viewing crown. The king’s annual Chri…",
    "outlet": "The Guardian World",
    "feed": "The Guardian World",
    "kind": "overseas",
@@ -743,9 +1313,9 @@
   },
   {
    "id": "e2fe00162fd7f4ad",
-   "title": "FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exem",
+   "title": "FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377)",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUXNrcWpNQW1BaTdjeXJRV05rcEVsQ19RUXJpcE40WWRNVVJ4WF9NOVI1S0x0U29QTVRESWdTSUN3VzVHaU9zVkRFNW9RTmR4VHdMNjYydndSUzZpYWllVDhyRzQ0aWEwV0tINmNMcXhxbC1FbGk1ZXdXUmNrM0s1TWJLdGZBNDl1WjYyaUMzSDBaNzV5QWU3YTg3d24zUQ?oc=5",
-   "summary": "FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exem Submarine Networks",
+   "summary": "FCC Seeks Comment on Security Incident Reporting for Team Telecom-Exempt Subsea Cables (DA 26-1377) Submarine Networks",
    "outlet": "Submarine Networks",
    "feed": "Google News: Telecom",
    "kind": "通信",
@@ -1028,6 +1598,44 @@
    "first_seen": "2026-12-26T14:57:15Z",
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/07/27/20260727k0000m040128000p/0c10.jpg?1",
+   "tv_match": {
+    "title": "道路脇の側溝に転落か 3歳男児が死亡 横浜市から幼稚園の課外授業で訪れ…雪遊び中、行方不明に 新潟・湯沢町",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xLWlWY1AzTGUyUnJ2Sl9pMW5nay1XM1B0amc2bVRIYkphNngtaDR2WlJTRS1RLUg3eVV0VzlkeEVLWTFMaVNORmcyQXM3WWN5VW85cnp5aw?oc=5",
+    "score": 0.57
+   },
+   "picked": false
+  },
+  {
+   "id": "7c67ea1211164cf6",
+   "title": "フィギュア全日本選手権 中井亜美が涙の初優勝！",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Lb3I2V2NYVHZnV0p3MU0yUm10SHNqaGlNY294ZUJaNG4yQ05laVE1U1YwY3gzSGpzNDNZVFRYSzlaZGVOdVcySnAyUmpKZkV5MU00?oc=5",
+   "summary": "フィギュア全日本選手権 中井亜美が涙の初優勝！ 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T13:14:29Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": {
+    "title": "中井亜美が涙の全日本初優勝！3回転半含む全ジャンプ成功で合計230.29点、2位は住吉りをん、島田麻央は3位【フィギュア】",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xWHNLTzVqUmtJY3NTVXVCTmJQNm13LVp5SHdEaF95Z2tpX3BUTW81MFl2TDdzTWxSYUg4X0JmMkZOMkw3b3k5Sk9uaDV4Qi1hVXFuYW9pWQ?oc=5",
+    "score": 0.7
+   },
+   "picked": false
+  },
+  {
+   "id": "6486124fdeaefb40",
+   "title": "島田、連日の涙 「もっと強くなる」―全日本フィギュア：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtdG5vWTZQOVZuWnNGSHJLTWpCOG5UT3c3aWVZNVVCSWtGbW1pSGRmYVFmcXZEUlcxRElTQ0N1dUU0NFlTM29sREFIZ01Kcmd5eGJuYXI4ZjI2R2dUTDlocUtuVQ?oc=5",
+   "summary": "島田、連日の涙 「もっと強くなる」―全日本フィギュア：時事ドットコム 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T13:14:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -1060,7 +1668,12 @@
    "first_seen": "2026-12-26T14:57:15Z",
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/07/27/20260727k0000m040128000p/0c10.jpg?1",
-   "tv_match": null,
+   "tv_match": {
+    "title": "道路脇の側溝に転落か 3歳男児が死亡 横浜市から幼稚園の課外授業で訪れ…雪遊び中、行方不明に 新潟・湯沢町",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xLWlWY1AzTGUyUnJ2Sl9pMW5nay1XM1B0amc2bVRIYkphNngtaDR2WlJTRS1RLUg3eVV0VzlkeEVLWTFMaVNORmcyQXM3WWN5VW85cnp5aw?oc=5",
+    "score": 0.33
+   },
    "picked": false
   },
   {
@@ -1107,7 +1720,12 @@
    "first_seen": "2026-12-26T14:57:15Z",
    "image_checked": true,
    "image": "https://imgopt.asahi.com/ogp/AS20261226002565_comm.jpg",
-   "tv_match": null,
+   "tv_match": {
+    "title": "道路脇の側溝に転落か 3歳男児が死亡 横浜市から幼稚園の課外授業で訪れ…雪遊び中、行方不明に 新潟・湯沢町",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xLWlWY1AzTGUyUnJ2Sl9pMW5nay1XM1B0amc2bVRIYkphNngtaDR2WlJTRS1RLUg3eVV0VzlkeEVLWTFMaVNORmcyQXM3WWN5VW85cnp5aw?oc=5",
+    "score": 0.5
+   },
    "picked": false
   },
   {
@@ -1565,6 +2183,20 @@
    "picked": false
   },
   {
+   "id": "9117ba990eade08d",
+   "title": "ソフトバンクGの米データセンター構想試練（時事通信）",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DX0d1eFRWZWRyZHRUaEZqSGhjN1I3Y3FncDZyS1Bocmxaekl0elRCbl82TkR6b1hXTHF3NUd3VUVOR3F2bzRpRm1jank0dFE0X0hsYTlRdE1MNDdSUUpWOU9qSFAtS2RWQUxDck9fOGdhQWE0SE8xWG9TNHotbFU?oc=5",
+   "summary": "ソフトバンクGの米データセンター構想試練（時事通信） Yahoo!ニュース",
+   "outlet": "Yahoo!ニュース",
+   "feed": "Googleニュース：通信キャリア",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-26T11:00:18Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "fc946d1e86119aca",
    "title": "Far right in power: How Europe's parties compare to AfD",
    "link": "https://www.dw.com/en/far-right-in-power-how-europe-s-parties-compare-to-afd/a-80272507?maca=en-rss-en-world-4025-rdf",
@@ -1806,10 +2438,10 @@
    "published": "2026-12-26T10:01:00Z",
    "first_seen": "2026-12-26T14:57:15Z",
    "tv_match": {
-    "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で暫定1位！全日本2度目の挑戦【フィギュア・アイスダンス】",
+    "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で首位発進！全日本2度目の挑戦で頂点へ【フィギュア・アイスダンス】",
     "outlet": "TBS NEWS DIG",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSzBEcnJIR2gtaWV3UWk5NFNCWktfX1R3RnVHXzdtMmNRNExic2FFVTRlMmhDVlo5MVFQMTQzV21GYXNHXzlGR1RGWHFNUU02TXZOZklkRQ?oc=5",
-    "score": 0.33
+    "score": 0.42
    },
    "picked": false
   },
@@ -1863,9 +2495,9 @@
   },
   {
    "id": "53ee8b5d26d6c2e0",
-   "title": "冬休み、「ドパガキ」化に注意 スマホ利用、親子で見直しを―専門家",
+   "title": "冬休み、「ドパガキ」化に注意 スマホ利用、親子で見直しを―専門家：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91MGNyUkVnV0F0c0JKd3JUOG55SS1yR2Ria0lpd0V3aGc1TzRvc2FrOFYxdk1FT2ZpUnd1RHRZUnpDVmFSYTVLN0M4OHJnYU5WMW12X1hwNjBLbzFEU2t1TERmbw?oc=5",
-   "summary": "冬休み、「ドパガキ」化に注意 スマホ利用、親子で見直しを―専門家 時事ドットコム",
+   "summary": "冬休み、「ドパガキ」化に注意 スマホ利用、親子で見直しを―専門家：時事ドットコム 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -1967,6 +2599,20 @@
    "picked": false
   },
   {
+   "id": "1371bbb3cb6c4d29",
+   "title": "長岡、森口組、堂々と高得点 全日本フィギュア：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE90dGZWelV4N0k3Ri1vR09BcnFBTldDTF9ReVNYbVVYaWhBdXlCZW41QVZBNGxSbkJWdUNKSjhUVWY2QVE2QWhWajdrUVhweV9RQms2VFdneWVjZlVDcVhIcm5ZYw?oc=5",
+   "summary": "長岡、森口組、堂々と高得点 全日本フィギュア：時事ドットコム 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T09:32:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "a8bd64d14cd534c1",
    "title": "Suspected Russian plane near Porvoo",
    "link": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
@@ -2038,6 +2684,25 @@
    "published": "2026-12-26T09:10:56Z",
    "first_seen": "2026-12-26T14:57:15Z",
    "tv_match": "unknown",
+   "picked": false
+  },
+  {
+   "id": "8813078c3d0a2600",
+   "title": "紀平と西山、息ぴったり 全日本フィギュア：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEcHpJUjF3ZkIwc1NUQWdTcjA2aWgzZDlTbmVVZWVYV2E2b3ZSUUpMSEVmUFQ2cVRKM2NQazgzVnF6aGdUSllwZlVjMzNZNmtpRU9ldEttTkVQRFhGVWJva3ViSQ?oc=5",
+   "summary": "紀平と西山、息ぴったり 全日本フィギュア：時事ドットコム 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T09:10:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": {
+    "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で首位発進！全日本2度目の挑戦で頂点へ【フィギュア・アイスダンス】",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSzBEcnJIR2gtaWV3UWk5NFNCWktfX1R3RnVHXzdtMmNRNExic2FFVTRlMmhDVlo5MVFQMTQzV21GYXNHXzlGR1RGWHFNUU02TXZOZklkRQ?oc=5",
+    "score": 0.38
+   },
    "picked": false
   },
   {
@@ -2412,6 +3077,20 @@
    "picked": false
   },
   {
+   "id": "03e16e62086ce64a",
+   "title": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE81VEYybnBOa0pPRXVzUWJLTlNnZFJqenMweDRZYmV2aElfNG4yX1ZUY0tLZHZIQlpyRHpsUE9uUUR3MGNnVzZkS1hUNy1xdHRvdlplSzdJYktyTnlVQTdpVXJWNUY5cElSUVhqUE1LQmp6cjQ?oc=5",
+   "summary": "OpenAIがソフトバンク傘下と組む狙い 独自半導体300メガワット導入で「脱NVIDIA」へ Infoseek",
+   "outlet": "Infoseek",
+   "feed": "Googleニュース：ソフトバンク株式会社",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-26T07:34:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "1ae576a57c6e4d59",
    "title": "At least 14 people killed in retirement home fire in southern Brazil",
    "link": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
@@ -2707,10 +3386,10 @@
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/12/26/20261226k0000m050092000p/0c10.jpg?1",
    "tv_match": {
-    "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で暫定1位！全日本2度目の挑戦【フィギュア・アイスダンス】",
+    "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で首位発進！全日本2度目の挑戦で頂点へ【フィギュア・アイスダンス】",
     "outlet": "TBS NEWS DIG",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSzBEcnJIR2gtaWV3UWk5NFNCWktfX1R3RnVHXzdtMmNRNExic2FFVTRlMmhDVlo5MVFQMTQzV21GYXNHXzlGR1RGWHFNUU02TXZOZklkRQ?oc=5",
-    "score": 0.43
+    "score": 0.52
    },
    "picked": false
   },
@@ -2798,6 +3477,20 @@
    "picked": false
   },
   {
+   "id": "96eb2ec30e400b2a",
+   "title": "ソフトバンクのIPOが無期限で停止され、「スターゲート」プロジェクトの資金繰りが逼迫しています。",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRjVnOTBBTzRSSGdObmFTaUJIUXlocFp3aWtFZGUtcUM2NllwLXI3WDNvWWZYeFlKbTlkR0paT28xVmk0VlotVDJvbTNYendWUmlLM2V0blhEMmV2ZHJ4RFJUVjVRcTR6UXVjU2c3a2EtTkk3dW4tOFJ4TWlDeXVKMjFOWGVzRHFOdWNwT3dPR2tzT2FscXpRaU9XZDdXbjVFTUdQZ0xESlJDVzZRa2ZBdEE1SkFZUDVQVVlpd1YyMTJfaExMZTRkWU5hZFA?oc=5",
+   "summary": "ソフトバンクのIPOが無期限で停止され、「スターゲート」プロジェクトの資金繰りが逼迫しています。 Moomoo",
+   "outlet": "Moomoo",
+   "feed": "Googleニュース：ソフトバンク株式会社",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-26T06:31:13Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "e5304bebb63e72e5",
    "title": "War and inflation define uncertain future prospects for Iranians",
    "link": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
@@ -2868,9 +3561,9 @@
   },
   {
    "id": "bacffbe693f2d288",
-   "title": "Ukraine war live: Russian strikes on Kyiv leave over 3,000 residential buildings without heating",
+   "title": "Ukraine war live: Russian strikes on Kyiv leave more than 3,000 residential buildings without heat",
    "link": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
-   "summary": "More than 3,000 residential apartment blocks in Kyiv were left without heating in near freezing temperatures after Russia launched an attack \"less than an hour\" after the 48-hour Christmas ceasefire ended, President Volodymyr Zelensky said Saturday. The strikes on Ukraine's capit…",
+   "summary": "More than 3,000 residential apartment blocks in Kyiv were left without heat in near-freezing temperatures after Russia launched an attack \"less than an hour\" after a 48-hour Christmas ceasefire ended, President Volodymyr Zelensky said on Saturday. The strikes on Ukraine's capital…",
    "outlet": "© Valentyn Ogirenko, Reuters",
    "feed": "France 24",
    "kind": "overseas",
@@ -3029,6 +3722,20 @@
    "picked": false
   },
   {
+   "id": "5134701a11851a28",
+   "title": "サーフィンの五輪出場争い激化 多数のトップ選手参戦で：時事ドットコム",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5mSDQxd0ZoRjBSVUd6UDNpSkt2TTJtR0VrZjlVcnRJWldQdWMxcHBPSjczNXZGWUU4OG1SRTRueEdkSV82NzFjbFZMSlkzejZnd1h0aE9sZlNNR2E4NkxaVWNOYw?oc=5",
+   "summary": "サーフィンの五輪出場争い激化 多数のトップ選手参戦で：時事ドットコム 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T05:32:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "b6876dd99f09649a",
    "title": "帰省ラッシュに影響も 空の欠航相次ぐ 北日本から西日本で大雪予報",
    "link": "http://www.asahi.com/articles/ASVDV1HWDVDVPTIL006M.html?ref=rss",
@@ -3126,7 +3833,7 @@
    "id": "9b05422579fdb08f",
    "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
    "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
-   "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least a dozen more shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring call…",
+   "summary": "One killed and at least 12 reported injured as hostilities resume after first of three holiday truces between Russia and Ukraine Russian strikes on Kyiv killed one person and injured at least 12 shortly after a 48-hour Christmas ceasefire ended with Moscow ignoring calls to exten…",
    "outlet": "The Guardian World",
    "feed": "The Guardian World",
    "kind": "overseas",
@@ -4251,9 +4958,9 @@
   },
   {
    "id": "c89fbb4aa13fe463",
-   "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
    "outlet": "BBC World",
    "feed": "BBC World",
    "kind": "overseas",
@@ -4435,6 +5142,25 @@
    "picked": false
   },
   {
+   "id": "92a441d3c1df8e9e",
+   "title": "マイナポータル関連で不正アクセス 30万人の個人情報漏えいか 制度の信頼揺らぐ事態",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4tLWRUQlJHMWVJUkExNTFoaEhvMUZXV3pLWVF2bmZrcjVhQVdta2dDUER2MHAzNVlENXdUb0czdjZQOWF5ZG55OFRDRDRPMWtZQ2JN?oc=5",
+   "summary": "マイナポータル関連で不正アクセス 30万人の個人情報漏えいか 制度の信頼揺らぐ事態 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-26T00:15:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": {
+    "title": "【ノーカット】30万人分の個人情報流出か 一部にマイナンバーも マイナポータル関連に不正アクセス 古川デジタル大臣が会見",
+    "outlet": "テレ東BIZ",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpQWhRRHRrRHpUSzB4Q01PLXdrYlpWaTZKb2NZQ3NkX3hrQjJuRU01X293bktqQTk4VzhleDcxT1U5OHp4eXpBcmhrckM1b1ZaNlh0OFZuODZfT2JFRklHaVltMVo?oc=5",
+    "score": 0.57
+   },
+   "picked": false
+  },
+  {
    "id": "fe460847ed15b0d3",
    "title": "ローマ教皇レオ14世がクリスマスのメッセージ、AI巡り「目を覚ます」必要性訴え",
    "link": "https://www.cnn.co.jp/world/35257046.html?ref=rss",
@@ -4601,6 +5327,20 @@
    "first_seen": "2026-12-26T01:16:59Z",
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/12/25/20261225k0000m310319000p/0c10.jpg?1",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "ed621bf64de7d537",
+   "title": "故石川文洋さんのフィルム２万点 沖縄県公文書館、公開に向け準備",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IY2FSSHlrd2xFTmk4ck9wLWJrbWxsS0F3V2pXTFpSYVhnNkFEUlg3blVxNTVPUDlpUVhNUF9YVEtwMWVyWFZfNHNBeGFBY1plX3Rn?oc=5",
+   "summary": "故石川文洋さんのフィルム２万点 沖縄県公文書館、公開に向け準備 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-25T23:44:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -4910,6 +5650,20 @@
    "picked": false
   },
   {
+   "id": "2ddeec596d0eaabb",
+   "title": "銭湯の大人料金上限 100円引き上げ550円に 群馬県が来月1日から",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IamFFOFF2bG1ueWQ3UkFaZWZSVlB2ZEpyeklzNEIyc3VYYWpqUjlnVUJUWmxNbkg0dUZmWEV5VXdIT1MyUktCLXVHVEhQQWMzWERB?oc=5",
+   "summary": "銭湯の大人料金上限 100円引き上げ550円に 群馬県が来月1日から 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-25T22:47:20Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "9b02970d190b59b1",
    "title": "日本のクリスマスの定番はフライドチキン 都内KFCに行列",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9nenZuMnYzZ2pIclozRXdCRUI1UTVDbk10WVg5eXBZa1Vwak16cTlzTXp4Q3JydXB5ZFYyWGxxeW5mbEtTS0oxTXBYbjVwMk9EaFHSAVRBVV95cUxPOFZVMkt4UW12TVBFdkt4TkRCMDN2Y2ZHSXgxX0dGQy1wZUEtUDhrTFFMMUk3ZTdjNHo4dTM1WWFqLXY1Wllic0VKZnc3b1N3LUljSHU?oc=5",
@@ -5032,16 +5786,21 @@
   },
   {
    "id": "a888ddceea4ab335",
-   "title": "成田市長選 あす投開票",
+   "title": "千葉県・成田市長選挙 27日投開票 現職と新人の一騎打ち",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iRFVsN3dkeXpBLWhmeEpKNlllbW1GTWFJSVJldTdqcWs0a0REOEs2N0lKYkJoQ196QlFYcTZjSnNpQXJBbVJabTRQSTA1ekxueXNv?oc=5",
-   "summary": "成田市長選 あす投開票 東京新聞",
+   "summary": "千葉県・成田市長選挙 27日投開票 現職と新人の一騎打ち 東京新聞",
    "outlet": "東京新聞",
    "feed": "東京新聞",
    "kind": "国内",
    "lang": "ja",
    "published": "2026-12-25T22:41:02Z",
    "first_seen": "2026-12-26T01:16:59Z",
-   "tv_match": null,
+   "tv_match": {
+    "title": "元職・現職・新人の3人による宮崎県知事選は終盤戦 27日投開票へ 各陣営が語る手ごたえとは",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Bb2NnYkloY3VEQndLQU5vQTBzTVoxTS1uYmVPbFhvU1ppM1ZoSkRpeGZFc3BvZFlyZk5LbEh4QkdNUUtwdFVfRDdmLWtJUkRaVVlBZ0Vpcw?oc=5",
+    "score": 0.32
+   },
    "picked": false
   },
   {
@@ -5069,6 +5828,20 @@
    "lang": "ja",
    "published": "2026-12-25T22:40:39Z",
    "first_seen": "2026-12-26T01:16:59Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "ce717a15e990653d",
+   "title": "“仙台市地下鉄 仙台駅”構内の通信環境をさらに強化 | 主な通信品質改善エリア | 通信・エリア",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTNW55S21PMHgwYUZDNEZuQ0ViLUFCRHZyRWhpVmdMQWs1S19RZmxacnVEaTdacDR3WVNKbWlkeDNvZFNlOHV1aVZ5eUNjaVk1V0w1UWh2QnBUWmlHOWFTMlNzRnJUVzBPM1lZ?oc=5",
+   "summary": "“仙台市地下鉄 仙台駅”構内の通信環境をさらに強化 | 主な通信品質改善エリア | 通信・エリア NTTドコモ",
+   "outlet": "NTTドコモ",
+   "feed": "Googleニュース：通信キャリア",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-25T22:40:26Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -5150,6 +5923,20 @@
    "first_seen": "2026-12-26T01:16:59Z",
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/12/25/20261225k0000m100314000p/0c10.jpg?1",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "12bac68336abae17",
+   "title": "〈ぎろんの森〉選挙終われば奴隷なのか",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nbVFXZ2ZmR1djUUxYeWNnSTFWcFJVREFxRkt4dTR0MGFIQUk5NG1SR2w5WkJwaHNxVG16Yy03eXdTWGo2d28zZV9HcjRRYnZOa1d3?oc=5",
+   "summary": "〈ぎろんの森〉選挙終われば奴隷なのか 東京新聞",
+   "outlet": "東京新聞",
+   "feed": "東京新聞",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-25T22:25:46Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -5276,17 +6063,36 @@
    "picked": false
   },
   {
+   "id": "fe1a9749877db67b",
+   "title": "「戦争ない世界を」、世代超え発信 １０１歳生存者や大学生ら―シベリア抑留引き揚げ終了７０年",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5OcVVRTnVzM1hSbXBVa2MyQUV1aU1Oc2JTVjFQS0hVSmNvT1hCWW00SnBtVUpRVER4Tm1oZlA5M0VUVi1HMEcyUUhzUVRmb19WLVRJUC1Palg5QmlDWWV3LS02SQ?oc=5",
+   "summary": "「戦争ない世界を」、世代超え発信 １０１歳生存者や大学生ら―シベリア抑留引き揚げ終了７０年 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-25T22:02:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "f3347f4bcb1d11ae",
-   "title": "小泉氏への批判拡大必至 特別防衛監察が初動問題視―自衛隊私的訓練：時事ドットコム",
+   "title": "小泉氏への批判拡大必至 特別防衛監察が初動問題視―自衛隊私的訓練",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92cFlDSU9JSDRRbUhmeERyQTA5VFFFaWNUUlRsUjJlaTRzSFRudTZnRzhmWlZfdXpZZmVSN1hCTTlQU1JBRDRUTWdWX3JHQ0NnOTdQcTBWbEE0RnhtNGRaMUtfbw?oc=5",
-   "summary": "小泉氏への批判拡大必至 特別防衛監察が初動問題視―自衛隊私的訓練：時事ドットコム 時事ドットコム",
+   "summary": "小泉氏への批判拡大必至 特別防衛監察が初動問題視―自衛隊私的訓練 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
    "lang": "ja",
    "published": "2026-12-25T22:02:00Z",
    "first_seen": "2026-12-26T01:16:59Z",
-   "tv_match": null,
+   "tv_match": {
+    "title": "【“私的訓練”自衛隊員死亡事件】特別防衛監察 最初の報告公表 「訓練」→「イベント」に表現修正 遺族からの「情報提供」、元同僚らの「独自調査」など明らかに【news23】",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RU0RWSVA0NXRhMWt0WmlhRXdkNEY1QjVYdGZxMVVwZ1VHWlZhVnpnY1VrQnhfc2xBVDgzTUl6WTR1QkVodFVrRkdncjFyRVBITHJkWGxyOA?oc=5",
+    "score": 0.36
+   },
    "picked": false
   },
   {
@@ -5911,10 +6717,10 @@
    "picked": false
   },
   {
-   "id": "b302d2f498a8e3a7",
-   "title": "ドンと積んだ防衛費の「爆買いリスト」の中身は 「自衛隊の統制もできない政府が…」支出膨張に厳しい目",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tQWRfSjM3MVRSQTRscFN0WHB6TUdud1BpaVlweWhFamlsdXVFWjZwNXZQWlhhT1pSTkk0b2NkYVVTam5ESDktODZwRW51WFE2bDgw?oc=5",
-   "summary": "ドンと積んだ防衛費の「爆買いリスト」の中身は 「自衛隊の統制もできない政府が…」支出膨張に厳しい目 東京新聞",
+   "id": "8fee017f24aa21a4",
+   "title": "PFAS汚染水、沖縄で180万人が摂取か 日本政府が調査に後ろ向きな中、アメリカの大学が推計",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVTkJMNVUwRmdvM3hQNElHRVQ1YkgxTkx6aEpMVUFaMEZBbTZzSXBQTUp2NkUzRm8xZGRDWXQtcldWNzU2cjdVTnVrSG1aNFhKQ0lV?oc=5",
+   "summary": "PFAS汚染水、沖縄で180万人が摂取か 日本政府が調査に後ろ向きな中、アメリカの大学が推計 東京新聞",
    "outlet": "東京新聞",
    "feed": "東京新聞",
    "kind": "国内",
@@ -5925,10 +6731,10 @@
    "picked": false
   },
   {
-   "id": "8fee017f24aa21a4",
-   "title": "PFAS汚染水、沖縄で180万人が摂取か 日本政府が調査に後ろ向きな中、アメリカの大学が推計",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVTkJMNVUwRmdvM3hQNElHRVQ1YkgxTkx6aEpMVUFaMEZBbTZzSXBQTUp2NkUzRm8xZGRDWXQtcldWNzU2cjdVTnVrSG1aNFhKQ0lV?oc=5",
-   "summary": "PFAS汚染水、沖縄で180万人が摂取か 日本政府が調査に後ろ向きな中、アメリカの大学が推計 東京新聞",
+   "id": "b302d2f498a8e3a7",
+   "title": "ドンと積んだ防衛費の「爆買いリスト」の中身は 「自衛隊の統制もできない政府が…」支出膨張に厳しい目",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tQWRfSjM3MVRSQTRscFN0WHB6TUdud1BpaVlweWhFamlsdXVFWjZwNXZQWlhhT1pSTkk0b2NkYVVTam5ESDktODZwRW51WFE2bDgw?oc=5",
+   "summary": "ドンと積んだ防衛費の「爆買いリスト」の中身は 「自衛隊の統制もできない政府が…」支出膨張に厳しい目 東京新聞",
    "outlet": "東京新聞",
    "feed": "東京新聞",
    "kind": "国内",
@@ -5977,6 +6783,20 @@
    "lang": "ja",
    "published": "2026-12-25T20:00:00Z",
    "first_seen": "2026-12-26T01:16:59Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "ffca6c3232247239",
+   "title": "【朝のSTARTO】年男・千賀健永がカウコンで期待するコト 大先輩・SMAPとの「今までで一番緊張した」思い出話も披露",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0ySnFSQzdsODRfVF8wLUY0bnRpM2hQcU9OWEJCMjRMa1RKOXpkdUg3d00tamd4VUhkaHgxdlo3MDF6TEJCM3JvdnZ0LVV4OUM1RmdFY0RlUGw3M1FKRENjQ3pPWFRSX2to?oc=5",
+   "summary": "【朝のSTARTO】年男・千賀健永がカウコンで期待するコト 大先輩・SMAPとの「今までで一番緊張した」思い出話も披露 山陽新聞",
+   "outlet": "山陽新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-25T19:57:58Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -6143,9 +6963,9 @@
   },
   {
    "id": "cfb4f7a3d1ec9e49",
-   "title": "希少種保全へ開発に配慮義務 不十分なら事業者公表―環境省",
+   "title": "希少種保全へ開発に配慮義務 不十分なら事業者公表―環境省：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rb3NsOHQtM0QxNVdtcnFNQ2FqY1VUWnFvcGU4VEtXSXNrTjI0NFFMX2lyWmVTdDhKbnFuZTd3YXY3bm9IbXNkU1VhcFFYOGpGNkkza1B5clRXOWxjN3NMY25jWQ?oc=5",
-   "summary": "希少種保全へ開発に配慮義務 不十分なら事業者公表―環境省 時事ドットコム",
+   "summary": "希少種保全へ開発に配慮義務 不十分なら事業者公表―環境省：時事ドットコム 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -7440,9 +8260,9 @@
   },
   {
    "id": "95a6ef938012bc2b",
-   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "title": "US storm continues to disrupt holiday travel",
    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
    "outlet": "BBC World",
    "feed": "BBC World",
    "kind": "overseas",
@@ -9261,9 +10081,9 @@
   },
   {
    "id": "be7b2f1cc20d3132",
-   "title": "中井亜美、格の違い示す 歌を口ずさんで―全日本フィギュア",
+   "title": "中井亜美、格の違い示す 歌を口ずさんで―全日本フィギュア：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aT3h0cm9VV05pMmtwNW9SUEVveW9QUW5lcVJVZXZLZ2l2N3lkdnowVHhTclNpcGoxNnVYNGtwSkdGT1dGR3RWY1RVT2FhSlNrVXZ3ZHJrb0pSN0pmYjJPcGRMZw?oc=5",
-   "summary": "中井亜美、格の違い示す 歌を口ずさんで―全日本フィギュア 時事ドットコム",
+   "summary": "中井亜美、格の違い示す 歌を口ずさんで―全日本フィギュア：時事ドットコム 時事ドットコム",
    "outlet": "時事ドットコム",
    "feed": "時事ドットコム",
    "kind": "国内",
@@ -9274,7 +10094,7 @@
     "title": "中井亜美が涙の全日本初優勝！3回転半含む全ジャンプ成功で合計230.29点、2位は住吉りをん、島田麻央は3位【フィギュア】",
     "outlet": "TBS NEWS DIG",
     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xWHNLTzVqUmtJY3NTVXVCTmJQNm13LVp5SHdEaF95Z2tpX3BUTW81MFl2TDdzTWxSYUg4X0JmMkZOMkw3b3k5Sk9uaDV4Qi1hVXFuYW9pWQ?oc=5",
-    "score": 0.43
+    "score": 0.32
    },
    "picked": false
   },
@@ -9564,6 +10384,20 @@
    "lang": "ja",
    "published": "2026-12-25T08:57:38Z",
    "first_seen": "2026-12-25T14:51:23Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "c6e56c69a3322cfd",
+   "title": "草間リチャード敬太、声優挑戦へレッスン中と告白 宮田俊哉に「尊敬してます、僕はマジで」",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVhOVlRJcnU5SGtydzdCSnNEQVExVGZUOEpMZlUxWGFMUDVyMHpvczc5X0g4eW9KYlh1M21HTER2MWJnRjI4V1pTZjZTdFNEcmV4Zi1Uc3RvRTFqYVRoNGxNYnYzOHV0R0VBd1l2SG55dklqczhITVhUV09GVkIxTENCVXo2UQ?oc=5",
+   "summary": "草間リチャード敬太、声優挑戦へレッスン中と告白 宮田俊哉に「尊敬してます、僕はマジで」 山陽新聞",
+   "outlet": "山陽新聞",
+   "feed": "Googleニュース：Kis-My-Ft2",
+   "kind": "エンタメ",
+   "lang": "ja",
+   "published": "2026-12-25T08:57:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -10102,6 +10936,20 @@
    "picked": false
   },
   {
+   "id": "60932ff9d4d93907",
+   "title": "【画像】Otonami×J:COM『ときの余韻』第三弾｜あきる野の里山散策と炭焼き懐石 8/9",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXTE8tTmVlR1JBdU5uY0VmY2tBOXM5RzZiTDNEeGxtMFVSUWwtbWNBTjNycXlZY0dsUXd3OWxQTDlMMEV3U0ZfMmo5STJkVlhpUXozZXYxRS14YUhITm5Vams0Ni1KZkVaN2NCcGFkenlRMWxXUHQ4MElrNk4?oc=5",
+   "summary": "【画像】Otonami×J:COM『ときの余韻』第三弾｜あきる野の里山散策と炭焼き懐石 8/9 ライブドアニュース",
+   "outlet": "ライブドアニュース",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-25T08:28:16Z",
+   "first_seen": "2026-12-26T07:26:11Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "255e6c93b1eacd5d",
    "title": "【画像】Otonami×J:COM『ときの余韻』第三弾｜あきる野の里山散策と炭焼き懐石 4/9",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTZlRGOXctQ2xDcHY5WmtnWEQydkh5bkE5Z2xmZy16RmpscDdXeWZQNm9TdkI4UEdENnBWRWdDc21id0gta1ZEb01hN1VLRGZiVG1PTW9pTVdyRFlhRDZnZkp1czBhXzNNZW5uV3VheU94MDdxTFlYZ0pveV8?oc=5",
@@ -10140,20 +10988,6 @@
    "lang": "ja",
    "published": "2026-12-25T08:28:16Z",
    "first_seen": "2026-12-26T14:57:15Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "60932ff9d4d93907",
-   "title": "【画像】Otonami×J:COM『ときの余韻』第三弾｜あきる野の里山散策と炭焼き懐石 8/9",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBXTE8tTmVlR1JBdU5uY0VmY2tBOXM5RzZiTDNEeGxtMFVSUWwtbWNBTjNycXlZY0dsUXd3OWxQTDlMMEV3U0ZfMmo5STJkVlhpUXozZXYxRS14YUhITm5Vams0Ni1KZkVaN2NCcGFkenlRMWxXUHQ4MElrNk4?oc=5",
-   "summary": "【画像】Otonami×J:COM『ときの余韻』第三弾｜あきる野の里山散策と炭焼き懐石 8/9 ライブドアニュース",
-   "outlet": "ライブドアニュース",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-25T08:28:16Z",
-   "first_seen": "2026-12-26T07:26:11Z",
    "tv_match": null,
    "picked": false
   },
@@ -12657,20 +13491,6 @@
    "picked": false
   },
   {
-   "id": "0bc0f390fd890c8f",
-   "title": "「今ほど人と人とのつながりが必要な時代はない」…キャサリン妃がクリスマスイブに届けたメッセージ",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jZFBHc3FwbExQOFl2SzZPalhDWGQyMlU4NzM3UnF5R3FWVWNZVnpDT1E1bzNFbkNEUjVUc1pITUtnUXkzdWpsdVRpanpOS1Ixd0FTTG5MMzIxck1VUURsUVlrWXZ2RXM?oc=5",
-   "summary": "「今ほど人と人とのつながりが必要な時代はない」…キャサリン妃がクリスマスイブに届けたメッセージ ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-25T03:31:00Z",
-   "first_seen": "2026-12-26T14:57:15Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "192754f1da1cbe35",
    "title": "「今ほど人と人とのつながりが必要な時代はない」…キャサリン妃がクリスマスイブに届けたメッセージ",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BSEctd0JqcTNsVktURGFhUWVqaDd6TXNQOE40V1FOd3p4a3NfMjNmcFYxUl95clpZd2tPcmF1a2ZwMTNYbzNmRFgxQ0xveGdvTFRLYmhMWU9pZw?oc=5",
@@ -12681,6 +13501,20 @@
    "lang": "ja",
    "published": "2026-12-25T03:31:00Z",
    "first_seen": "2026-12-25T14:51:23Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "0bc0f390fd890c8f",
+   "title": "「今ほど人と人とのつながりが必要な時代はない」…キャサリン妃がクリスマスイブに届けたメッセージ",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jZFBHc3FwbExQOFl2SzZPalhDWGQyMlU4NzM3UnF5R3FWVWNZVnpDT1E1bzNFbkNEUjVUc1pITUtnUXkzdWpsdVRpanpOS1Ixd0FTTG5MMzIxck1VUURsUVlrWXZ2RXM?oc=5",
+   "summary": "「今ほど人と人とのつながりが必要な時代はない」…キャサリン妃がクリスマスイブに届けたメッセージ ニューズウィーク日本版",
+   "outlet": "ニューズウィーク日本版",
+   "feed": "ニューズウィーク日本版",
+   "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-25T03:31:00Z",
+   "first_seen": "2026-12-26T14:57:15Z",
    "tv_match": null,
    "picked": false
   },
@@ -13467,10 +14301,10 @@
    "image_checked": true,
    "image": "https://cdn.mainichi.jp/vol1/2026/12/25/20261225k0000m010067000p/0c10.jpg?1",
    "tv_match": {
-    "title": "【百条委】「関わっていない」「知らない」蔵内氏の証人尋問 福岡県議会（2026年12月21日掲載）｜FBS NEWS NNN",
-    "outlet": "日テレNEWS NNN",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFRha2RPR0NWelNGV2Y3ZVk4aUZXRjFpdG1aS2dBTl9jbUc1Vi1EVFR2UTZtYXg5djV0YWZtR3lsR2F5aFN3ZE40NThUUWNWR1ZabUpfTjd6Uy1iTUN1cGtpYzlheFFfNEowblp5Y25pSUJ0REhzdUlpMHdhMUJDZ2lNbUV3aHpu?oc=5",
-    "score": 0.36
+    "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは？議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】",
+    "outlet": "TBS NEWS DIG",
+    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfdmNPeFZqa29WTVd6R21Cb2c2VzdONFBjU2djbW51RmJnbFhiYmFTNXozS3BPeXJTWU0zSnNWbkxnWmFjQnhYa0RtWTJ0TzZBbVg1Yjh3dw?oc=5",
+    "score": 0.43
    },
    "picked": false
   },
@@ -13921,6 +14755,25 @@
    "picked": false
   },
   {
+   "id": "6f70a428056f0df8",
+   "title": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PeExWRTI0aS1OX2tzaUx3aExRVi13MWdGY01vQi1VNXpIb1VFMTVjZV8zcVlFaEZTcUFMSVRjZlVzak1WMjZXbnpvbGdaWlJ2QWfSAVRBVV95cUxPNmNEVmVWck9Pd2FDRnZVZmNrNkFQeHE5YjEwSEp5b2F4eUtjd29XVlJ0V0F3b0g4UF84ZUNHcE5hNF9MQldtVlZPalB0bjFEeGduQVE?oc=5",
+   "summary": "ウクライナとロシア、クリスマス停戦おおむね順守 双方が違反を非難 AFPBB News",
+   "outlet": "AFPBB News",
+   "feed": "AFPBB News",
+   "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-25T01:35:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": {
+    "title": "ウクライナとロシアがクリスマス停戦 双方が違反主張も「おおむね守られている」",
+    "outlet": "テレ朝NEWS",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSX0pwc25CNmJhRWJhSlRLNDZhcF9FWlhOQlAtOWxlOXZBX3VqN0oxTWhVMkp5c19kcDluejVpV2VUVGZ4RTVyd19TTDhmUFFlUFpBTXhvTVNmVmVYeEs1UFhUU2xya3I0Z0lJaHR1MzZZcHJVQy1oeUFR?oc=5",
+    "score": 0.69
+   },
+   "picked": false
+  },
+  {
    "id": "91eac39d6dd40fc1",
    "title": "ファストリ、初任給４０万円に ３年連続引き上げ：時事ドットコム",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5aM0dmcVBLV3puSTQwaVBVdXJSRTdjMmNzVG9SQ2lxZEViWkh2aWg2Sk1ScDI4QVBYNXFOcEhRUUwwWW5fcGZBN0NLQ1ItbzJVVGJ1TDdBNjkxdjZBR1BZakEwUQ?oc=5",
@@ -13931,6 +14784,20 @@
    "lang": "ja",
    "published": "2026-12-25T01:35:00Z",
    "first_seen": "2026-12-25T06:20:55Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "b080b92f3e1f2965",
+   "title": "韓国・延世大学、再びハッキングの疑い…個人情報流出の有無を調査",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NaVgwQ2c1MXh6UWZMSGhQSk9PNG50TGZxRWtRQzhNcl9IcUp1YXlxVThZSnd2YkZLTWw1aGtCSHBteVYxdlQ3SmFXaGJpYjAyYlHSAVRBVV95cUxQTjNmY0NqZkdMNnIxV1dNeGhiazktaEpzQ3h2STZ0VV9meFFGTVdkRmhiREp4Q1FfM2ctWDlVVDh5QnhRUDNiV2pIanBpU1JfM2Nyejg?oc=5",
+   "summary": "韓国・延世大学、再びハッキングの疑い…個人情報流出の有無を調査 AFPBB News",
+   "outlet": "AFPBB News",
+   "feed": "AFPBB News",
+   "kind": "国際",
+   "lang": "ja",
+   "published": "2026-12-25T01:34:42Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -16142,10 +17009,10 @@
    "published": "2026-12-24T20:45:00Z",
    "first_seen": "2026-12-24T23:33:21Z",
    "tv_match": {
-    "title": "ウクライナとロシアがクリスマス停戦 双方が違反主張も「おおむね守られている」",
+    "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
     "outlet": "テレ朝NEWS",
-    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSX0pwc25CNmJhRWJhSlRLNDZhcF9FWlhOQlAtOWxlOXZBX3VqN0oxTWhVMkp5c19kcDluejVpV2VUVGZ4RTVyd19TTDhmUFFlUFpBTXhvTVNmVmVYeEs1UFhUU2xya3I0Z0lJaHR1MzZZcHJVQy1oeUFR?oc=5",
-    "score": 0.36
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+    "score": 0.4
    },
    "picked": false
   },
@@ -16204,6 +17071,20 @@
    "lang": "ja",
    "published": "2026-12-24T20:30:38Z",
    "first_seen": "2026-12-25T06:20:55Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "1f4bb78f31bf6179",
+   "title": "ドコモで3度止まった5G SA､ソフトバンクとKDDIが認めた｢他人事ではない｣リスク…\"利用者が増えるほど危うい\"構造",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTcDNQU1NXY3NIcGRDSEZEVGdaWTd2aTJZRDN6cUE4XzVmOHhrOWluT2dzbzJRRUJMQ25HVE9Xall1SThKYzVIdFQ4YUc3Szc0M21FaXZwNGFaeUU?oc=5",
+   "summary": "ドコモで3度止まった5G SA､ソフトバンクとKDDIが認めた｢他人事ではない｣リスク…\"利用者が増えるほど危うい\"構造 東洋経済オンライン",
+   "outlet": "東洋経済オンライン",
+   "feed": "Googleニュース：KDDI",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T20:30:00Z",
+   "first_seen": "2026-12-24T23:33:21Z",
    "tv_match": null,
    "picked": false
   },
@@ -16288,20 +17169,6 @@
    "lang": "ja",
    "published": "2026-12-24T20:30:00Z",
    "first_seen": "2026-12-25T06:20:55Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "1f4bb78f31bf6179",
-   "title": "ドコモで3度止まった5G SA､ソフトバンクとKDDIが認めた｢他人事ではない｣リスク…\"利用者が増えるほど危うい\"構造",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTcDNQU1NXY3NIcGRDSEZEVGdaWTd2aTJZRDN6cUE4XzVmOHhrOWluT2dzbzJRRUJMQ25HVE9Xall1SThKYzVIdFQ4YUc3Szc0M21FaXZwNGFaeUU?oc=5",
-   "summary": "ドコモで3度止まった5G SA､ソフトバンクとKDDIが認めた｢他人事ではない｣リスク…\"利用者が増えるほど危うい\"構造 東洋経済オンライン",
-   "outlet": "東洋経済オンライン",
-   "feed": "Googleニュース：通信キャリア",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-24T20:30:00Z",
-   "first_seen": "2026-12-24T23:33:21Z",
    "tv_match": null,
    "picked": false
   },
@@ -17411,20 +18278,6 @@
    "picked": false
   },
   {
-   "id": "3f2529f81bf0e68a",
-   "title": "（画像）アンジェラ・磨紀・バーノンが語るハワイの魅力とアロハの心――2027年新春特番の見どころも！",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zWGNDanp0cEs4VS1VR1I5ZzZoMklmNjZSa1hsNkJzaHRlMmdOM3M0Y2VpRHBMSjk4Mm8wcjFaV1Bycmc5a21nWDY4Y1NLMHFSMm91eU80dGJBOVlpZktIeEM2OG1DQnZVR3RFWmYtWElBYUdCMGJZME93?oc=5",
-   "summary": "（画像）アンジェラ・磨紀・バーノンが語るハワイの魅力とアロハの心――2027年新春特番の見どころも！ J:magazine!",
-   "outlet": "J:magazine!",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-24T18:00:00Z",
-   "first_seen": "2026-12-26T14:57:15Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "182a1730056f86f9",
    "title": "アンジェラ・磨紀・バーノンが語るハワイの魅力とアロハの心――2027年新春特番の見どころも！",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwSjAtdGo0ZXN5LW5QZTBFU0xkTkJXcVRNdDh4MjBWTUZHU0taS1dMd01ZZWNNX2pXM0xaOE5QTDJzUUNLU3o1NFFKZmo0WkJkX3I4UlBNNnNudnlidDl6eDQ4VE80ZDZxVDh2R2ZINA?oc=5",
@@ -17435,6 +18288,20 @@
    "lang": "ja",
    "published": "2026-12-24T18:00:00Z",
    "first_seen": "2026-12-26T07:26:11Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "3f2529f81bf0e68a",
+   "title": "（画像）アンジェラ・磨紀・バーノンが語るハワイの魅力とアロハの心――2027年新春特番の見どころも！",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zWGNDanp0cEs4VS1VR1I5ZzZoMklmNjZSa1hsNkJzaHRlMmdOM3M0Y2VpRHBMSjk4Mm8wcjFaV1Bycmc5a21nWDY4Y1NLMHFSMm91eU80dGJBOVlpZktIeEM2OG1DQnZVR3RFWmYtWElBYUdCMGJZME93?oc=5",
+   "summary": "（画像）アンジェラ・磨紀・バーノンが語るハワイの魅力とアロハの心――2027年新春特番の見どころも！ J:magazine!",
+   "outlet": "J:magazine!",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T18:00:00Z",
+   "first_seen": "2026-12-26T14:57:15Z",
    "tv_match": null,
    "picked": false
   },
@@ -22611,6 +23478,34 @@
    "picked": false
   },
   {
+   "id": "dbd630002e4d385c",
+   "title": "（画像）ブルーインパルス元4番機パイロット・高橋KYONCEE喜代志が語る！「松島基地航空祭」の魅力と知られざる舞台裏",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UVUJhRlFRT1ZlWE1GXzFIWVZ4QmVFMkxVeEpybzQtRU1XZFBKMWJpY2RNSW0wTEhmSFFoQjl4SUNCdjVNOU9Ic20xMU1JVGNjdDZDQXRfenIyYkNINk4yUGg1MzNqQmZvai1icnIzZFdMcnVMeHJLYlNB?oc=5",
+   "summary": "（画像）ブルーインパルス元4番機パイロット・高橋KYONCEE喜代志が語る！「松島基地航空祭」の魅力と知られざる舞台裏 J:magazine!",
+   "outlet": "J:magazine!",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T08:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "de965955a8bf6f07",
+   "title": "『はやく起きた朝は...』出演者3人が語る30年の魅力 松居直美・磯野貴理子・森尾由美インタビュー",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5UQ1FNZWlMcGw4MDlSdFd5dmFEX0FBcmt2N1hxWnNRaDg1emZwbmFvdnRHaXpOemVfb0JQZTdlSTJpVDA0bkFGMTdZeFJqQnpNY0xjbkM3R2h1ZDhkcmw3ZjN4VFZNSHFDeUgwUlhJdw?oc=5",
+   "summary": "『はやく起きた朝は...』出演者3人が語る30年の魅力 松居直美・磯野貴理子・森尾由美インタビュー J:magazine!",
+   "outlet": "J:magazine!",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T08:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "75ecd1254474576d",
    "title": "【M-1グランプリ2026】初出場組の旋風からラストイヤーの悲願まで、テレビ＆配信で120%楽しむ見どころガイド",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fVndRUEhyMHJHLWxJc0pxREh3eFV4dVZJSmk5OEllbXZaY2VJbnB2QkhJSjVQR0hqU3JxVHZZZWZORkQ0Q2Zwdm10Wnl3S1pNM2NNNkJDekdaeWQxczdBRWFLN2I2S3I1RHJHOVlPQQ?oc=5",
@@ -22639,6 +23534,34 @@
    "picked": false
   },
   {
+   "id": "5b2923021a12ffbe",
+   "title": "余命宣告と妻の裏切り...白洲迅・桜井日奈子・庄司浩平「余命3ヶ月のサレ夫」インタビュー（画像 1 7",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1lZ0VKT0JfZHVFV0ZYcTc0THl0d1hHUk96dUlBNWdsdlBTNXBnNjloSHVwX0cwNlVwYjVDTVFiY2dZMUwzMUJCWnlVS09MeHFaNzhSTGlNNHZwaFRRSGdOamNRMVdaUEwxUzZSZ2Vwd3Y3SWpVRDVuTEFB?oc=5",
+   "summary": "余命宣告と妻の裏切り...白洲迅・桜井日奈子・庄司浩平「余命3ヶ月のサレ夫」インタビュー（画像 1 7 J:magazine!",
+   "outlet": "J:magazine!",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T08:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "eaa1d516f73af74e",
+   "title": "『アオのハコ』第37話 あらすじ＆先行カット公開！",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub19Db0xGYW9XT202NmNiLVRHcDF6NUY2TzRWYnlVLXctRkFnSlR3Q1pSNTlEQXhBSi1SZUJWWTNuVEpMZWYzcjU1MExpdExSVTNlbjZSQXhNbFJSYlpJ?oc=5",
+   "summary": "『アオのハコ』第37話 あらすじ＆先行カット公開！ アニメージュプラス",
+   "outlet": "アニメージュプラス",
+   "feed": "Googleニュース：J:COM",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T08:00:00Z",
+   "first_seen": "2026-12-26T07:26:11Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
    "id": "8b6d355331861cfb",
    "title": "石田ゆり子の自然体な美しさに集まる支持！アラ還世代のヒロインを好演した「マイ・スイート・ホーム」ほか出演作3選",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hdmljREE2QmN3ejVpQUZMVFdjRWpRdFVELVU0OEtWQzZKdzczU3lUWXVvSloydTdQelE3OFQ4NGFoX2lPVnp3Z3JRRFJUMW95SHA0R0g0bURuOEdJRl9UZEV0OVJkcVZrUy1XT2JCRQ?oc=5",
@@ -22663,20 +23586,6 @@
    "lang": "ja",
    "published": "2026-12-24T08:00:00Z",
    "first_seen": "2026-12-26T14:57:15Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "eaa1d516f73af74e",
-   "title": "『アオのハコ』第37話 あらすじ＆先行カット公開！",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ub19Db0xGYW9XT202NmNiLVRHcDF6NUY2TzRWYnlVLXctRkFnSlR3Q1pSNTlEQXhBSi1SZUJWWTNuVEpMZWYzcjU1MExpdExSVTNlbjZSQXhNbFJSYlpJ?oc=5",
-   "summary": "『アオのハコ』第37話 あらすじ＆先行カット公開！ アニメージュプラス",
-   "outlet": "アニメージュプラス",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-24T08:00:00Z",
-   "first_seen": "2026-12-26T07:26:11Z",
    "tv_match": null,
    "picked": false
   },
@@ -23762,20 +24671,6 @@
    "picked": false
   },
   {
-   "id": "583fce03e837577a",
-   "title": "ソフトバンク、圏外でもスマホで音声通話へ 「Starlink Mobile V2」でSpaceXと契約",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45S2lBcFc5MUdHM0hEY1N4QXVTaHZGR0cyOU91QWFwN095ZDNqbkdpZURYMnRvT3F3T3JjZnRPejZMTWFoNjdKRmdMNXNrN2s4YzVXd2pOU0F4TVNTWjNIUjBxdlZScnhDYk9NdDVn?oc=5",
-   "summary": "ソフトバンク、圏外でもスマホで音声通話へ 「Starlink Mobile V2」でSpaceXと契約 au Webポータル",
-   "outlet": "au Webポータル",
-   "feed": "Googleニュース：ソフトバンク株式会社",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-24T06:25:00Z",
-   "first_seen": "2026-12-26T07:26:11Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
    "id": "e1e91cfda3985a38",
    "title": "ソフトバンク、圏外でもスマホで音声通話へ 「Starlink Mobile V2」でSpaceXと契約",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10OFJCZ09PQWVySDR6cnM3M0Z0c1UxNndDa0R3Yk9lSnpKRUFaZmpuN2M4NTVfenlsdjZiSTUxTXc5N09FUldSYktVcl9IV3NjN3c?oc=5",
@@ -23786,6 +24681,20 @@
    "lang": "ja",
    "published": "2026-12-24T06:25:00Z",
    "first_seen": "2026-12-24T11:39:12Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "583fce03e837577a",
+   "title": "ソフトバンク、圏外でもスマホで音声通話へ 「Starlink Mobile V2」でSpaceXと契約",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45S2lBcFc5MUdHM0hEY1N4QXVTaHZGR0cyOU91QWFwN095ZDNqbkdpZURYMnRvT3F3T3JjZnRPejZMTWFoNjdKRmdMNXNrN2s4YzVXd2pOU0F4TVNTWjNIUjBxdlZScnhDYk9NdDVn?oc=5",
+   "summary": "ソフトバンク、圏外でもスマホで音声通話へ 「Starlink Mobile V2」でSpaceXと契約 au Webポータル",
+   "outlet": "au Webポータル",
+   "feed": "Googleニュース：ソフトバンク株式会社",
+   "kind": "通信",
+   "lang": "ja",
+   "published": "2026-12-24T06:25:00Z",
+   "first_seen": "2026-12-26T07:26:11Z",
    "tv_match": null,
    "picked": false
   },
@@ -23906,6 +24815,20 @@
    "lang": "ja",
    "published": "2026-12-24T06:14:00Z",
    "first_seen": "2026-12-24T11:39:12Z",
+   "tv_match": null,
+   "picked": false
+  },
+  {
+   "id": "e9ea078b9ea4aa04",
+   "title": "阿部慎之助前監督が球団復帰 新設のフロント職に―プロ野球・巨人",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42aXNTZ296Vi1JaGd2d0NiWDF6ZjY4dVhKVnRGejJkVEs0dXdRZ1Q4bXZwZjVXWWlJQzNEclJYenR2N2tpOFlNeDJlZTJOby1Sdkl0VGtfNDdGTTVmR0l0MTEwaw?oc=5",
+   "summary": "阿部慎之助前監督が球団復帰 新設のフロント職に―プロ野球・巨人 時事ドットコム",
+   "outlet": "時事ドットコム",
+   "feed": "時事ドットコム",
+   "kind": "国内",
+   "lang": "ja",
+   "published": "2026-12-24T06:09:00Z",
+   "first_seen": "2026-12-26T19:27:26Z",
    "tv_match": null,
    "picked": false
   },
@@ -29444,8 +30367,8 @@
    "id": "3c625255bf920130",
    "title": "『藤ヶ谷太輔の古着モノ語り～京都編～』｜エンタメ",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IVzFWYnFCa1Z2bjBMUlVyb0dSQWVlSlI1eTRlb3VLdFBCYm1sQ1VBbmVwVndtRTNRdEFPR3lOV29SMHpYSEZrcnRxNURxWHN5bzhCdXF0dW5QajBCbDV6cQ?oc=5",
-   "summary": "『藤ヶ谷太輔の古着モノ語り～京都編～』｜エンタメ BSフジ",
-   "outlet": "BSフジ",
+   "summary": "『藤ヶ谷太輔の古着モノ語り～京都編～』｜エンタメ BSFUJI",
+   "outlet": "BSFUJI",
    "feed": "Googleニュース：Kis-My-Ft2",
    "kind": "エンタメ",
    "lang": "ja",
@@ -37762,9 +38685,9 @@
    "published": "2026-12-23T04:00:00Z",
    "first_seen": "2026-12-24T23:33:21Z",
    "tv_match": {
-    "title": "顧客情報最大で600万件漏えいの可能性 東北電力ネットワークが発表 （2026年12月23日掲載）｜YBC NEWS NNN",
+    "title": "蔵内氏らのハワイ視察でのゴルフ代「環境調査費」として公費負担か 福岡県議会（2026年12月23日掲載）｜FBS NEWS NNN",
     "outlet": "日テレNEWS NNN",
-    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS3p3SzQwVGJvb3dzTm5QREhZWXRwaGxneXpjUVZvZ0dxZHk1NURlbDJlYXFwYzJNYXJ4cjZNb0hMYS1NVTJLV3o4QkVxbXQ3MGtNZzZTZTRrS3JPU2dEMHBTSGtQYk1ScUpkNlN0ay1KbGc1UWJodk5qOTl6LXZMQTV2dFBZeXM?oc=5",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOTlHNk9RLWNTd1NrWDlpNkZiZFJXdW4tWm52ejFOWTBRUHpLTU13Nnd5aUlKNlZVVkJzdExRQ284VGxMTDFiN09vT3JtaFI5bEJPYXZLLTExTEtjTUtfalFHa1RKVWVHZW4wd1lveE1kTjB2MDBSc2VvdU9rSl9IeHV3YkNTSy10?oc=5",
     "score": 0.48
    },
    "picked": false
@@ -47951,9 +48874,9 @@
    "image_checked": true,
    "image": "https://imgopt.asahi.com/ogp/AS20261222003454_comm.jpg",
    "tv_match": {
-    "title": "【速報】“私的な訓練”特別防衛監察めぐり 高市総理「組織面での課題の解決や再発防止の徹底が重要」 小泉防衛大臣は「適任だと思うから任命」",
-    "outlet": "TBS NEWS DIG",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05YlU3WURpM0tPcGVoVXpXdGN6a1lhZnU3WkpxRnduZFdydHUwSlpldVV6TE9vQUtFVnpKbGZBSWlucjhEZUJPRXdGQmNXcTY5bnd1cGRfZw?oc=5",
+    "title": "【更新中】小泉大臣「指摘を真摯に受け止め」特別防衛監察の初期報告公表 陸自隊員死亡、容疑者のスマホに“暴行する動画”",
+    "outlet": "テレ朝NEWS",
+    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00M3Vmdl95dTJJRE1vcDJrVldhUEVub0tmcUhlUlNKV1pqUEo3Y25GQjNsMVVGQ2JMMWYxRFc1OWw5SG9vNHVuQXl1X0djdVZTb1NlT0xZdk82elRpLXM0czlSVWRwWThuN3pTODlIVDc1Zw?oc=5",
     "score": 0.32
    },
    "picked": false
@@ -75019,844 +75942,45 @@
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797708524.jpg?resize=1620%2C1080&quality=80",
    "tv_match": "unknown",
    "picked": false
-  },
-  {
-   "id": "91a106bd0a4b8ec8",
-   "title": "Police and courts crack down on France’s pre-Christmas protests",
-   "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
-   "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a cr…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a",
-   "published": "2026-12-19T19:19:10Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "bf895e4f045a0171",
-   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-   "outlet": "BBC World",
-   "feed": "BBC World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-   "published": "2026-12-19T19:12:38Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "e38d62729d666d91",
-   "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-   "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-   "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-   "outlet": "BBC World",
-   "feed": "BBC World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-   "published": "2026-12-19T19:07:20Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "d99728df6321d244",
-   "title": "Chinese Embassy in Belgium warns citizens of telecom fraud impersonating diplomatic staff · Ministry of Cyber Affairs",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFB2MXBQTXJRUEdXbGpkTFQtVXNKN2ltMjdzY2E4NDdpdkNRUGJQNkNTYnlGRnFwbjN1X29J?oc=5",
-   "summary": "Chinese Embassy in Belgium warns citizens of telecom fraud impersonating diplomatic staff · Ministry of Cyber Affairs Howl.link",
-   "outlet": "Howl.link",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T19:06:04Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "dfaba09bd527b05d",
-   "title": "燃え尽きたら「3年間休め」──19世紀の医師が勧めた驚きの過労治療",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9VbmFzNXdyU1dKUU4zT0dySlFOUlNtT1dXQWNQSlNaWjhWRTFVeTZLX2xOR0tScWhLYmt4dU85a0dXRmdPRDJzNTl1SF9EaEhEWWgtbTJzSkFLb3M2ekR2MXVPTnNpMENt?oc=5",
-   "summary": "燃え尽きたら「3年間休め」──19世紀の医師が勧めた驚きの過労治療 ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T19:00:52Z",
-   "first_seen": "2026-12-21T09:14:09Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "befb144b51d4521c",
-   "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
-   "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-   "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or even …",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
-   "published": "2026-12-19T19:00:45Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "7e6b82e765ef9190",
-   "title": "Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers",
-   "link": "https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers",
-   "summary": "Nepal's foreign minister and his Syrian counterpart on Saturday called for a United Nations-led investigation into the Israeli strike that killed four Nepalese peacekeepers in Syria on Wednesday. Since the fall of Bashar al-Assad in 2024, Israel has deployed troops to a UN-monito…",
-   "outlet": "© Ghaith Alsayed, AP",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/f2668592-fbdb-11f1-969f-216aed18483f/w:1024/p:16x9/AP26353485941375.jpg",
-   "published": "2026-12-19T18:57:38Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "a1f2e364ff993312",
-   "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
-   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
-   "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three othe…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/331a8f158894f4daea9873ba246fea4deaaccce9/412_0_4101_3282/master/4101.jpg?width=140&quality=85&auto=format&fit=max&s=ff46933fec483c516366f87eb4096883",
-   "published": "2026-12-19T18:33:48Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "1cb18d0a228e5708",
-   "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-   "link": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-   "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s presiden…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=140&quality=85&auto=format&fit=max&s=801169ae24ac3ce3c5a42560cfd09b8d",
-   "published": "2026-12-19T18:33:08Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "45c1dbcc14ecebe2",
-   "title": "Samsung Galaxy S27 Ultra",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04eEhjZ3lwNXFNYkVGLWNtZGl6U1JVRGJ2Q1hSTVFMUkJTZHppbFcxN3p3R2x5Y0N3bnh6alNDUUp1S2RuY1VuOGNOWFgzTTN6UGoteWdYWUJ6LWNfcXR5Ul9UWmgxVXhwM2JqR2hibmNzQ0xKS0E?oc=5",
-   "summary": "Samsung Galaxy S27 Ultra GSMArena.com",
-   "outlet": "GSMArena.com",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T18:17:58Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "fc5874da30b95bb8",
-   "title": "「キスマイ変態中！」デビュー15周年のKis-My-Ft2が挑むHulu初の冠バラエティー！",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14WmtPR205TzFFVzBoSlpzU3hoTUZHcHkxampwZXd6ZGtjQ0ROemVNajBfQmMtSjhLbnpKRzNMdHp6eE1xMUhSS1p3aw?oc=5",
-   "summary": "「キスマイ変態中！」デビュー15周年のKis-My-Ft2が挑むHulu初の冠バラエティー！ TVer",
-   "outlet": "TVer",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T18:17:47Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "867139f4fc15ac8a",
-   "title": "Samsung Galaxy S20 Ultra 5G",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMkRGM1RPUEhLYkI5QjRpYXNXVXZSaXFrbGxZUkczQ3dwcTFwQnBnNjcyTDlQd1l1WVNmd2hZVHZGT1BZV0dESDM0ZHdNcFpkR1loZWJDQTJlM2lZQ2pMbllYNTV0ekNUR2J1alNCR2pxcHpkUUwzOVFSWEllVkt1Tm5jdTdCeGhwUmc?oc=5",
-   "summary": "Samsung Galaxy S20 Ultra 5G GSMArena.com",
-   "outlet": "GSMArena.com",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T18:17:27Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "4e855f3141a5bc0e",
-   "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-   "link": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-   "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T18:04:30Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-19T111716Z_162608700_RC2YAPA348M7_RTRMADP_3_CHINA-FILM-REGULATION-1797699290.jpg?resize=1920%2C1440",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "e5efecf4468e8dd3",
-   "title": "【ニカゲーム】杢代和人、初登場で“天才的ナゾ英語”を連発 二階堂高嗣が絶賛「すごい逸材！」",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RMlRfS3pHeGg1bzVETEw5M2dXRXZ5Y3ZZem0tNWxMVnBxSXBsUkFVd1lTM3NNeGNDMlBlTGNYMVV3RlEzeGZIUDJhSG1acVRieTdmRWJuTktLVk1uVm9XSlhLaTNiTlozX08xY0t4bjRuZ3pE?oc=5",
-   "summary": "【ニカゲーム】杢代和人、初登場で“天才的ナゾ英語”を連発 二階堂高嗣が絶賛「すごい逸材！」 山陽新聞",
-   "outlet": "山陽新聞",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T18:02:45Z",
-   "first_seen": "2026-12-20T01:09:10Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "efa15e4affecac49",
-   "title": "アメリカとイランの合意は「イランの粘り勝ち」に見えるが、実はウィンウィン？ 専門家が語る「裏事情」",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0wVlVpbmN6R2hxRTdMV1ZxTVlOb1ZnOFhOY21DcTVKZlhlMlhjNngyaW1MUkxiaUIwMEROUWJYMUU5bjBxZ0RqSk1OMl9HS0pmelQwOEZmMU1yb1BrR0xrU0RZajhocDlv?oc=5",
-   "summary": "アメリカとイランの合意は「イランの粘り勝ち」に見えるが、実はウィンウィン？ 専門家が語る「裏事情」 ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T17:55:24Z",
-   "first_seen": "2026-12-21T09:14:09Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "348eeb8d7e43b9a6",
-   "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-   "link": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss",
-   "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T17:52:54Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/sade-and-husband-fax-1796871507.jpeg?resize=1600%2C1080",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "6ac8e3e2b0816084",
-   "title": "浜いわ信金、NTTドコモと協定 災害時の通信環境確保：ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBrZC03TlpFOVR2RldJeHNGd2ZJYmsxWV96ZG12Um1CVHBycEFDekhMVFJnM2VZS2w5a2xPYmNhTnMwZkp2TDVORHpuSWNERUp5WkdrQW5GUTEyY0doQjJfY2ZwVng?oc=5",
-   "summary": "浜いわ信金、NTTドコモと協定 災害時の通信環境確保：ニュース 中日BIZナビ",
-   "outlet": "中日BIZナビ",
-   "feed": "Googleニュース：通信キャリア",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-19T17:48:45Z",
-   "first_seen": "2026-12-20T01:09:10Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "b5ecbad68da86938",
-   "title": "Kis-My-Ft2、東京＆福岡のクリスマスイベントとコラボ 公式オリジナルソング＆二階堂高嗣プロデュースのイルミネーションも登場",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yNFRmaHMwZzVXSi1Dd2JzeTRIdXJ6U1dMd3dyQW82SUV2aFI3alVRdWVKQmQySVdIa1RnN3YtdVM3V0ZqcHhZVEtvYll0bXVycnZnOHFlR2owdFk?oc=5",
-   "summary": "Kis-My-Ft2、東京＆福岡のクリスマスイベントとコラボ 公式オリジナルソング＆二階堂高嗣プロデュースのイルミネーションも登場 山陽新聞",
-   "outlet": "山陽新聞",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T17:46:41Z",
-   "first_seen": "2026-12-20T18:32:58Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "a763d6c159820ad6",
-   "title": "Australia：国際ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uZUJZVG1vb3Z6ZlJ3ZXUzZUJ2ejNmYXdLY0ltZ1QtRjVlQm9OQlpOWncwWGhwVzBlNS1aRkFKc2JvT3JQc01aNXlFc1JieldiSUVsYlJwLWF4TC1Dd3FMdw?oc=5",
-   "summary": "Australia：国際ニュース AFPBB News",
-   "outlet": "AFPBB News",
-   "feed": "AFPBB News",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T17:46:28Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": {
-    "title": "最新の国際ニュース",
-    "outlet": "テレ東BIZ",
-    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lc0NwenZOZ092NUJGR2ZhdGF4dERLNUNMNHBGTnZzY2hXR1c5WG5za1l1R3R3SFN5YVVoVkYwNXYzeTJWU0k1MEx3ZG9Uc3BIekdnNkM2OWI3c2NQaDZEVFhtQWs?oc=5",
-    "score": 0.36
-   },
-   "picked": false
-  },
-  {
-   "id": "30b078e7f73c1842",
-   "title": "死亡女性の32歳孫を窃盗容疑で逮捕 群馬・太田の事件",
-   "link": "https://mainichi.jp/articles/20261220/k00/00m/310/001000c",
-   "summary": "",
-   "outlet": "毎日新聞",
-   "feed": "毎日新聞",
-   "kind": "国内",
-   "lang": "ja",
-   "published": "2026-12-19T17:37:18Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://cdn.mainichi.jp/vol1/2026/05/25/20260525k0000m040206000p/0c10.jpg?1",
-   "tv_match": {
-    "title": "腹に刃物が刺さった状態の女性が見つかり死亡 警察は孫を窃盗容疑で逮捕 ワンボックスカーを盗んだ疑い 女性の死亡についても事情知っているとみて調べる 群馬・太田市",
-    "outlet": "TBS NEWS DIG",
-    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42cllQQ2FxZ2pLbUxBZFFzQjVpNXpvWG5ycE41T2VYVVlMc1pOWU9ndUlKSW9RRWZsRmxYbm52dWF1M2VKWmFDSXdZSEdmS0FoSFNTemZvcw?oc=5",
-    "score": 0.62
-   },
-   "picked": false
-  },
-  {
-   "id": "86f085b847c5e615",
-   "title": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-   "summary": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link Reuters",
-   "outlet": "Reuters",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T17:36:53Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "19d5fb45d90ccc69",
-   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-   "outlet": "BBC World",
-   "feed": "BBC World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
-   "published": "2026-12-19T17:22:40Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "b117f0a8e69f5e3f",
-   "title": "Gas station explosion injures several and destroys cars in Nigeria",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss",
-   "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T17:22:24Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700858.jpg?resize=1200%2C675",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "a37bd512ee04e07c",
-   "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss",
-   "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T17:20:20Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700813.jpg?resize=1620%2C1080&quality=80",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "82eec8b8e6621f92",
-   "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss",
-   "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T17:19:35Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797700703.jpg?resize=1920%2C1080&quality=80",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "eea9253ce55c0d78",
-   "title": "Kis-My-Ft2横尾渉、被災地の猫たちを救う活動を見届ける 『坂上どうぶつ王国』出演",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1xZUxzZWhsMEN1MlZfR2gtVzRPeHd6bmI2d1BNZWYyWkZObWZDdU9WWDM0am5wTmZ0NDAyN0RTOE9MMm5jSVEwa1lZVDhNNXYyWHdqSUwwZ2RCSnBzSEE?oc=5",
-   "summary": "Kis-My-Ft2横尾渉、被災地の猫たちを救う活動を見届ける 『坂上どうぶつ王国』出演 山陽新聞",
-   "outlet": "山陽新聞",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T17:15:00Z",
-   "first_seen": "2026-12-20T18:32:58Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "c60a061ef0f46bc8",
-   "title": "二階堂高嗣の“ナゾ英語”に松井ケムリが挑む 視聴者参加型「トンチキ試験」5週連続配信＜ニカゲーム",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYZmRRZktvOWZBOWt2TUI5Wmt5a3UwNmxPM21fLTFIV1RzRTZpLW1SbDJzeXFJNHROMUx4cmNSQzdGZWZJTEdodzg4aHh0ZnJJNDRHN29VWl8?oc=5",
-   "summary": "二階堂高嗣の“ナゾ英語”に松井ケムリが挑む 視聴者参加型「トンチキ試験」5週連続配信＜ニカゲーム WEBザテレビジョン",
-   "outlet": "WEBザテレビジョン",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T17:10:59Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "0a5d666f9e613012",
-   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
-   "link": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
-   "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough ye…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/e2bbadd1263b2d2bf9efd1c4f2a7d26ce7095709/0_0_6017_4814/master/6017.jpg?width=140&quality=85&auto=format&fit=max&s=28be39670064e731d44943db00bfc40f",
-   "published": "2026-12-19T17:00:41Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "1e12e26e4c134f0d",
-   "title": "中日ドラゴンズ・石伊雄太インタビュー「チームを引っ張る『勝てる捕手』へ。成長を支える思考と進化」",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzcnBXd3NTRnE0RGZyb2hwWS1nX1JRM1l1QWlmLVhyeTViSVZ0UERuNk5fY2tlUjg2Y1dhcDdZUXB3Q25ZUWlKczNTTnN0NDdUcUlLZG1mbnNpdVg5TmpHR2NLRFlMUQ?oc=5",
-   "summary": "中日ドラゴンズ・石伊雄太インタビュー「チームを引っ張る『勝てる捕手』へ。成長を支える思考と進化」 J:magazine!",
-   "outlet": "J:magazine!",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-19T17:00:00Z",
-   "first_seen": "2026-12-22T16:55:57Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "7b0650a38a02bb69",
-   "title": "（画像）中日ドラゴンズ・石伊雄太インタビュー「チームを引っ張る『勝てる捕手』へ。成長を支える思考と進化」",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByelBORy1MYS05ZWs3TjN5T3ZtdVJ4NF9tVDFvR2xvT0Y3SVBMLVpVMzhvV2F0amlQekZXa2NHcmxxQ1duTl9VMWtHdTNIU3lRaWNkeEhFRW1LZHR3eVVKTm9KM2V4LXJPUmE1MnJfMS0?oc=5",
-   "summary": "（画像）中日ドラゴンズ・石伊雄太インタビュー「チームを引っ張る『勝てる捕手』へ。成長を支える思考と進化」 J:magazine!",
-   "outlet": "J:magazine!",
-   "feed": "Googleニュース：J:COM",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-19T17:00:00Z",
-   "first_seen": "2026-12-21T09:14:09Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "88f1c8c0ea8b1033",
-   "title": "Sudan war still world's largest humanitarian crisis",
-   "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-   "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-   "outlet": "DW",
-   "feed": "DW",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T16:49:00Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://static.dw.com/image/80230274_6.jpg",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "2e60650162eb86ee",
-   "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss",
-   "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T16:46:55Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797698805.jpg?resize=1920%2C1080&quality=80",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "864d2493d8c4bf80",
-   "title": "Ukrainian journalists risk conscription as tensions with government mount",
-   "link": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount",
-   "summary": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda, one of the country's most widely read online news outlets, has been investigating a…",
-   "outlet": "France 24",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/1a9126de-fbc9-11f1-92b1-dda51d11c6f2/w:1024/p:16x9/capture-653ca16a.jpg",
-   "published": "2026-12-19T16:41:31Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "7b979cf03c4714da",
-   "title": "Compare Samsung Galaxy A53 5G vs. Motorola Signature 27",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NUmxRRm5YMUVwSWw3SUhWaHlHN1I1QXJLQzRrUU9peE02QkRVT0NwNTBOMFFyTjVIeXZUZDJOSnV4R2haVDhOeUVxWW1VWDZ6SzRIeWFGZ3pxMjhaSjVRNVMxNlFxMVpnMVVCeERPQ21vNE05ZHc?oc=5",
-   "summary": "Compare Samsung Galaxy A53 5G vs. Motorola Signature 27 GSMArena.com",
-   "outlet": "GSMArena.com",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T16:40:32Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "f3868c39345e6eb3",
-   "title": "France deploys 70,000 police and imposes restrictions on cost of living",
-   "link": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living",
-   "summary": "Philipp Turle gives us his analysis.",
-   "outlet": "France 24",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/7a0c0132-fbca-11f1-9b90-216aed18483f/w:1024/p:16x9/2026-12-19T160420Z-1108572943-RC23BPAV7449-RTRMADP-3-FRANCE-PROTEST.jpg",
-   "published": "2026-12-19T16:37:54Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "46b78a3d6edaca83",
-   "title": "画像・写真 二階堂高嗣の“ナゾ英語”に松井ケムリが挑む 視聴者参加型「トンチキ試験」5週連続配信＜ニカゲーム＞(2/5)",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE95T1dqempEZmNlNTF0ZmszdnJDcnVzTUtOYnVaaW9vU1F1UEMwdGQzMUtWMmZDeE91MWstSHBpNnJ0eG1kNE9kd1VSd1hJLU5EbWpCVHRxekVUUQ?oc=5",
-   "summary": "画像・写真 二階堂高嗣の“ナゾ英語”に松井ケムリが挑む 視聴者参加型「トンチキ試験」5週連続配信＜ニカゲーム＞(2/5) WEBザテレビジョン",
-   "outlet": "WEBザテレビジョン",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T16:35:12Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "76e58dd9300a6bc0",
-   "title": "US says Somali refugees without permanent residence can be deported",
-   "link": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported",
-   "summary": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy consequences.\"",
-   "outlet": "France 24",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/2cc31d72-fbc8-11f1-89f5-216aed18483f/w:1024/p:16x9/capture-b4d57fce.jpg",
-   "published": "2026-12-19T16:22:53Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "ce808cefa3f75d9a",
-   "title": "＜画像6 / 12＞KDDIの寄付金贈呈式で仲間由紀恵がサンゴ礁の保全をアピール",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9iUTdLemg0VFlTUEhERHBkYTJpRDdpYmEwd2RnMlZBVmZURDhBYnk2V21VWGFtSGN1NGU2TUR4djZGdDdpQlFRcEhwNnNRaEo2VlBIR1QwSFdaZ3FQQ3VqTHpBZHNLbHM?oc=5",
-   "summary": "＜画像6 / 12＞KDDIの寄付金贈呈式で仲間由紀恵がサンゴ礁の保全をアピール ウォーカープラス",
-   "outlet": "ウォーカープラス",
-   "feed": "Googleニュース：KDDI",
-   "kind": "通信",
-   "lang": "ja",
-   "published": "2026-12-19T16:07:22Z",
-   "first_seen": "2026-12-20T06:32:32Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "0998784221946c15",
-   "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
-   "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
-   "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
-   "outlet": "BBC World",
-   "feed": "BBC World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-   "published": "2026-12-19T15:59:59Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "4d4879ce772c4182",
-   "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
-   "link": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
-   "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on Frid…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/5fdc66cd43109f896849a03da286e2ec6e716999/456_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=4dd9b0cc12df4bf7f627dda862e29306",
-   "published": "2026-12-19T15:55:16Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "eb122695eb1a6e07",
-   "title": "Samsung Galaxy S27 Ultra",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92bm1IekpmLTAwZTAyNEU2Z2ZyakItamtnNFJiUV9YNlZEaVBvYzBRVE5USU1mYjBpQzZLZFRPTXBnQ01RSzZTa3BXNmNhVFphNWhHVE1FOV9VcFM3WnhNTHRqMncyemU4T0UwR253RHRacjEyREE?oc=5",
-   "summary": "Samsung Galaxy S27 Ultra GSMArena.com",
-   "outlet": "GSMArena.com",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T15:47:21Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "2216d25cb2c55370",
-   "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-   "link": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
-   "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T15:45:05Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-18T155518Z_729477929_RC2WYOA3CQZO_RTRMADP_3_IRAN-CRISIS-LEBANON-PEACEKEEPING-SOUTH-1-1797688331.jpg?resize=1920%2C1440",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "1841e82d06917db3",
-   "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-   "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
-   "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic role…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=cfe019f7308809dbb2f2a1f9cc76051e",
-   "published": "2026-12-19T15:44:06Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "90bd11a3f0f2097b",
-   "title": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY2tKbm5KTmtiQWNQMjNkNWl5TFdkVUZTamd4V1lfVVBOdHFvb01IUl9fMFlJRHE3eE42eE5lSjF1TlFWU3FvbE9raF9adzU3ZzdtQTNHVVJXdUxFcmNlWjdoSHlWVUd5aTY2QjRlSkU5YXdJdjFuc0RyMXhmakdLNzdXd2V2UDZJQW1WZnUxTHBybktzV1E0QUkwZXhQM3gzWWd5dlg4NVBxVV9oYXRjd2RmRVE3TVhodEZsU1h2RmJRaGdXNDllbndxMjlQSFVZWkE?oc=5",
-   "summary": "Russian state-backed blockbuster glorifies tsar praised by Putin for war of conquest Reuters",
-   "outlet": "Reuters",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T15:32:54Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "3fa9b6c5f8a15320",
-   "title": "Galaxy S25 Update: 5G Call Settings, 550 MB in Korea",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXppakhjS0FaaVY2NUNVdDU0RjBJOUJKcXlsU0I2N2x4RGNGUDIxN29fcnRIa3FkVmx3TjlUWVdTTm9NV1ZQNjNKN1FwdUVHbm5RUVFpcVVYM2oxSEFrTHUwcGdjeXB0MlB1d2lrMnRhSTcxY1NfU1o0Z2tOVmIzVGRjWHFoZkltNTJ5bTVuOWdyWEVuLVRKcA?oc=5",
-   "summary": "Galaxy S25 Update: 5G Call Settings, 550 MB in Korea shattered.io",
-   "outlet": "shattered.io",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T15:21:08Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "6874971a9131a38e",
-   "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
-   "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years. James Bexton blasted flames at staff who challenged him while he was st…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&quality=85&auto=format&fit=max&s=9902a6031f025f838f2dbc533b615e4e",
-   "published": "2026-12-19T15:19:00Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "efa2732f2678c978",
-   "title": "Small crowds in France defy bans on cost of living protests amid high police presence",
-   "link": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence",
-   "summary": "Some 70,000 police officers were deployed across France on Saturday and used tear gas to disperse small crowds of protesters, as authorities banned demonstrations in several cities. The country has seen successive weeks of mass street protests over the rising cost of living, whic…",
-   "outlet": "© Thomas Samson, AFP",
-   "feed": "France 24",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://s.france24.com/media/display/89909472-fbdb-11f1-9978-c96e65c7c051/w:1024/p:16x9/2741b38e0db12d7d3db9a3febf382ed349ce04c3.jpg",
-   "published": "2026-12-19T15:17:35Z",
-   "first_seen": "2026-12-19T22:16:06Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "f2246d18e9e544bc",
-   "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
-   "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T15:11:58Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-1797693059.jpg?resize=1920%2C1080&quality=80",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "3ba9fdf9efbdc688",
-   "title": "Kis-My-Ft2横尾渉、俳句バトルで史上初の2連覇ねらう 二階堂高嗣は観覧ゲストで出演",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqWEthRkpWOVdtQTA2WEdFc0RkUVFoQ2RQSVZrdWhGM3FJQV9xNEdUT2JYcmZWV3gxV3ROOVBKb1hfblRocV92NlVVWk9TcU9wSC1zQjdRSkhaNkYwdlYwN3c5bEl4QQ?oc=5",
-   "summary": "Kis-My-Ft2横尾渉、俳句バトルで史上初の2連覇ねらう 二階堂高嗣は観覧ゲストで出演 福井新聞社",
-   "outlet": "福井新聞社",
-   "feed": "Googleニュース：Kis-My-Ft2",
-   "kind": "エンタメ",
-   "lang": "ja",
-   "published": "2026-12-19T15:11:57Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "87e469647a33500f",
-   "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
-   "link": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
-   "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
-   "outlet": "Al Jazeera",
-   "feed": "Al Jazeera",
-   "kind": "overseas",
-   "lang": "en",
-   "published": "2026-12-19T15:11:18Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "image_checked": true,
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b269795-1797691285.jpg?resize=1920%2C1440",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "a60f12035738cde1",
-   "title": "2026年の肉納め！12月は９の付く日がお得！！ 写真1枚 国際ニュース",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10NVNQa2xldS1zOVpYdlhDSWpON0VlQk5vMEhhQXhrVFByMnk0VXpGTWpWR0RXQnpTTnlKRlBNWEZCR2x6X2IyWFZFNkZpdE56UEE?oc=5",
-   "summary": "2026年の肉納め！12月は９の付く日がお得！！ 写真1枚 国際ニュース AFPBB News",
-   "outlet": "AFPBB News",
-   "feed": "AFPBB News",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T15:08:30Z",
-   "first_seen": "2026-12-20T06:32:32Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "c96b873873d25b55",
-   "title": "「サンリオキャラクターズ」のブックカバーコレクション！アンティーク調のデザインが美しい文具雑貨シリーズが登場",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PVW85VnNVSm9NRmo4M1prZEhBQkkyZHdtQXhqREF4SEJVakF2ODl1ZTJfOTJ3dm1IaXhuUlJzWlg5TUY4VG1jTzhVWHJYMGNXUmc?oc=5",
-   "summary": "「サンリオキャラクターズ」のブックカバーコレクション！アンティーク調のデザインが美しい文具雑貨シリーズが登場 AFPBB News",
-   "outlet": "AFPBB News",
-   "feed": "AFPBB News",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T15:08:15Z",
-   "first_seen": "2026-12-20T01:09:10Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "d1f0fe0642518938",
-   "title": "County reluctantly OKs Minden 5G tower",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdFlXNDh1ZlpURlNmenhiNC1DdVItTHpxYU1FVXZKYUlVNXRxYllyQk9qRHY4YUlIdVpOUllBY255alRhTGpib0dMSndSTWYwVVJrWkQ3RGRsckx6MC1MZVhaNldxcnVwVjlnUXBVVThod2F6ZlBfX1FMZmxyWDN5QXM4MDltMmY3bDZlSm54UQ?oc=5",
-   "summary": "County reluctantly OKs Minden 5G tower The Record Courier",
-   "outlet": "The Record Courier",
-   "feed": "Google News: Telecom",
-   "kind": "通信",
-   "lang": "en",
-   "published": "2026-12-19T15:06:01Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "9a55e76cac8aecec",
-   "title": "【W杯】森保ジャパンの武器「戦術カタール」の正体と、その先にある進化",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80Z1hUZHdUVEpvNEE1M3ZZdFZWb3pJWENyMUhHbFIwTTZNLWZVb0dPWGo0cmF6SkxuSFhQX3M0NVp0Um91TjBpSE16Vkl6X0EyYTd5Yk0zenNfNDR3LTFNRkpwU2t2aV9x?oc=5",
-   "summary": "【W杯】森保ジャパンの武器「戦術カタール」の正体と、その先にある進化 ニューズウィーク日本版",
-   "outlet": "ニューズウィーク日本版",
-   "feed": "ニューズウィーク日本版",
-   "kind": "国際",
-   "lang": "ja",
-   "published": "2026-12-19T15:02:18Z",
-   "first_seen": "2026-12-21T02:17:02Z",
-   "tv_match": null,
-   "picked": false
-  },
-  {
-   "id": "29be072d56fffebc",
-   "title": "NHS to trial ‘game-changing’ treatment for alcohol dependence",
-   "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
-   "summary": "About 500 problem drinkers in Kent, Surrey and Sussex to take part in £2m trial of Australia programme • You’re getting your life back’: success stories from alcohol addiction scheme Dependent drinkers in England will be offered a “game-changing” new way of treating alcohol addic…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/3d23327e0603b4f489a9c39f1d3e4f038a1487ad/722_0_7217_5773/master/7217.jpg?width=140&quality=85&auto=format&fit=max&s=050a85b58bb58c3a450595679547fba7",
-   "published": "2026-12-19T15:00:40Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
-  },
-  {
-   "id": "5a5a3eb1d5ce78f2",
-   "title": "‘Catastrophe’: why the BBC funding row gripped the UK",
-   "link": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
-   "summary": "That the prime minister would take time out from matters of war and peace to focus on the public broadcaster is testament to a divisive British obsession “ Burnham’s Biggest Cock-up,” screamed the front-page headline of the Sun, one of Britain’s top-selling tabloid newspapers, wh…",
-   "outlet": "The Guardian World",
-   "feed": "The Guardian World",
-   "kind": "overseas",
-   "lang": "en",
-   "image": "https://i.guim.co.uk/img/media/b3dfdee6260e628b294b7a0bed7d4b3fba31502e/0_0_4317_3454/master/4317.jpg?width=140&quality=85&auto=format&fit=max&s=4b0fc20b02a934db8f4ef42c24307353",
-   "published": "2026-12-19T15:00:39Z",
-   "first_seen": "2026-12-19T18:32:11Z",
-   "tv_match": "unknown",
-   "picked": false
   }
  ],
  "tv": [
+  {
+   "id": "3dfc093830de0130",
+   "title": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjM1ZPcjhUTXRYZmJHXzZPTUMzSHZlLWRaSUpLQ0J2TmZKYnRyYTBla2NIR05sSUV0TllIbnZ4TVRPN2FYLXhuNHhTMy1BN2FMajV4YlBDVFFpQkFqOVo5LThmUFpSaGhoWndvN1J2eHJzX3JuYjFMUTZ3?oc=5",
+   "summary": "ロシアがウクライナに大規模攻撃準備か 年末年始の停戦前にゼレンスキー大統領が警告 テレ朝NEWS",
+   "outlet": "テレ朝NEWS",
+   "feed": "テレ朝NEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T16:13:35Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "ab1fc6898dd3aad6",
+   "title": "道路脇の側溝に転落か 3歳男児が死亡 横浜市から幼稚園の課外授業で訪れ…雪遊び中、行方不明に 新潟・湯沢町",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xLWlWY1AzTGUyUnJ2Sl9pMW5nay1XM1B0amc2bVRIYkphNngtaDR2WlJTRS1RLUg3eVV0VzlkeEVLWTFMaVNORmcyQXM3WWN5VW85cnp5aw?oc=5",
+   "summary": "道路脇の側溝に転落か 3歳男児が死亡 横浜市から幼稚園の課外授業で訪れ…雪遊び中、行方不明に 新潟・湯沢町 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T15:00:53Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "294b0ffd7ca3a149",
+   "title": "都内で今井記者の「解放を求める会」 妻・のぞみさんの新たな手紙 拘束から75日",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHOUpQOXZ1MXhkR1l4ZXhRQ3VWNlhURHJPalBHVHl5VlE1U01xc0J1SHhrSXB4alBLTFUySUk2bF9pRXZTdklaREg5dmFGSnI3M2sydE1XTE5VaDc1ejlCSkl5WnZVMGFaNVU2RWtUSkpUU1BEZlk5VVl3?oc=5",
+   "summary": "都内で今井記者の「解放を求める会」 妻・のぞみさんの新たな手紙 拘束から75日 テレ朝NEWS",
+   "outlet": "テレ朝NEWS",
+   "feed": "テレ朝NEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T14:20:20Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
   {
    "id": "1b8f61aca29da455",
    "title": "中井亜美が涙の全日本初優勝！3回転半含む全ジャンプ成功で合計230.29点、2位は住吉りをん、島田麻央は3位【フィギュア】",
@@ -75894,6 +76018,54 @@
    "first_seen": "2026-12-26T14:57:15Z"
   },
   {
+   "id": "cbc4cc1576f64494",
+   "title": "商店街のアーケードで“カーチェイス” 逃走する白いセダンをパトカーが追跡 目撃者「80km近く出ていたのでは」道交法違反の疑いも 広島",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE12M2RZSmxhdmt3UzgxcV9CS2JyMFF0R2xTVDJLSU5Za2VCSlFZOWZmRWxJSGdJX0ZZMXNubHlmTldvZkNvMGJuTnRFaGV2S2hwSFZoQkFvTQ?oc=5",
+   "summary": "商店街のアーケードで“カーチェイス” 逃走する白いセダンをパトカーが追跡 目撃者「80km近く出ていたのでは」道交法違反の疑いも 広島 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T11:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "136bf6516f5c6e5b",
+   "title": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは？議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfdmNPeFZqa29WTVd6R21Cb2c2VzdONFBjU2djbW51RmJnbFhiYmFTNXozS3BPeXJTWU0zSnNWbkxnWmFjQnhYa0RtWTJ0TzZBbVg1Yjh3dw?oc=5",
+   "summary": "金銭授受疑惑に海外視察2.8億円 福岡県議会 独自取材で判明した百条委での「不正確な答弁」とは？議員の“カバン持ち”のリストにはチキンラーメンまで【報道特集】 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T10:48:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "3e072ec6a3a6ad78",
+   "title": "「表現は図工の延長」大阪万博やYOASOBIも…世界三大広告賞を受賞の映像ディレクター牧野惇さん 素顔と創作の源に迫る",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1WYmFQUmRkdjEtMV95dlc3RkZmeTdRWmNiNG9DZ1hVR2hDVmpHdlVTU0dLSnMtTFZEc3BiVlR6Z2RxdmJjM2ozVkxrUVlwZw?oc=5",
+   "summary": "「表現は図工の延長」大阪万博やYOASOBIも…世界三大広告賞を受賞の映像ディレクター牧野惇さん 素顔と創作の源に迫る FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T10:30:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "1034f66a41179df6",
+   "title": "【宮崎県】12/27の天気予報",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ibEJmcUtqbmVsbFVlWWVJMElHUHFuWTZVWDNQVmxpNTdyODljVm1QczZ6N0pzZ0hqd1lEMlYxTGhHMDRTdXY1YmJRQWhDZw?oc=5",
+   "summary": "【宮崎県】12/27の天気予報 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T10:30:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "7229941616aa15f5",
    "title": "長崎県・対馬でハチミツの品評会",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5MN19nSEsyRGJvanQ1NmJ3aEhxbm8tbF95NlZvRVhzcWVxTUdKcC1DNFBPOVVVNm1GTGVrWjNabWQwREFLTmJEUzBBaUEwUQ?oc=5",
@@ -75904,6 +76076,30 @@
    "lang": "ja",
    "published": "2026-12-26T10:01:07Z",
    "first_seen": "2026-12-26T14:57:15Z"
+  },
+  {
+   "id": "ed80e8406172d558",
+   "title": "特別防衛監察 元自衛官が語る“調査の実態”「訴えた3名は飛んだ」黒塗り記録・記憶にない聴取日時…申し出て「不利益取り扱い受けた」の声も【報道特集】",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtTm9BZ1dnUWNFcS1xX1NTV0VZZEozMF9EaHo2aTNWVnJnVmJvLUM4RFd0U1VwNm5MVlhWX1BubHhrbzdpVXEybGRkVDI0UFVKTG9CZ05vOA?oc=5",
+   "summary": "特別防衛監察 元自衛官が語る“調査の実態”「訴えた3名は飛んだ」黒塗り記録・記憶にない聴取日時…申し出て「不利益取り扱い受けた」の声も【報道特集】 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T09:53:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "4d20f7e393b79321",
+   "title": "長さおよそ2メートル 風力発電機のプロペラ吹き飛ぶ 県内強い冬型に （2026年12月26日掲載）｜青森放送NEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXRNZF9UR3MtcElxRHRWdzhwM1QwaXdEZVNMbzg5bTJtTHZMTHU5bkxnWkYtSTlTX1o0LVZOZlcyN1ktSXh3U29uVWdYUW5KVTdwUm5lODROMERCbWdsMkZheWJDdV9CbFNLdGhsTjdGMHBJS01kNlluWGcyeTF2MndIbVNfRTg?oc=5",
+   "summary": "長さおよそ2メートル 風力発電機のプロペラ吹き飛ぶ 県内強い冬型に （2026年12月26日掲載）｜青森放送NEWS NNN 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T09:04:01Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "c36e77d684da8c36",
@@ -75918,6 +76114,30 @@
    "first_seen": "2026-12-26T14:57:15Z"
   },
   {
+   "id": "7f6ac903212be916",
+   "title": "大雪警報は解除も 富山県内広い範囲で雪 （2026年12月26日掲載）｜KNB NEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSG9uQlNvTVd5VGRKOWlUd3JOLVVKYTUwY3dmWnY2eDB0bml0MjVnVzVVSG13OEhxMWN1Y1dvVjJWakhXRHNkclY1S1B5QU44NF9USVY1Qmc3U3gxZE0ta1hpVmZub2Z2bFB0VDBJMjgxcFNrbFR1TmdIRVBNSkVaMWlfWC1fOHc?oc=5",
+   "summary": "大雪警報は解除も 富山県内広い範囲で雪 （2026年12月26日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T08:44:01Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
+   "id": "e81256c0f8dc43c2",
+   "title": "脱線事故から4日目…京成押上線が全線再開 乗客5人重軽傷 車両をチェーンソーで切断し撤去 本数減らし運行",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGLThlZFNxSkFaLVZXUG1IWUhyOWNRVUJ2YjFNbXRWV2FxOHk0bElBYllNZjUyWVRzekZ1T0lZVm03c2RTSUpXMzdTNkxYRXFjY19lSVctNA?oc=5",
+   "summary": "脱線事故から4日目…京成押上線が全線再開 乗客5人重軽傷 車両をチェーンソーで切断し撤去 本数減らし運行 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T08:20:46Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "318ea6100ad5f22a",
    "title": "フィンランド大統領「撃墜ミサイルはロシアの可能性高い」",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0b0FNQ3NiN1J2bFU1WmlZaGhWQWxtMHlIZVVsanVnbGIzNVExdFh1b09wV2tCSmp4TWNJakpPaWY4QzR2LTYxMzFENFltTllsUHpSU2VTdnVPV3otekZJcEd4QQ?oc=5",
@@ -75930,10 +76150,10 @@
    "first_seen": "2026-12-26T14:57:15Z"
   },
   {
-   "id": "5cf988d57cb04884",
-   "title": "不正入手ポイントで高額商品詐取か 中国籍男女9人逮捕",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5keU15UnlqRTlsbkhEejQzTlJ3eG05UFRxQU9OZlI4bDFIc3hKb0xlaUNwLV9YbHpiSEViQkFIRm9rT0h5RGxWaVBoVi1sVjdINWkySDFaWHBvSTdKYm5JdXdlQQ?oc=5",
-   "summary": "不正入手ポイントで高額商品詐取か 中国籍男女9人逮捕 テレ東BIZ",
+   "id": "874b32a91465e1d1",
+   "title": "ロシア・ウクライナ停戦期間終了 露軍が発電所などを攻撃",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fUnBqbllpUzhjU3djaHVTZkxVcTBXZjZqa0RyOXZOeEE2bEJHeXJtRElkcEtzdS1PSVB3SUxibks1ZjhPREdYSXIwdnh6TDNvaFJvbFRYaE9ZcVFmb2NhcjNPZw?oc=5",
+   "summary": "ロシア・ウクライナ停戦期間終了 露軍が発電所などを攻撃 テレ東BIZ",
    "outlet": "テレ東BIZ",
    "feed": "テレ東BIZ",
    "kind": "tv",
@@ -75942,10 +76162,10 @@
    "first_seen": "2026-12-26T14:57:15Z"
   },
   {
-   "id": "874b32a91465e1d1",
-   "title": "ロシア・ウクライナ停戦期間終了 露軍が発電所などを攻撃",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fUnBqbllpUzhjU3djaHVTZkxVcTBXZjZqa0RyOXZOeEE2bEJHeXJtRElkcEtzdS1PSVB3SUxibks1ZjhPREdYSXIwdnh6TDNvaFJvbFRYaE9ZcVFmb2NhcjNPZw?oc=5",
-   "summary": "ロシア・ウクライナ停戦期間終了 露軍が発電所などを攻撃 テレ東BIZ",
+   "id": "5cf988d57cb04884",
+   "title": "不正入手ポイントで高額商品詐取か 中国籍男女9人逮捕",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5keU15UnlqRTlsbkhEejQzTlJ3eG05UFRxQU9OZlI4bDFIc3hKb0xlaUNwLV9YbHpiSEViQkFIRm9rT0h5RGxWaVBoVi1sVjdINWkySDFaWHBvSTdKYm5JdXdlQQ?oc=5",
+   "summary": "不正入手ポイントで高額商品詐取か 中国籍男女9人逮捕 テレ東BIZ",
    "outlet": "テレ東BIZ",
    "feed": "テレ東BIZ",
    "kind": "tv",
@@ -76002,6 +76222,18 @@
    "first_seen": "2026-12-26T14:57:15Z"
   },
   {
+   "id": "710d701b6628d8e6",
+   "title": "アメリカ各地で大雪などの悪天候 空の便に影響、3800便超が欠航・遅れ（2026年12月25日掲載）｜日テレNEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQ3JNQVFFT1NVcVE4dlpWX1kwZG1QS1JzQ3RMdVFrcmVzTzlmcUpPaVBIdFB4WUJGQ1U1UEtvUXB0U2d5elYtbkJwQjZBTGc3VjRYb2V3bUVZOVRKdXc4QXJZSVJ6VDRaaW9Vc1BGdHJlS0d0QzBMYVhjOEpxYWg4RFFFdEI?oc=5",
+   "summary": "アメリカ各地で大雪などの悪天候 空の便に影響、3800便超が欠航・遅れ（2026年12月25日掲載）｜日テレNEWS NNN 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T07:34:02Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "fe5a9909fb58ff3a",
    "title": "京成電鉄運転再開できず “脱線”の線路は都が維持・管理",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkY2tHdjA1Z3BXQVV2cXdkSUZnX3RkN05XRkI2aUxhTkNESzNXa1l5bk9ORWFHaFdZbF9qbGpUTi1PYmhaTnlmb1JOcmx0bjlvLTkybXhSRTJRNDE4TnI2dUh3QnQ1SHdmSkgzemlBSm90UQ?oc=5",
@@ -76039,9 +76271,9 @@
   },
   {
    "id": "14b97dd54fdf3814",
-   "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で暫定1位！全日本2度目の挑戦【フィギュア・アイスダンス】",
+   "title": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で首位発進！全日本2度目の挑戦で頂点へ【フィギュア・アイスダンス】",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBSzBEcnJIR2gtaWV3UWk5NFNCWktfX1R3RnVHXzdtMmNRNExic2FFVTRlMmhDVlo5MVFQMTQzV21GYXNHXzlGR1RGWHFNUU02TXZOZklkRQ?oc=5",
-   "summary": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で暫定1位！全日本2度目の挑戦【フィギュア・アイスダンス】 TBS NEWS DIG",
+   "summary": "紀平梨花＆西山真瑚“りかしん”、RD自己ベスト69.63点で首位発進！全日本2度目の挑戦で頂点へ【フィギュア・アイスダンス】 TBS NEWS DIG",
    "outlet": "TBS NEWS DIG",
    "feed": "TBS NEWS DIG",
    "kind": "tv",
@@ -76158,6 +76390,18 @@
    "first_seen": "2026-12-26T07:26:11Z"
   },
   {
+   "id": "c9c905ec4052824a",
+   "title": "雪かき中の80代女性が除雪用タイヤショベルにひかれ死亡 運転の男を過失運転致死疑いで逮捕 北海道幕別町",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wVmphNUloVk80VmY5bUVIc0l6TFBEQkR3ZjFqT2VIM1Nvb3M0Ylpta1otY3FMNGFOakw5WXh2TzBaX1JwRWZERjNFaXBBNzhsNjJBWllKWQ?oc=5",
+   "summary": "雪かき中の80代女性が除雪用タイヤショベルにひかれ死亡 運転の男を過失運転致死疑いで逮捕 北海道幕別町 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T03:07:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "3b4200da37d7fa18",
    "title": "大型トラックが高架下のため池に転落…運転手死亡 山陽道で一部通行止め 山口・防府市",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE83cndjN1FNVnFUWGtLVFQ4QksxSDluNXNxQkhwcDZweU9DSHIyX1ltZnByMm14TG8yTzJoZnBRM0J4d0RuREU4cVFmdDhKSzJyQmh2N2JtV2RjUE81ZmJZSmhTRUJRb1ZkVzl3SlRQT0o2WFptT1AzMVlkX0Q?oc=5",
@@ -76180,6 +76424,18 @@
    "lang": "ja",
    "published": "2026-12-26T02:48:00Z",
    "first_seen": "2026-12-26T07:26:11Z"
+  },
+  {
+   "id": "3f41d45c96b2c51a",
+   "title": "きのう富山市で軽乗用車が街灯に衝突 女性が意識不明の重体（2026年12月25日掲載）｜KNB NEWS NNN",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYl8yZXdqTE9vVzlyRHlWdHAwVGg0cV8wMUdCZmg0eHNPNjh6Qk1oay1CdEp0d181NHJSMkZxckQ5RGhWSS0tS09iTVZQM2NxbzhnMHYzM0x5MjloeUoyNTRGalktWndUUG5rN1M1MTVaSWQ3T0syYktZZ1Z5V0tpYXBpVC1qZWs?oc=5",
+   "summary": "きのう富山市で軽乗用車が街灯に衝突 女性が意識不明の重体（2026年12月25日掲載）｜KNB NEWS NNN 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T02:47:01Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "c387958878e689bf",
@@ -76216,6 +76472,18 @@
    "lang": "ja",
    "published": "2026-12-26T02:04:00Z",
    "first_seen": "2026-12-26T07:26:11Z"
+  },
+  {
+   "id": "d17b9a59724c40c1",
+   "title": "今季一番の寒気が愛媛にも ２６日夜から２７日夕方にかけ山地や南予平地で大雪の予想【愛媛】",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82aGpzMzZqVnlHb3lTYnh4dU81YVJaN19oaWkxejNxSXU3NlQtR3NkTWE0dVJwZ1FtdmRqMDlGYjNDcXF0bHY3MDFHRjJCUQ?oc=5",
+   "summary": "今季一番の寒気が愛媛にも ２６日夜から２７日夕方にかけ山地や南予平地で大雪の予想【愛媛】 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-26T01:58:09Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "385fdfec4b6829aa",
@@ -76396,6 +76664,18 @@
    "lang": "ja",
    "published": "2026-12-25T22:23:02Z",
    "first_seen": "2026-12-26T07:26:11Z"
+  },
+  {
+   "id": "2c49e468b7951e07",
+   "title": "「借金ある人間を海外へ」報酬50万円 タイで大使館に逃げ込んだ被害者も…「感謝状の女」がトクリュウの中心人物に 首都圏の強盗事件にも関与か【後編】",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBsQXBIZGFpbVhqME5JWUlkQ2hna243dkVqU2NqUWxmeUJYd1NFUlRQUmV4N1pSV2xWd0wyQjdMc296cnRrVG1tanVRLUhPb0VGdEtqOWYxUQ?oc=5",
+   "summary": "「借金ある人間を海外へ」報酬50万円 タイで大使館に逃げ込んだ被害者も…「感謝状の女」がトクリュウの中心人物に 首都圏の強盗事件にも関与か【後編】 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T22:01:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "465239e7c2f59599",
@@ -76614,6 +76894,18 @@
    "first_seen": "2026-12-25T14:51:23Z"
   },
   {
+   "id": "5e0cfb0c671bf2f4",
+   "title": "過去最大151兆円予算！財源確保は？▼レア品査定部隊｜NIKKEI NEWS NEXT",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iaFlRYlIxSmxKUkVET25QNWRaOXlSNm16QlI4SndvWDlfYmFwVURVMElhTzdTWHVoSjFnZWllWjBXRUhfdk5GTnp1UzByOFF4LUZHSU1pa1oxQXBJMWJ3Sy1QdWlRdw?oc=5",
+   "summary": "過去最大151兆円予算！財源確保は？▼レア品査定部隊｜NIKKEI NEWS NEXT テレ東BIZ",
+   "outlet": "テレ東BIZ",
+   "feed": "テレ東BIZ",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T12:54:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "c6e15a05462ac2e6",
    "title": "ユニクロ初任給40万 AI時代に買う「現場力」",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DdWJCeEJ2a0k5Sk82UDFMNlFKbHQwcElQWjI5RmpQSmxfaVBSY0FGSnR0Rl9pR3I4bHZfelFCNDZLNGxYZ0N0a2xTQ0htT19aQ0VZdGZRdUNsMVoyTTJqcjM3Tms4dlpa?oc=5",
@@ -76660,6 +76952,18 @@
    "lang": "ja",
    "published": "2026-12-25T12:05:00Z",
    "first_seen": "2026-12-25T20:37:37Z"
+  },
+  {
+   "id": "d18e67248430860a",
+   "title": "免許更新を忘れ9か月気づかず 公用車など無免許で運転した松江市職員を減給の懲戒処分",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwaERWWk9Bbm50RERCUjNWcWpOa0NXZklmMHo5NmM2UllMaGZ5RE1oQmtYOXV3OUlHQmhVUEZ2YWRnRVhXN3pWNkVWUnNNdw?oc=5",
+   "summary": "免許更新を忘れ9か月気づかず 公用車など無免許で運転した松江市職員を減給の懲戒処分 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T11:55:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "a4cf35e5ea291a74",
@@ -76720,6 +77024,18 @@
    "lang": "ja",
    "published": "2026-12-25T11:07:30Z",
    "first_seen": "2026-12-25T20:37:37Z"
+  },
+  {
+   "id": "afdd8b4208999951",
+   "title": "【倒産】ブライダルプロデュース業者が破産手続き開始決定...沖縄やハワイなど国内外で挙式企画 負債1億1780万円【帝国データバンク】",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6OFhPUmV5VWlzdm5yb1RWT3EtOTZzZFRGM0JyNzhZVVVTamtEQmlRd0pINFFzbDFVVWpORl9yMFRWeGRmTENVNWlhODhKaGU3cFRQbFBqRQ?oc=5",
+   "summary": "【倒産】ブライダルプロデュース業者が破産手続き開始決定...沖縄やハワイなど国内外で挙式企画 負債1億1780万円【帝国データバンク】 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T11:00:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "9b8026d6f7e9a9e0",
@@ -76816,6 +77132,18 @@
    "lang": "ja",
    "published": "2026-12-25T09:34:00Z",
    "first_seen": "2026-12-25T14:51:23Z"
+  },
+  {
+   "id": "350a33fdf74607f4",
+   "title": "架空診療の診療報酬騙しとったクリニックの医師ら 詐欺の罪で起訴 愛媛",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9taEl2LUMtYUhrWDZOMW9QM3ZxMWdPbWdxMjRha0MxaVhXTFJIMUpGZTYyeWRoZ01rUERxbFJYVFZLXy1GQm90cEk1VGpiZFVDVHhXeDZLdw?oc=5",
+   "summary": "架空診療の診療報酬騙しとったクリニックの医師ら 詐欺の罪で起訴 愛媛 TBS NEWS DIG",
+   "outlet": "TBS NEWS DIG",
+   "feed": "TBS NEWS DIG",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T09:32:46Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "1b6ad48f7f5ce9d7",
@@ -77106,6 +77434,18 @@
    "first_seen": "2026-12-25T20:37:37Z"
   },
   {
+   "id": "c97d898fba275b1f",
+   "title": "【何が】福岡県とJTBのメールを公開 2社分の見積書を“依頼”「記憶がない」カタール訪問",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd1hkdUpScDN6b3dNNjlaQnVRbzBGQm04WFlabkdYd2xmc2V0eVI3R1BGcm1ydDFlbTRqU0FueGpmVXAydzVXWGZ0TUFGNVBqSDlpSUluQ1ZQWG9zTmZRZUl2SGJ5ekxaZy1qMGdTTFFuck9ZejRmSkQxQ1k3Vl96TDBYUlNwX1NU?oc=5",
+   "summary": "【何が】福岡県とJTBのメールを公開 2社分の見積書を“依頼”「記憶がない」カタール訪問 日テレNEWS NNN",
+   "outlet": "日テレNEWS NNN",
+   "feed": "日テレNEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T07:41:01Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "84f8aabcbac79b84",
    "title": "【速報】ネット上で自身の自慰行為の動画を販売…青森地検の副検事（50代）を懲戒処分",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTXJXbWpFbmJKXzdYR1NWUWlxZmNwV1dhRlZVQmxsalBnWFJFekVqVU1IbE9ha1UxeFBsWmdodTNqQm4wZWg4ZkFtTjdiWEJBamtNREc2eHNJOXg4bmFEYjA1bVBlVTBVRVYyRG1uWGpDV0Q1a25VZElZWnRqZ1NzS2lXdGZEVTA?oc=5",
@@ -77248,6 +77588,18 @@
    "lang": "ja",
    "published": "2026-12-25T05:55:01Z",
    "first_seen": "2026-12-25T14:51:23Z"
+  },
+  {
+   "id": "04a2fbba2907db2e",
+   "title": "菅野智之、明かしていた松井秀喜監督への思い 就任に「鳥肌が立った」 メジャーから巨人に電撃復帰 背番号「18」",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sSXJ5OFptYWJjaUl1UzRQcjBkYmVEZWdQWEczdGxCclRpQm43Z1k0THRDZ3RyN1BvSHJWZlplUUFzVlEyeDR1Y0pPMU1vRlZPaklsdC15WGFfUzZfQ1VmVTZBR19Ed1JkY1FTY2hrZ3I?oc=5",
+   "summary": "菅野智之、明かしていた松井秀喜監督への思い 就任に「鳥肌が立った」 メジャーから巨人に電撃復帰 背番号「18」 テレ朝NEWS",
+   "outlet": "テレ朝NEWS",
+   "feed": "テレ朝NEWS",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T05:50:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
   },
   {
    "id": "3f1d3c2e83e1c7cf",
@@ -77586,18 +77938,6 @@
    "first_seen": "2026-12-25T06:20:55Z"
   },
   {
-   "id": "92beff7aaae131b6",
-   "title": "県護国神社で恒例のすす払い「清々しく新年を迎えられるように」約30万人の初詣客見込む 大分",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51OHJRMFBPVFZNYUxvUFhYTGIxSGo2dzBVVWFnV1Vsb2puOE10aEpFNl90RlF2aHJ4Q1oySjRrS1JLQzQyalhRN3BjV2FvZw?oc=5",
-   "summary": "県護国神社で恒例のすす払い「清々しく新年を迎えられるように」約30万人の初詣客見込む 大分 FNNプライムオンライン",
-   "outlet": "FNNプライムオンライン",
-   "feed": "FNNプライムオンライン",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-25T02:50:00Z",
-   "first_seen": "2026-12-25T06:20:55Z"
-  },
-  {
    "id": "50f31a9b513790e9",
    "title": "【九州で警報級の大雪か】26日（土）から27日（日）に寒波 福岡県と大分県北部・西部で山地15センチ、平地5センチの降雪予想 鹿児島も平地で雪か【雪シミュレーションと年末年始16日間天気予報】気象庁",
    "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5jWHp1dTAtdWpBbXdVVnVpX29Cc3ZBZndjd3JCbVREZVRrMGtwRG1XZmd6YWs1Sl9vd0xuMnBDZEFzY3ZpRlRJNFM2aS1pdnRQZ0xuV1BXcw?oc=5",
@@ -77608,6 +77948,18 @@
    "lang": "ja",
    "published": "2026-12-25T02:50:00Z",
    "first_seen": "2026-12-25T14:51:23Z"
+  },
+  {
+   "id": "92beff7aaae131b6",
+   "title": "県護国神社で恒例のすす払い「清々しく新年を迎えられるように」約30万人の初詣客見込む 大分",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51OHJRMFBPVFZNYUxvUFhYTGIxSGo2dzBVVWFnV1Vsb2puOE10aEpFNl90RlF2aHJ4Q1oySjRrS1JLQzQyalhRN3BjV2FvZw?oc=5",
+   "summary": "県護国神社で恒例のすす払い「清々しく新年を迎えられるように」約30万人の初詣客見込む 大分 FNNプライムオンライン",
+   "outlet": "FNNプライムオンライン",
+   "feed": "FNNプライムオンライン",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-25T02:50:00Z",
+   "first_seen": "2026-12-25T06:20:55Z"
   },
   {
    "id": "9b6dfae34f819b8a",
@@ -78042,6 +78394,18 @@
    "first_seen": "2026-12-26T01:16:59Z"
   },
   {
+   "id": "4ba194d7e2b8093f",
+   "title": "伝説のコピーライター糸井重里！驚きの経営術と手帳の誕生秘話～ほぼ日 糸井重里会長～【カンブリア宮殿／未公開インタビュー】",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FYWcyZEtIRmJBeTNUVUhqa2tsQTg4ZVdYQzlxNVpJcDFIa1Y5cGNxOG9xd1pNd2JjRVhnOF8wTzVpSk16bEpRNnFBZ05kTkM5YVlPYnhrVXVWc256UmU2TXhB?oc=5",
+   "summary": "伝説のコピーライター糸井重里！驚きの経営術と手帳の誕生秘話～ほぼ日 糸井重里会長～【カンブリア宮殿／未公開インタビュー】 テレ東BIZ",
+   "outlet": "テレ東BIZ",
+   "feed": "テレ東BIZ",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-24T14:06:00Z",
+   "first_seen": "2026-12-26T19:27:26Z"
+  },
+  {
    "id": "a31c776d284d21e3",
    "title": "ほぼ日手帳はなぜ世界で売れるのか？100万部突破の裏側と自由な働き方とは？未放送のスタジオトークをイッキ見！【カンブリア宮殿／スタジオ完全版】",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBxcnR3UzR0dkhMVk1TcVF3VzdnZTBBN3F2Z3JyeEtyUmdEaWFNaFhrNDVZaGNnRzNSUjMycWtmR0cwVHc2cXZLeW5TY2VZcko1RUhDVHEybVBkcDdFb0x5VHJB?oc=5",
@@ -78186,18 +78550,6 @@
    "first_seen": "2026-12-25T14:51:23Z"
   },
   {
-   "id": "b8952d78ca42a456",
-   "title": "第一ライフG 初任給 ↑30％ 明治安田 6％以上賃上げ",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80MUZBT1dhaXJuRE5Bbm12a0JwbHNNdThDMFlya1JDMmN6azJwU2ItQkVpZzluQmdoR1VOQzhlLWJhcHJaclJMWVVzMkVkZlppX3Y2RW1qMXZWTlB2VE1ZWjJQTQ?oc=5",
-   "summary": "第一ライフG 初任給 ↑30％ 明治安田 6％以上賃上げ テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-24T13:00:00Z",
-   "first_seen": "2026-12-26T14:57:15Z"
-  },
-  {
    "id": "8fb6724e4b03bfda",
    "title": "国産ヒューマノイド開発で協業 ルネサスとアトム",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41UTVPREV1cWtNVDFOSGcxQVZKOWxlM3czRm5LVDItalBrUDgxZGhZaWRjZ0VhZkxNQlZoM09uOG83cDhGOXRPNkpyRGFHMG41enlKNlIwRVJ3ZVZJZWdXbWdR?oc=5",
@@ -78208,6 +78560,18 @@
    "lang": "ja",
    "published": "2026-12-24T13:00:00Z",
    "first_seen": "2026-12-26T07:26:11Z"
+  },
+  {
+   "id": "b8952d78ca42a456",
+   "title": "第一ライフG 初任給 ↑30％ 明治安田 6％以上賃上げ",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80MUZBT1dhaXJuRE5Bbm12a0JwbHNNdThDMFlya1JDMmN6azJwU2ItQkVpZzluQmdoR1VOQzhlLWJhcHJaclJMWVVzMkVkZlppX3Y2RW1qMXZWTlB2VE1ZWjJQTQ?oc=5",
+   "summary": "第一ライフG 初任給 ↑30％ 明治安田 6％以上賃上げ テレ東BIZ",
+   "outlet": "テレ東BIZ",
+   "feed": "テレ東BIZ",
+   "kind": "tv",
+   "lang": "ja",
+   "published": "2026-12-24T13:00:00Z",
+   "first_seen": "2026-12-26T14:57:15Z"
   },
   {
    "id": "8af01328aa9a39c4",
@@ -88638,174 +89002,6 @@
    "lang": "ja",
    "published": "2026-12-19T20:05:00Z",
    "first_seen": "2026-12-19T22:16:06Z"
-  },
-  {
-   "id": "787945cbc030289b",
-   "title": "腹に刃物が刺さった状態の女性が見つかり死亡 警察は孫を窃盗容疑で逮捕 ワンボックスカーを盗んだ疑い 女性の死亡についても事情知っているとみて調べる 群馬・太田市",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42cllQQ2FxZ2pLbUxBZFFzQjVpNXpvWG5ycE41T2VYVVlMc1pOWU9ndUlKSW9RRWZsRmxYbm52dWF1M2VKWmFDSXdZSEdmS0FoSFNTemZvcw?oc=5",
-   "summary": "腹に刃物が刺さった状態の女性が見つかり死亡 警察は孫を窃盗容疑で逮捕 ワンボックスカーを盗んだ疑い 女性の死亡についても事情知っているとみて調べる 群馬・太田市 TBS NEWS DIG",
-   "outlet": "TBS NEWS DIG",
-   "feed": "TBS NEWS DIG",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T19:15:39Z",
-   "first_seen": "2026-12-20T01:09:10Z"
-  },
-  {
-   "id": "b9e8a6f1f5a5ce79",
-   "title": "https://txbiz.tv-tokyo.co.jp/tag?tag=&page=272",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qNlhjVlNjczV3bFRnTlJZV3RaNG5JZUk4VHI0ZW5lYmk3Nk5Kd0p0QkYyclRKVjdnY3IyVUI3ZXFuQTk4c05oLWpFQlJBR3JZVVgxMW5uUDY1cWxsNUlJZjI0TXA?oc=5",
-   "summary": "https://txbiz.tv-tokyo.co.jp/tag?tag=&page=272 テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T19:12:00Z",
-   "first_seen": "2026-12-19T22:16:06Z"
-  },
-  {
-   "id": "31b98422ecbf6dd5",
-   "title": "円卓コンフィデンシャル～他社との遭遇～",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ZbEFpNXRXOXdXeTZYTmhhYmNucWg1NVJTZ1J6aEkxRkV2aHhvMFNieGdDTzRTbFhMTDNjQXVYa2xoTGZSN216VzBtcHhKajlsakd2bEJ4VQ?oc=5",
-   "summary": "円卓コンフィデンシャル～他社との遭遇～ テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T17:38:13Z",
-   "first_seen": "2026-12-20T01:09:10Z"
-  },
-  {
-   "id": "b6f1068348f62f2f",
-   "title": "https://txbiz.tv-tokyo.co.jp/tag?tag=&page=90%EF%BD%9C%E3%83%86%E3%83%AC%E6%9D%B1BIZ%EF%BC%88%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E",
-   "link": "https://news.google.com/rss/articles/CBMi0wZBVV95cUxNUzRjTFQwMFp0QUpYcGJhYW1DMTFHWEdDbEpfOGI4MnVTM1dsR3Q0LWU2a0JCVzhTUm1oZmxFYThlSHZ1QWRMcHYtMTlDRWhmVlZpTmk5ZjVEU0NFWjVCbG5GcENuQ3d6Vk9qTjMyVTFXVUVRZGZiNHhXMXFjeVpQcm9LWHNNT1BvSmZvazdGd013ZUI1T1lpeEJMZm1qUUJBei1oc3NiMlpTV08wcVFhVGpZV2lIS1VmZEZhY1RzQ0hDY0lYYlVnN3RXQ09PcGtXUW1UbXR4RXFDdmo5RGduOGZscnliUHE4M0Z1VkRodWRXQjBXeThBTXlyUWhBS3R5UmIxTS1IYW5kUjBTOUotY2RoM3MteHhtNkg5MEhHZjF0QzNsd1lkVFQyWkhQNENnV0NoMFBXWnJGV1hQZ3ZLOXV5QVBpOWdsd0t4TlRtdUNyaW1NQ3BxRUxpQkdlOGo5QU1RXzhqQ21HU2Fabl9yWUFYOEFBT0psb3BrMjhsb3c0TFVqUFJxemRkbXNQZ1R4bkQ2d3FOYzE2ZVRFS3k4aUNkT2hFbG5TajFPZDFsXzZtZm1zaVJnQVctd1ppbjhTRnlPU0duY1hLYmFVajRadV9wU1hHMzVfOVNzVEJxa0lWd3FCLWR6Mzk2V19VV3V0NkdILUxtXzd3Z1NPNGtZdFJiR0lHeGMzWmFlcm5peXJldFF0dkZ1TFgzSkEtUWdlZmdqSXNwU0xNeHVUcy1kQmFkYmxkeElDajlHN3J6U2xYeEl6d0cwdV9pYy1aUGI4NTRWUG9YWHVXR1QzMVZXWU9DbU5URHpneDJCVFpKVVFxSDJENzFScy0wMklMazA1OEltVUphNGZYQ1k4NWZ3d05WRzlURHVicHNwQ01mWVdoZWxFODhEV1JaMzQ3a0NBWEk0Qm0xeDkwbWI0cEJ6bThoQU5ieFpfWVMwdkdrV05CS3pVZkZvN0UzVzc1MlF1SktnSHBRY3pFdHMwUnFxeGF0aWVoeUctNHMzU0YtLUVNcF9yUm9QZnBlTk5vQWJMaFo1Z01JMVZOcXg3S2VoYlE0TW9rV0JQNHgyc0lvaGR3RWtwd2hvT1N2UjZhdFZudEViVlVHcFoyNkozNjNxaXVuSQ?oc=5",
-   "summary": "https://txbiz.tv-tokyo.co.jp/tag?tag=&page=90%EF%BD%9C%E3%83%86%E3%83%AC%E6%9D%B1BIZ%EF%BC%88%E3%83%86%E3%83%AC%E3%83%93%E6%9D%B1%E4%BA%AC%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T16:54:18Z",
-   "first_seen": "2026-12-19T18:32:11Z"
-  },
-  {
-   "id": "617613a62e016e1e",
-   "title": "【地震】岩手県内で震度1 岩手県沖を震源とする最大震度1の地震が発生 津波の心配なし",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBTY3dmODFYLU9EVUhFbkQ1YkJGRUZVY0JtajM1OFliVDVIRmdHSkdzcE1jcVhDVUdOYkNLcl9QWVdiOUJCWGt2YzNDOWhZQQ?oc=5",
-   "summary": "【地震】岩手県内で震度1 岩手県沖を震源とする最大震度1の地震が発生 津波の心配なし FNNプライムオンライン",
-   "outlet": "FNNプライムオンライン",
-   "feed": "FNNプライムオンライン",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T16:51:00Z",
-   "first_seen": "2026-12-19T22:16:06Z"
-  },
-  {
-   "id": "86d39470b32c074d",
-   "title": "岩手県で最大震度1の地震 岩手県・釜石市、大槌町",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDdk93NFU1OGYxekZOS0FRTllkYnlrVjN3VW5aT2VnVHo1MXI5MnJWX0Ftc0xSUWdiOEdQcnBhUy1vR09mVTVFbTFNUWxuVXh6c0l4aDF3VQ?oc=5",
-   "summary": "岩手県で最大震度1の地震 岩手県・釜石市、大槌町 TBS NEWS DIG",
-   "outlet": "TBS NEWS DIG",
-   "feed": "TBS NEWS DIG",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T16:51:00Z",
-   "first_seen": "2026-12-19T18:32:11Z"
-  },
-  {
-   "id": "1bf9a68f0fc1f17c",
-   "title": "トランプ大統領 イスラエル首相と中東の紛争解決に向けた計画策定へ",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5CbVpIaUY5Vl9uU0NtZ2NwTlRzcHhjM3lQaXROTlJDb191YXl3MmstOFlRT3VGRzVLNnUyLVBDRXoxTzFtY2xzelB4a3Y5MDZOWkVvcjBpZw?oc=5",
-   "summary": "トランプ大統領 イスラエル首相と中東の紛争解決に向けた計画策定へ TBS NEWS DIG",
-   "outlet": "TBS NEWS DIG",
-   "feed": "TBS NEWS DIG",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T16:25:35Z",
-   "first_seen": "2026-12-19T22:16:06Z"
-  },
-  {
-   "id": "ba16949a96ecb006",
-   "title": "アメリカ商務省 日本企業3社を輸出規制対象に追加 先端半導体の流出に関与か",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yWlM0UFgtWHpoek1JMnhXX3lhV0ZMUmNCWlVBVDJ2LVZWQk5hNU9NTzFjby0xYlpzU1U1Z3B2SkV2RzBVNVJkQUl2UkxMX3cxUEVITzM0dw?oc=5",
-   "summary": "アメリカ商務省 日本企業3社を輸出規制対象に追加 先端半導体の流出に関与か TBS NEWS DIG",
-   "outlet": "TBS NEWS DIG",
-   "feed": "TBS NEWS DIG",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:57:24Z",
-   "first_seen": "2026-12-20T01:09:10Z"
-  },
-  {
-   "id": "0d88f9193bed88b3",
-   "title": "完全版 アカデミー賞 映画の未来かけたグローバル戦略｜日経モーニングプラスFT（モープラFT）",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02cGwxSkhPUTRxOVVNV3VwUXR6dlpTbTdiamlCY3ZmclVxUFNJTVhrZ1ZwZllIXzNoMThRbkdXZHQwX3RfVWVDU0Z5czZqQkFsd3NJOF9Ccl9GcjRIQ3prU2pHM1dzZw?oc=5",
-   "summary": "完全版 アカデミー賞 映画の未来かけたグローバル戦略｜日経モーニングプラスFT（モープラFT） テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:45:00Z",
-   "first_seen": "2026-12-19T18:32:11Z"
-  },
-  {
-   "id": "6b2b18dfec232e2c",
-   "title": "ニュース｜ゆうがたサテライト",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2bDk1eGtrMWxabWw3YkFXRkRjeGlQQjd5UXdvNDJTRUZ5a1JrY3hJWEtfalZlcjZCZGQyZEh5ek45bXlwV21xWW0xLUR4aHJJbGdjS2tTencwUQ?oc=5",
-   "summary": "ニュース｜ゆうがたサテライト テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:39:28Z",
-   "first_seen": "2026-12-19T18:32:11Z"
-  },
-  {
-   "id": "189e45c7ec835834",
-   "title": "ニュース｜ゆうがたサテライト",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kRUFWY1FmOUlIaTNiNFBrZy1xRjZmXzNjdE1VN2xuRzJSU296cGVKMkY5bXIwYzJ3VkNiWElJYWJmVjA3U1pPSWJWWnUwNzVrT1l1aERtMzRoQQ?oc=5",
-   "summary": "ニュース｜ゆうがたサテライト テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:37:50Z",
-   "first_seen": "2026-12-19T18:32:11Z"
-  },
-  {
-   "id": "9589c27fce8449d1",
-   "title": "【速報】血を流した男性遺体を発見 何らかの関係あるか…銃刀法違反容疑で女逮捕 車からナタ 北海道弟子屈町",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWjVqb2lGVVVUSWpXWmhobWlFelpLbVhUYVFfYUVXcWFucXdNRTZtYlFhemxoaEVKeWo5emxpQVBVZzE1UVVuc1FObTk5Ym9EeHQ5a1YyWDdmM1Z3UWJsSnp5YWFvZzl4dVRtUUgzZE03bGdTN0pKMGpZM0NlSENIa1RqSUdWTlk?oc=5",
-   "summary": "【速報】血を流した男性遺体を発見 何らかの関係あるか…銃刀法違反容疑で女逮捕 車からナタ 北海道弟子屈町 日テレNEWS NNN",
-   "outlet": "日テレNEWS NNN",
-   "feed": "日テレNEWS",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:22:00Z",
-   "first_seen": "2026-12-21T19:12:23Z"
-  },
-  {
-   "id": "b409c1002e27a3c2",
-   "title": "年末年始は読書で笑顔に！書店員厳選の思わず笑みがこぼれる本＆綿矢りさ最新エッセイも紹介！｜あの本、読みました？",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zSDhhTW50LXR6Q2VkcnMycmJ4c3BIeUFiNzBjRU5QdVcwQnhneU1iOUpFUFdBeHQ2N1dldHZoNmFPV19jblFBbjkyWXg3dVYtSHBMV2t3aHZ6dDBxeFd1TA?oc=5",
-   "summary": "年末年始は読書で笑顔に！書店員厳選の思わず笑みがこぼれる本＆綿矢りさ最新エッセイも紹介！｜あの本、読みました？ テレ東BIZ",
-   "outlet": "テレ東BIZ",
-   "feed": "テレ東BIZ",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:20:35Z",
-   "first_seen": "2026-12-22T01:34:11Z"
-  },
-  {
-   "id": "271ebf5ed1cea3ee",
-   "title": "織田翔希「大きく変われた日」会見直後に語った本音「人生でこれ以上考えることはない」巨人入り決断まで64日間の葛藤",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yOGsweWRGQWdNMXBrdDQwalRzY0VmTDdIS1JQYmswOEdkNUtxVi04TnA3UXJiSUpwQWw2dTVfSEoyZHB0cjcwZmRIeVlVdVZmTWItX0I2bw?oc=5",
-   "summary": "織田翔希「大きく変われた日」会見直後に語った本音「人生でこれ以上考えることはない」巨人入り決断まで64日間の葛藤 TBS NEWS DIG",
-   "outlet": "TBS NEWS DIG",
-   "feed": "TBS NEWS DIG",
-   "kind": "tv",
-   "lang": "ja",
-   "published": "2026-12-19T15:11:00Z",
-   "first_seen": "2026-12-20T01:09:10Z"
   }
  ]
 }
