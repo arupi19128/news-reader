@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T01:58:29Z",
+ "generated_at": "2026-12-30T09:29:09Z",
  "since": "2026-12-15T09:18:17Z",
  "destinations": [
   "グアム",
@@ -11,17 +11,17 @@
   {
    "query": "国内線 セール",
    "ok": true,
-   "count": 39
+   "count": 45
   },
   {
    "query": "国内線 タイムセール",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "query": "国内 航空券 セール",
    "ok": true,
-   "count": 46
+   "count": 45
   },
   {
    "query": "グアム キャンペーン",
@@ -31,12 +31,12 @@
   {
    "query": "グアム 航空券 セール",
    "ok": true,
-   "count": 5
+   "count": 8
   },
   {
    "query": "ハワイ キャンペーン",
    "ok": true,
-   "count": 27
+   "count": 30
   },
   {
    "query": "ハワイ 航空券 セール",
@@ -46,7 +46,7 @@
   {
    "query": "ディズニーワールド フロリダ",
    "ok": true,
-   "count": 18
+   "count": 20
   },
   {
    "query": "フロリダ ディズニー ツアー",
@@ -55,8 +55,8 @@
   },
   {
    "query": "ヨーロッパ 航空券 セール",
-   "ok": true,
-   "count": 9
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "query": "ヨーロッパ ツアー キャンペーン",
@@ -65,6 +65,17 @@
   }
  ],
  "items": [
+  {
+   "id": "c381cfd974e6b2fa",
+   "title": "ジェットスターの衝撃セール！運賃はラーメン1杯802円",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Tcnp2a2h4V0dQQXJfVDdhcWJGWWk3RF9YYzlCVDVtM05CQUJkMmRQdlRwLVB1Z3JBU1FGMFJlc3BhZGxZZnRNbTlRQ2JRMWs4R0pZ0gFYQVVfeXFMTWo2blBtUVFhbURMaVV4blR1VUl1SWRlNUQ3dnM3TGphZmZyc0VPWUxSQzQzQ2xlN3ZwekZCRVJJNVk2Q2tJZ1g0dW1iYm1LRWQ0QmJ5ZFEzcg?oc=5",
+   "outlet": "ウォーカープラス",
+   "published": "2026-12-29T18:22:06Z",
+   "first_seen": "2026-12-30T09:29:09Z",
+   "area": "国内",
+   "dest": null,
+   "kind": "航空券"
+  },
   {
    "id": "00a39ce48ba27855",
    "title": "ハワイ州観光局公式キャラクター「Shakaちゃん」グッズが当たる2027年福袋キャンペーンを実施",
